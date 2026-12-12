@@ -1,0 +1,4 @@
+gymnasium-robotics==1.4.2
+mujoco==3.3.7
+matplotlib
+torch==2.9.1

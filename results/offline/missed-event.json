@@ -1,0 +1,15 @@
+{
+  "episode": {
+    "id": 357,
+    "seed": 116,
+    "split": "test",
+    "task": "turn",
+    "condition": "pulse",
+    "pulse_x_n": -0.75,
+    "pair_start_frame": 23,
+    "offset": 21777,
+    "length": 61
+  },
+  "onset_frame": 24,
+  "alarm_frames": []
+}
