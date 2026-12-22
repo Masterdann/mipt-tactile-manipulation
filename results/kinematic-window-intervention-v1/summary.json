@@ -1,0 +1,2164 @@
+{
+  "audit": {
+    "identical_cross_friction_initial_observations": 1152,
+    "pairs_verified": 884,
+    "prefix_arms_verified": 1768,
+    "no_alarm_exact": 0,
+    "archived_replay": "runs/yaw-dose-v1/mu-0.65/traces/4132-outward-companion.npz"
+  },
+  "seeds": 384,
+  "pairs": 884,
+  "nominal_scan_rows": 26496,
+  "by_window_and_band": {
+    "w1": {
+      "low": {
+        "entered": 192,
+        "not_entered": 960,
+        "alarms": 192,
+        "strictly_postpulse_alarms": 192,
+        "zero_unloading_alarms": 16,
+        "rescue": 25,
+        "new_drop": 0,
+        "both_drop": 102,
+        "both_survive": 65,
+        "rescue_risk": 0.13020833333333334,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 192,
+              "mean": 0.6614583333333334
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 0.53125
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 192,
+              "mean": 0.041666666666666664
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 0.140625
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 192,
+              "mean": 0.046875
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 0.11458333333333333
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 192,
+              "mean": 0.020833333333333332
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 0.052083333333333336
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 192,
+              "mean": 8.259270633405706
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 4.973475827890414
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 192,
+              "mean": 12.737164872303294
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 10.641159972431238
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 192,
+              "mean": 0.4122916666666667
+            },
+            "intervene": {
+              "n": 192,
+              "mean": 0.3529166666666667
+            }
+          }
+        }
+      },
+      "mid": {
+        "entered": 168,
+        "not_entered": 984,
+        "alarms": 168,
+        "strictly_postpulse_alarms": 168,
+        "zero_unloading_alarms": 21,
+        "rescue": 7,
+        "new_drop": 1,
+        "both_drop": 36,
+        "both_survive": 124,
+        "rescue_risk": 0.041666666666666664,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 168,
+              "mean": 0.25595238095238093
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 0.22023809523809523
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 168,
+              "mean": 0.2857142857142857
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 0.3333333333333333
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 168,
+              "mean": 0.2619047619047619
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 0.25595238095238093
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 168,
+              "mean": 0.13690476190476192
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 0.17261904761904762
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 168,
+              "mean": 8.74641863712017
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 8.35359895331546
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 168,
+              "mean": 8.024325544550752
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 7.234463993053523
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 168,
+              "mean": 0.27380952380952384
+            },
+            "intervene": {
+              "n": 168,
+              "mean": 0.2704761904761905
+            }
+          }
+        }
+      },
+      "high": {
+        "entered": 180,
+        "not_entered": 972,
+        "alarms": 180,
+        "strictly_postpulse_alarms": 180,
+        "zero_unloading_alarms": 22,
+        "rescue": 1,
+        "new_drop": 0,
+        "both_drop": 8,
+        "both_survive": 171,
+        "rescue_risk": 0.005555555555555556,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 180,
+              "mean": 0.05
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 0.044444444444444446
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 180,
+              "mean": 0.6833333333333333
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 0.8166666666666667
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 180,
+              "mean": 0.5722222222222222
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 0.5722222222222222
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 180,
+              "mean": 0.45555555555555555
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 0.5666666666666667
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 180,
+              "mean": 6.749393592427302
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 6.967764791221097
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 180,
+              "mean": 4.195752583165367
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 3.6302530842537735
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 180,
+              "mean": 0.10911111111111112
+            },
+            "intervene": {
+              "n": 180,
+              "mean": 0.08311111111111112
+            }
+          }
+        }
+      }
+    },
+    "w2": {
+      "low": {
+        "entered": 108,
+        "not_entered": 1044,
+        "alarms": 108,
+        "strictly_postpulse_alarms": 108,
+        "zero_unloading_alarms": 9,
+        "rescue": 23,
+        "new_drop": 0,
+        "both_drop": 19,
+        "both_survive": 66,
+        "rescue_risk": 0.21296296296296297,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 108,
+              "mean": 0.3888888888888889
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 0.17592592592592593
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 108,
+              "mean": 0.18518518518518517
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 0.23148148148148148
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 108,
+              "mean": 0.12962962962962962
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 0.12037037037037036
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 108,
+              "mean": 0.037037037037037035
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 0.037037037037037035
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 108,
+              "mean": 9.119158410223053
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 4.1390271924879976
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 108,
+              "mean": 16.895469044759448
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 14.21988061493336
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 108,
+              "mean": 0.33074074074074067
+            },
+            "intervene": {
+              "n": 108,
+              "mean": 0.26296296296296295
+            }
+          }
+        }
+      },
+      "mid": {
+        "entered": 90,
+        "not_entered": 1062,
+        "alarms": 90,
+        "strictly_postpulse_alarms": 90,
+        "zero_unloading_alarms": 10,
+        "rescue": 5,
+        "new_drop": 0,
+        "both_drop": 11,
+        "both_survive": 74,
+        "rescue_risk": 0.05555555555555555,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 90,
+              "mean": 0.17777777777777778
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 0.12222222222222222
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 90,
+              "mean": 0.23333333333333334
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 0.2
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 90,
+              "mean": 0.18888888888888888
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 0.25555555555555554
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 90,
+              "mean": 0.06666666666666667
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 0.06666666666666667
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 90,
+              "mean": 10.421839464896447
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 9.118031337044918
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 90,
+              "mean": 8.520318950032514
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 7.06556963406395
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 90,
+              "mean": 0.28755555555555556
+            },
+            "intervene": {
+              "n": 90,
+              "mean": 0.2982222222222222
+            }
+          }
+        }
+      },
+      "high": {
+        "entered": 146,
+        "not_entered": 1006,
+        "alarms": 146,
+        "strictly_postpulse_alarms": 146,
+        "zero_unloading_alarms": 89,
+        "rescue": 2,
+        "new_drop": 0,
+        "both_drop": 5,
+        "both_survive": 139,
+        "rescue_risk": 0.0136986301369863,
+        "metrics": {
+          "dropped": {
+            "continue": {
+              "n": 146,
+              "mean": 0.04794520547945205
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 0.03424657534246575
+            }
+          },
+          "recovered_by_deadline": {
+            "continue": {
+              "n": 146,
+              "mean": 0.815068493150685
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 0.910958904109589
+            }
+          },
+          "goal_reached": {
+            "continue": {
+              "n": 146,
+              "mean": 0.6232876712328768
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 0.6301369863013698
+            }
+          },
+          "recovery_and_goal": {
+            "continue": {
+              "n": 146,
+              "mean": 0.5958904109589042
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 0.6301369863013698
+            }
+          },
+          "final_yaw_deg": {
+            "continue": {
+              "n": 146,
+              "mean": 7.196129586061188
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 6.925570325968777
+            }
+          },
+          "final_yaw_error_deg": {
+            "continue": {
+              "n": 146,
+              "mean": 2.8821073378202033
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 2.7650298512150315
+            }
+          },
+          "low_support_after_alarm_s": {
+            "continue": {
+              "n": 146,
+              "mean": 0.06657534246575343
+            },
+            "intervene": {
+              "n": 146,
+              "mean": 0.04438356164383562
+            }
+          }
+        }
+      }
+    }
+  },
+  "by_friction_window_band": {
+    "0.65": {
+      "w1": {
+        "low": {
+          "entered": 53,
+          "not_entered": 331,
+          "alarms": 53,
+          "strictly_postpulse_alarms": 53,
+          "zero_unloading_alarms": 0,
+          "rescue": 8,
+          "new_drop": 0,
+          "both_drop": 41,
+          "both_survive": 4,
+          "rescue_risk": 0.1509433962264151,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 53,
+                "mean": 0.9245283018867925
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.7735849056603774
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 53,
+                "mean": 0.0
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.05660377358490566
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 53,
+                "mean": 0.0
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.05660377358490566
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 53,
+                "mean": 0.0
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.018867924528301886
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 53,
+                "mean": -0.08732581516080225
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.6692175168009279
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 53,
+                "mean": 8.667385876187716
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 10.16977619914168
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 53,
+                "mean": 0.45886792452830183
+              },
+              "intervene": {
+                "n": 53,
+                "mean": 0.41886792452830185
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 67,
+          "not_entered": 317,
+          "alarms": 67,
+          "strictly_postpulse_alarms": 67,
+          "zero_unloading_alarms": 2,
+          "rescue": 5,
+          "new_drop": 1,
+          "both_drop": 28,
+          "both_survive": 33,
+          "rescue_risk": 0.07462686567164178,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 67,
+                "mean": 0.4925373134328358
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 0.43283582089552236
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 67,
+                "mean": 0.11940298507462686
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 0.19402985074626866
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 67,
+                "mean": 0.16417910447761194
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 0.16417910447761194
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 67,
+                "mean": 0.014925373134328358
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 0.07462686567164178
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 67,
+                "mean": 6.736054963267758
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 5.450006184379979
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 67,
+                "mean": 7.763376922405565
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 7.598846660597543
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 67,
+                "mean": 0.3635820895522388
+              },
+              "intervene": {
+                "n": 67,
+                "mean": 0.35522388059701493
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 59,
+          "not_entered": 325,
+          "alarms": 59,
+          "strictly_postpulse_alarms": 59,
+          "zero_unloading_alarms": 2,
+          "rescue": 1,
+          "new_drop": 0,
+          "both_drop": 6,
+          "both_survive": 52,
+          "rescue_risk": 0.01694915254237288,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 59,
+                "mean": 0.11864406779661017
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.1016949152542373
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 59,
+                "mean": 0.5423728813559322
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.6779661016949152
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 59,
+                "mean": 0.3389830508474576
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.3728813559322034
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 59,
+                "mean": 0.2542372881355932
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.3559322033898305
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 59,
+                "mean": 7.118277796338226
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 7.779202164440518
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 59,
+                "mean": 8.027495302157073
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 5.87059977437837
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 59,
+                "mean": 0.183728813559322
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.13559322033898305
+              }
+            }
+          }
+        }
+      },
+      "w2": {
+        "low": {
+          "entered": 28,
+          "not_entered": 356,
+          "alarms": 28,
+          "strictly_postpulse_alarms": 28,
+          "zero_unloading_alarms": 0,
+          "rescue": 11,
+          "new_drop": 0,
+          "both_drop": 11,
+          "both_survive": 6,
+          "rescue_risk": 0.39285714285714285,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 28,
+                "mean": 0.7857142857142857
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.39285714285714285
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 28,
+                "mean": 0.10714285714285714
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.21428571428571427
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 28,
+                "mean": 0.0
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.07142857142857142
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 28,
+                "mean": 0.0
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.03571428571428571
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 28,
+                "mean": -0.07303840306123906
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 3.9093873684819473
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 28,
+                "mean": 9.958814184893084
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 13.037720984067318
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 28,
+                "mean": 0.40714285714285703
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.33428571428571424
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 30,
+          "not_entered": 354,
+          "alarms": 30,
+          "strictly_postpulse_alarms": 30,
+          "zero_unloading_alarms": 0,
+          "rescue": 3,
+          "new_drop": 0,
+          "both_drop": 10,
+          "both_survive": 17,
+          "rescue_risk": 0.1,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 30,
+                "mean": 0.43333333333333335
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 0.3333333333333333
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 30,
+                "mean": 0.2
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 0.13333333333333333
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 30,
+                "mean": 0.1
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 0.2
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 30,
+                "mean": 0.06666666666666667
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 0.0
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 30,
+                "mean": 6.66477276034322
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 6.304579618306225
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 30,
+                "mean": 8.332457187203739
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 7.601655607056941
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 30,
+                "mean": 0.3586666666666666
+              },
+              "intervene": {
+                "n": 30,
+                "mean": 0.3493333333333333
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 26,
+          "not_entered": 358,
+          "alarms": 26,
+          "strictly_postpulse_alarms": 26,
+          "zero_unloading_alarms": 7,
+          "rescue": 1,
+          "new_drop": 0,
+          "both_drop": 2,
+          "both_survive": 23,
+          "rescue_risk": 0.038461538461538464,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 26,
+                "mean": 0.11538461538461539
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 0.07692307692307693
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 26,
+                "mean": 0.5
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 0.8461538461538461
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 26,
+                "mean": 0.34615384615384615
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 0.4230769230769231
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 26,
+                "mean": 0.23076923076923078
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 0.4230769230769231
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 26,
+                "mean": 9.44450033614757
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 8.77085361100232
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 26,
+                "mean": 5.3317991496597115
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 4.747266762807753
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 26,
+                "mean": 0.1523076923076923
+              },
+              "intervene": {
+                "n": 26,
+                "mean": 0.07538461538461538
+              }
+            }
+          }
+        }
+      }
+    },
+    "1.00": {
+      "w1": {
+        "low": {
+          "entered": 68,
+          "not_entered": 316,
+          "alarms": 68,
+          "strictly_postpulse_alarms": 68,
+          "zero_unloading_alarms": 5,
+          "rescue": 13,
+          "new_drop": 0,
+          "both_drop": 29,
+          "both_survive": 26,
+          "rescue_risk": 0.19117647058823528,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 68,
+                "mean": 0.6176470588235294
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 0.4264705882352941
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 68,
+                "mean": 0.07352941176470588
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 0.1323529411764706
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 68,
+                "mean": 0.058823529411764705
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 0.1323529411764706
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 68,
+                "mean": 0.04411764705882353
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 0.058823529411764705
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 68,
+                "mean": 7.4434330206657755
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 6.288204342534995
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 68,
+                "mean": 11.942077848836643
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 10.914455684619512
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 68,
+                "mean": 0.3947058823529412
+              },
+              "intervene": {
+                "n": 68,
+                "mean": 0.3447058823529412
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 46,
+          "not_entered": 338,
+          "alarms": 46,
+          "strictly_postpulse_alarms": 46,
+          "zero_unloading_alarms": 6,
+          "rescue": 2,
+          "new_drop": 0,
+          "both_drop": 4,
+          "both_survive": 40,
+          "rescue_risk": 0.043478260869565216,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 46,
+                "mean": 0.13043478260869565
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 0.08695652173913043
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 46,
+                "mean": 0.34782608695652173
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 0.391304347826087
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 46,
+                "mean": 0.32608695652173914
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 0.2391304347826087
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 46,
+                "mean": 0.15217391304347827
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 0.13043478260869565
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 46,
+                "mean": 8.852924335095915
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 10.792746182465146
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 46,
+                "mean": 8.810668879134786
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 8.044271482767961
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 46,
+                "mean": 0.24782608695652167
+              },
+              "intervene": {
+                "n": 46,
+                "mean": 0.24695652173913044
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 62,
+          "not_entered": 322,
+          "alarms": 62,
+          "strictly_postpulse_alarms": 62,
+          "zero_unloading_alarms": 4,
+          "rescue": 0,
+          "new_drop": 0,
+          "both_drop": 1,
+          "both_survive": 61,
+          "rescue_risk": 0.0,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 62,
+                "mean": 0.016129032258064516
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 0.016129032258064516
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 62,
+                "mean": 0.7096774193548387
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 0.8870967741935484
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 62,
+                "mean": 0.6612903225806451
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 0.6451612903225806
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 62,
+                "mean": 0.4838709677419355
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 0.6451612903225806
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 62,
+                "mean": 6.650921243639709
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 6.944096958201416
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 62,
+                "mean": 2.3112867231360457
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 2.6885013760370327
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 62,
+                "mean": 0.08645161290322582
+              },
+              "intervene": {
+                "n": 62,
+                "mean": 0.06580645161290323
+              }
+            }
+          }
+        }
+      },
+      "w2": {
+        "low": {
+          "entered": 31,
+          "not_entered": 353,
+          "alarms": 31,
+          "strictly_postpulse_alarms": 31,
+          "zero_unloading_alarms": 4,
+          "rescue": 6,
+          "new_drop": 0,
+          "both_drop": 5,
+          "both_survive": 20,
+          "rescue_risk": 0.1935483870967742,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 31,
+                "mean": 0.3548387096774194
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 0.16129032258064516
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 31,
+                "mean": 0.22580645161290322
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 0.2903225806451613
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 31,
+                "mean": 0.16129032258064516
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 0.0967741935483871
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 31,
+                "mean": 0.03225806451612903
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 0.06451612903225806
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 31,
+                "mean": 9.08457785107679
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 1.1708669994274665
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 31,
+                "mean": 15.992161369150029
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 9.663376614637473
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 31,
+                "mean": 0.3148387096774193
+              },
+              "intervene": {
+                "n": 31,
+                "mean": 0.26193548387096777
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 32,
+          "not_entered": 352,
+          "alarms": 32,
+          "strictly_postpulse_alarms": 32,
+          "zero_unloading_alarms": 5,
+          "rescue": 1,
+          "new_drop": 0,
+          "both_drop": 0,
+          "both_survive": 31,
+          "rescue_risk": 0.03125,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 32,
+                "mean": 0.03125
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 0.0
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 32,
+                "mean": 0.25
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 0.21875
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 32,
+                "mean": 0.28125
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 0.34375
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 32,
+                "mean": 0.0625
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 0.09375
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 32,
+                "mean": 9.825722345842824
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 9.826794522467969
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 32,
+                "mean": 6.731414681747062
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 6.854721585175149
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 32,
+                "mean": 0.25625
+              },
+              "intervene": {
+                "n": 32,
+                "mean": 0.28625
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 60,
+          "not_entered": 324,
+          "alarms": 60,
+          "strictly_postpulse_alarms": 60,
+          "zero_unloading_alarms": 39,
+          "rescue": 1,
+          "new_drop": 0,
+          "both_drop": 2,
+          "both_survive": 57,
+          "rescue_risk": 0.016666666666666666,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 60,
+                "mean": 0.05
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.03333333333333333
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 60,
+                "mean": 0.85
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.9166666666666666
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 60,
+                "mean": 0.6666666666666666
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.65
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 60,
+                "mean": 0.65
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.65
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 60,
+                "mean": 7.0226065958830555
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 6.641201451794187
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 60,
+                "mean": 2.714661112663217
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 2.574032903273913
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 60,
+                "mean": 0.06066666666666667
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.04733333333333334
+              }
+            }
+          }
+        }
+      }
+    },
+    "1.35": {
+      "w1": {
+        "low": {
+          "entered": 71,
+          "not_entered": 313,
+          "alarms": 71,
+          "strictly_postpulse_alarms": 71,
+          "zero_unloading_alarms": 11,
+          "rescue": 4,
+          "new_drop": 0,
+          "both_drop": 32,
+          "both_survive": 35,
+          "rescue_risk": 0.056338028169014086,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 71,
+                "mean": 0.5070422535211268
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 0.4507042253521127
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 71,
+                "mean": 0.04225352112676056
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 0.2112676056338028
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 71,
+                "mean": 0.07042253521126761
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 0.14084507042253522
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 71,
+                "mean": 0.014084507042253521
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 0.07042253521126761
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 71,
+                "mean": 15.271194146649933
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 6.9273371165088795
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 71,
+                "mean": 16.536660708780165
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 10.731289994340306
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 71,
+                "mean": 0.3943661971830986
+              },
+              "intervene": {
+                "n": 71,
+                "mean": 0.31154929577464785
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 55,
+          "not_entered": 329,
+          "alarms": 55,
+          "strictly_postpulse_alarms": 55,
+          "zero_unloading_alarms": 13,
+          "rescue": 0,
+          "new_drop": 0,
+          "both_drop": 4,
+          "both_survive": 51,
+          "rescue_risk": 0.0,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 55,
+                "mean": 0.07272727272727272
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 0.07272727272727272
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 55,
+                "mean": 0.43636363636363634
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 0.45454545454545453
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 55,
+                "mean": 0.32727272727272727
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 0.38181818181818183
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 55,
+                "mean": 0.2727272727272727
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 0.32727272727272727
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 55,
+                "mean": 11.106329619687939
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 9.85068882563895
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 55,
+                "mean": 7.684539440784601
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 6.113286115738734
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 55,
+                "mean": 0.18618181818181814
+              },
+              "intervene": {
+                "n": 55,
+                "mean": 0.18690909090909094
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 59,
+          "not_entered": 325,
+          "alarms": 59,
+          "strictly_postpulse_alarms": 59,
+          "zero_unloading_alarms": 16,
+          "rescue": 0,
+          "new_drop": 0,
+          "both_drop": 1,
+          "both_survive": 58,
+          "rescue_risk": 0.0,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 59,
+                "mean": 0.01694915254237288
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.01694915254237288
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 59,
+                "mean": 0.7966101694915254
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.8813559322033898
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 59,
+                "mean": 0.711864406779661
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.6949152542372882
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 59,
+                "mean": 0.6271186440677966
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.6949152542372882
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 59,
+                "mean": 6.48398880588639
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 6.181198700157948
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 59,
+                "mean": 2.3442960221705778
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 2.3795437824247365
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 59,
+                "mean": 0.05830508474576271
+              },
+              "intervene": {
+                "n": 59,
+                "mean": 0.0488135593220339
+              }
+            }
+          }
+        }
+      },
+      "w2": {
+        "low": {
+          "entered": 49,
+          "not_entered": 335,
+          "alarms": 49,
+          "strictly_postpulse_alarms": 49,
+          "zero_unloading_alarms": 5,
+          "rescue": 6,
+          "new_drop": 0,
+          "both_drop": 3,
+          "both_survive": 40,
+          "rescue_risk": 0.12244897959183673,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 49,
+                "mean": 0.1836734693877551
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 0.061224489795918366
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 49,
+                "mean": 0.20408163265306123
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 0.20408163265306123
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 49,
+                "mean": 0.1836734693877551
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 0.16326530612244897
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 49,
+                "mean": 0.061224489795918366
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 0.02040816326530612
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 49,
+                "mean": 14.393719800131104
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 6.148065581407301
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 49,
+                "mean": 21.430752188027817
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 17.7780866082685
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 49,
+                "mean": 0.29714285714285715
+              },
+              "intervene": {
+                "n": 49,
+                "mean": 0.2228571428571429
+              }
+            }
+          }
+        },
+        "mid": {
+          "entered": 28,
+          "not_entered": 356,
+          "alarms": 28,
+          "strictly_postpulse_alarms": 28,
+          "zero_unloading_alarms": 5,
+          "rescue": 1,
+          "new_drop": 0,
+          "both_drop": 1,
+          "both_survive": 26,
+          "rescue_risk": 0.03571428571428571,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 28,
+                "mean": 0.07142857142857142
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.03571428571428571
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 28,
+                "mean": 0.25
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.25
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 28,
+                "mean": 0.17857142857142858
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.21428571428571427
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 28,
+                "mean": 0.07142857142857142
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.10714285714285714
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 28,
+                "mean": 15.128544784407621
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 11.322428823781463
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 28,
+                "mean": 10.766061431103862
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 6.732161004587239
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 28,
+                "mean": 0.2471428571428572
+              },
+              "intervene": {
+                "n": 28,
+                "mean": 0.2571428571428572
+              }
+            }
+          }
+        },
+        "high": {
+          "entered": 60,
+          "not_entered": 324,
+          "alarms": 60,
+          "strictly_postpulse_alarms": 60,
+          "zero_unloading_alarms": 43,
+          "rescue": 0,
+          "new_drop": 0,
+          "both_drop": 1,
+          "both_survive": 59,
+          "rescue_risk": 0.0,
+          "metrics": {
+            "dropped": {
+              "continue": {
+                "n": 60,
+                "mean": 0.016666666666666666
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.016666666666666666
+              }
+            },
+            "recovered_by_deadline": {
+              "continue": {
+                "n": 60,
+                "mean": 0.9166666666666666
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.9333333333333333
+              }
+            },
+            "goal_reached": {
+              "continue": {
+                "n": 60,
+                "mean": 0.7
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.7
+              }
+            },
+            "recovery_and_goal": {
+              "continue": {
+                "n": 60,
+                "mean": 0.7
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.7
+              }
+            },
+            "final_yaw_deg": {
+              "continue": {
+                "n": 60,
+                "mean": 6.39535858453522
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 6.410316443295501
+              }
+            },
+            "final_yaw_error_deg": {
+              "continue": {
+                "n": 60,
+                "mean": 1.9880204445134027
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 2.0970574707993044
+              }
+            },
+            "low_support_after_alarm_s": {
+              "continue": {
+                "n": 60,
+                "mean": 0.035333333333333335
+              },
+              "intervene": {
+                "n": 60,
+                "mean": 0.028
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rescue_risk_low_minus_high": {
+    "w1": {
+      "pooled": {
+        "risk_low": 0.13020833333333334,
+        "risk_high": 0.005555555555555556,
+        "difference": 0.12465277777777779,
+        "ci_95": [
+          0.0735082206563829,
+          0.17929267468668345
+        ],
+        "valid_replicates": 5000
+      },
+      "equal_friction_weight": {
+        "risk_low": 0.13281929832788814,
+        "risk_high": 0.005649717514124294,
+        "difference": 0.12716958081376384,
+        "ci_95": [
+          0.07533560764295398,
+          0.18130363878555716
+        ],
+        "valid_replicates": 5000
+      },
+      "by_friction": {
+        "0.65": {
+          "risk_low": 0.1509433962264151,
+          "risk_high": 0.01694915254237288,
+          "difference": 0.1339942436840422,
+          "ci_95": [
+            0.03451287770528694,
+            0.24074074074074073
+          ],
+          "valid_replicates": 5000
+        },
+        "1.00": {
+          "risk_low": 0.19117647058823528,
+          "risk_high": 0.0,
+          "difference": 0.19117647058823528,
+          "ci_95": [
+            0.10144468904788113,
+            0.2903225806451613
+          ],
+          "valid_replicates": 5000
+        },
+        "1.35": {
+          "risk_low": 0.056338028169014086,
+          "risk_high": 0.0,
+          "difference": 0.056338028169014086,
+          "ci_95": [
+            0.01282051282051282,
+            0.11688311688311688
+          ],
+          "valid_replicates": 5000
+        }
+      }
+    },
+    "w2": {
+      "pooled": {
+        "risk_low": 0.21296296296296297,
+        "risk_high": 0.0136986301369863,
+        "difference": 0.19926433282597666,
+        "ci_95": [
+          0.10972540655825114,
+          0.28748644758835507
+        ],
+        "valid_replicates": 5000
+      },
+      "equal_friction_weight": {
+        "risk_low": 0.23628483651525126,
+        "risk_high": 0.018376068376068377,
+        "difference": 0.2179087681391829,
+        "ci_95": [
+          0.12217603948571838,
+          0.31292517875738995
+        ],
+        "valid_replicates": 5000
+      },
+      "by_friction": {
+        "0.65": {
+          "risk_low": 0.39285714285714285,
+          "risk_high": 0.038461538461538464,
+          "difference": 0.35439560439560436,
+          "ci_95": [
+            0.15692089003449453,
+            0.5530525846702314
+          ],
+          "valid_replicates": 5000
+        },
+        "1.00": {
+          "risk_low": 0.1935483870967742,
+          "risk_high": 0.016666666666666666,
+          "difference": 0.17688172043010753,
+          "ci_95": [
+            0.041268315018315016,
+            0.324341216216216
+          ],
+          "valid_replicates": 5000
+        },
+        "1.35": {
+          "risk_low": 0.12244897959183673,
+          "risk_high": 0.0,
+          "difference": 0.12244897959183673,
+          "ci_95": [
+            0.04,
+            0.22641509433962265
+          ],
+          "valid_replicates": 5000
+        }
+      }
+    }
+  }
+}

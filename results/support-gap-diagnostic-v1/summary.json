@@ -1,0 +1,510 @@
+{
+  "source": "runs/stable-support-gate-v1",
+  "perturbed_load_eligible_continuity_rejected": {
+    "n": 249,
+    "candidate_omissions": 10,
+    "candidate_coverage": 0.040160642570281124,
+    "interior_gap_omissions": 0,
+    "archived_rescue_available": 1,
+    "archived_both_drop": 27,
+    "hypothetical_rescue_lost": 0,
+    "hypothetical_drop_avoided": 0,
+    "hypothetical_stability_recovery_lost_p12": 0,
+    "hypothetical_stability_recovery_gained_p12": 0,
+    "hypothetical_rescue_lost_seeds": [],
+    "all_outcomes": {
+      "continue": {
+        "physical_stable_p12": 200,
+        "stable_three_frames_p12": 184,
+        "physical_recovered_p12": 184,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 28
+      },
+      "intervene": {
+        "physical_stable_p12": 212,
+        "stable_three_frames_p12": 204,
+        "physical_recovered_p12": 204,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 27
+      },
+      "selective": {
+        "physical_stable_p12": 212,
+        "stable_three_frames_p12": 204,
+        "physical_recovered_p12": 204,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 27
+      }
+    },
+    "candidate_omission_outcomes": {
+      "continue": {
+        "physical_stable_p12": 9,
+        "stable_three_frames_p12": 9,
+        "physical_recovered_p12": 9,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 1
+      },
+      "intervene": {
+        "physical_stable_p12": 9,
+        "stable_three_frames_p12": 9,
+        "physical_recovered_p12": 9,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 1
+      },
+      "selective": {
+        "physical_stable_p12": 9,
+        "stable_three_frames_p12": 9,
+        "physical_recovered_p12": 9,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 1
+      }
+    },
+    "candidate_rejection_outcomes": {
+      "continue": {
+        "physical_stable_p12": 191,
+        "stable_three_frames_p12": 175,
+        "physical_recovered_p12": 175,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 27
+      },
+      "intervene": {
+        "physical_stable_p12": 203,
+        "stable_three_frames_p12": 195,
+        "physical_recovered_p12": 195,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 26
+      },
+      "selective": {
+        "physical_stable_p12": 203,
+        "stable_three_frames_p12": 195,
+        "physical_recovered_p12": 195,
+        "drop_confirmed_p12": 0,
+        "terminal_drop": 26
+      }
+    }
+  },
+  "by_condition": {
+    "abrupt": {
+      "n": 144,
+      "candidate_omissions": 10,
+      "candidate_coverage": 0.06944444444444445,
+      "interior_gap_omissions": 0,
+      "archived_rescue_available": 1,
+      "archived_both_drop": 17,
+      "hypothetical_rescue_lost": 0,
+      "hypothetical_drop_avoided": 0,
+      "hypothetical_stability_recovery_lost_p12": 0,
+      "hypothetical_stability_recovery_gained_p12": 0,
+      "hypothetical_rescue_lost_seeds": [],
+      "all_outcomes": {
+        "continue": {
+          "physical_stable_p12": 114,
+          "stable_three_frames_p12": 105,
+          "physical_recovered_p12": 105,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 18
+        },
+        "intervene": {
+          "physical_stable_p12": 124,
+          "stable_three_frames_p12": 124,
+          "physical_recovered_p12": 124,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 17
+        },
+        "selective": {
+          "physical_stable_p12": 124,
+          "stable_three_frames_p12": 124,
+          "physical_recovered_p12": 124,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 17
+        }
+      },
+      "candidate_omission_outcomes": {
+        "continue": {
+          "physical_stable_p12": 9,
+          "stable_three_frames_p12": 9,
+          "physical_recovered_p12": 9,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        },
+        "intervene": {
+          "physical_stable_p12": 9,
+          "stable_three_frames_p12": 9,
+          "physical_recovered_p12": 9,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        },
+        "selective": {
+          "physical_stable_p12": 9,
+          "stable_three_frames_p12": 9,
+          "physical_recovered_p12": 9,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        }
+      },
+      "candidate_rejection_outcomes": {
+        "continue": {
+          "physical_stable_p12": 105,
+          "stable_three_frames_p12": 96,
+          "physical_recovered_p12": 96,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 17
+        },
+        "intervene": {
+          "physical_stable_p12": 115,
+          "stable_three_frames_p12": 115,
+          "physical_recovered_p12": 115,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 16
+        },
+        "selective": {
+          "physical_stable_p12": 115,
+          "stable_three_frames_p12": 115,
+          "physical_recovered_p12": 115,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 16
+        }
+      }
+    },
+    "ramp": {
+      "n": 105,
+      "candidate_omissions": 0,
+      "candidate_coverage": 0.0,
+      "interior_gap_omissions": 0,
+      "archived_rescue_available": 0,
+      "archived_both_drop": 10,
+      "hypothetical_rescue_lost": 0,
+      "hypothetical_drop_avoided": 0,
+      "hypothetical_stability_recovery_lost_p12": 0,
+      "hypothetical_stability_recovery_gained_p12": 0,
+      "hypothetical_rescue_lost_seeds": [],
+      "all_outcomes": {
+        "continue": {
+          "physical_stable_p12": 86,
+          "stable_three_frames_p12": 79,
+          "physical_recovered_p12": 79,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "intervene": {
+          "physical_stable_p12": 88,
+          "stable_three_frames_p12": 80,
+          "physical_recovered_p12": 80,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "selective": {
+          "physical_stable_p12": 88,
+          "stable_three_frames_p12": 80,
+          "physical_recovered_p12": 80,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        }
+      },
+      "candidate_omission_outcomes": {
+        "continue": {
+          "physical_stable_p12": 0,
+          "stable_three_frames_p12": 0,
+          "physical_recovered_p12": 0,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "intervene": {
+          "physical_stable_p12": 0,
+          "stable_three_frames_p12": 0,
+          "physical_recovered_p12": 0,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "selective": {
+          "physical_stable_p12": 0,
+          "stable_three_frames_p12": 0,
+          "physical_recovered_p12": 0,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        }
+      },
+      "candidate_rejection_outcomes": {
+        "continue": {
+          "physical_stable_p12": 86,
+          "stable_three_frames_p12": 79,
+          "physical_recovered_p12": 79,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "intervene": {
+          "physical_stable_p12": 88,
+          "stable_three_frames_p12": 80,
+          "physical_recovered_p12": 80,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "selective": {
+          "physical_stable_p12": 88,
+          "stable_three_frames_p12": 80,
+          "physical_recovered_p12": 80,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        }
+      }
+    }
+  },
+  "by_friction": {
+    "0.65": {
+      "n": 100,
+      "candidate_omissions": 4,
+      "candidate_coverage": 0.04,
+      "interior_gap_omissions": 0,
+      "archived_rescue_available": 1,
+      "archived_both_drop": 14,
+      "hypothetical_rescue_lost": 0,
+      "hypothetical_drop_avoided": 0,
+      "hypothetical_stability_recovery_lost_p12": 0,
+      "hypothetical_stability_recovery_gained_p12": 0,
+      "hypothetical_rescue_lost_seeds": [],
+      "all_outcomes": {
+        "continue": {
+          "physical_stable_p12": 73,
+          "stable_three_frames_p12": 63,
+          "physical_recovered_p12": 63,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 15
+        },
+        "intervene": {
+          "physical_stable_p12": 79,
+          "stable_three_frames_p12": 75,
+          "physical_recovered_p12": 75,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 14
+        },
+        "selective": {
+          "physical_stable_p12": 79,
+          "stable_three_frames_p12": 75,
+          "physical_recovered_p12": 75,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 14
+        }
+      },
+      "candidate_omission_outcomes": {
+        "continue": {
+          "physical_stable_p12": 3,
+          "stable_three_frames_p12": 3,
+          "physical_recovered_p12": 3,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        },
+        "intervene": {
+          "physical_stable_p12": 3,
+          "stable_three_frames_p12": 3,
+          "physical_recovered_p12": 3,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        },
+        "selective": {
+          "physical_stable_p12": 3,
+          "stable_three_frames_p12": 3,
+          "physical_recovered_p12": 3,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 1
+        }
+      },
+      "candidate_rejection_outcomes": {
+        "continue": {
+          "physical_stable_p12": 70,
+          "stable_three_frames_p12": 60,
+          "physical_recovered_p12": 60,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 14
+        },
+        "intervene": {
+          "physical_stable_p12": 76,
+          "stable_three_frames_p12": 72,
+          "physical_recovered_p12": 72,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 13
+        },
+        "selective": {
+          "physical_stable_p12": 76,
+          "stable_three_frames_p12": 72,
+          "physical_recovered_p12": 72,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 13
+        }
+      }
+    },
+    "1.0": {
+      "n": 84,
+      "candidate_omissions": 4,
+      "candidate_coverage": 0.047619047619047616,
+      "interior_gap_omissions": 0,
+      "archived_rescue_available": 0,
+      "archived_both_drop": 10,
+      "hypothetical_rescue_lost": 0,
+      "hypothetical_drop_avoided": 0,
+      "hypothetical_stability_recovery_lost_p12": 0,
+      "hypothetical_stability_recovery_gained_p12": 0,
+      "hypothetical_rescue_lost_seeds": [],
+      "all_outcomes": {
+        "continue": {
+          "physical_stable_p12": 71,
+          "stable_three_frames_p12": 68,
+          "physical_recovered_p12": 68,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "intervene": {
+          "physical_stable_p12": 73,
+          "stable_three_frames_p12": 73,
+          "physical_recovered_p12": 73,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "selective": {
+          "physical_stable_p12": 73,
+          "stable_three_frames_p12": 73,
+          "physical_recovered_p12": 73,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        }
+      },
+      "candidate_omission_outcomes": {
+        "continue": {
+          "physical_stable_p12": 4,
+          "stable_three_frames_p12": 4,
+          "physical_recovered_p12": 4,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "intervene": {
+          "physical_stable_p12": 4,
+          "stable_three_frames_p12": 4,
+          "physical_recovered_p12": 4,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "selective": {
+          "physical_stable_p12": 4,
+          "stable_three_frames_p12": 4,
+          "physical_recovered_p12": 4,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        }
+      },
+      "candidate_rejection_outcomes": {
+        "continue": {
+          "physical_stable_p12": 67,
+          "stable_three_frames_p12": 64,
+          "physical_recovered_p12": 64,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "intervene": {
+          "physical_stable_p12": 69,
+          "stable_three_frames_p12": 69,
+          "physical_recovered_p12": 69,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        },
+        "selective": {
+          "physical_stable_p12": 69,
+          "stable_three_frames_p12": 69,
+          "physical_recovered_p12": 69,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 10
+        }
+      }
+    },
+    "1.35": {
+      "n": 65,
+      "candidate_omissions": 2,
+      "candidate_coverage": 0.03076923076923077,
+      "interior_gap_omissions": 0,
+      "archived_rescue_available": 0,
+      "archived_both_drop": 3,
+      "hypothetical_rescue_lost": 0,
+      "hypothetical_drop_avoided": 0,
+      "hypothetical_stability_recovery_lost_p12": 0,
+      "hypothetical_stability_recovery_gained_p12": 0,
+      "hypothetical_rescue_lost_seeds": [],
+      "all_outcomes": {
+        "continue": {
+          "physical_stable_p12": 56,
+          "stable_three_frames_p12": 53,
+          "physical_recovered_p12": 53,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        },
+        "intervene": {
+          "physical_stable_p12": 60,
+          "stable_three_frames_p12": 56,
+          "physical_recovered_p12": 56,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        },
+        "selective": {
+          "physical_stable_p12": 60,
+          "stable_three_frames_p12": 56,
+          "physical_recovered_p12": 56,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        }
+      },
+      "candidate_omission_outcomes": {
+        "continue": {
+          "physical_stable_p12": 2,
+          "stable_three_frames_p12": 2,
+          "physical_recovered_p12": 2,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "intervene": {
+          "physical_stable_p12": 2,
+          "stable_three_frames_p12": 2,
+          "physical_recovered_p12": 2,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        },
+        "selective": {
+          "physical_stable_p12": 2,
+          "stable_three_frames_p12": 2,
+          "physical_recovered_p12": 2,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 0
+        }
+      },
+      "candidate_rejection_outcomes": {
+        "continue": {
+          "physical_stable_p12": 54,
+          "stable_three_frames_p12": 51,
+          "physical_recovered_p12": 51,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        },
+        "intervene": {
+          "physical_stable_p12": 58,
+          "stable_three_frames_p12": 54,
+          "physical_recovered_p12": 54,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        },
+        "selective": {
+          "physical_stable_p12": 58,
+          "stable_three_frames_p12": 54,
+          "physical_recovered_p12": 54,
+          "drop_confirmed_p12": 0,
+          "terminal_drop": 3
+        }
+      }
+    }
+  },
+  "perturbed_alarm_coverage": {
+    "alarms": 2304,
+    "strict_omissions": 383,
+    "strict_or_gap_omissions": 393,
+    "strict_fraction": 0.1662326388888889,
+    "strict_or_gap_fraction": 0.17057291666666666
+  },
+  "candidate_rule": "At least two same digits above floor at a, each present in at least two of a-3/a-2/a-1; sum of five peaks >=1 N in each prior frame. OR with frozen strict selector.",
+  "interior_gap_sensitivity": "Require same digits at a-3 and a, each present in one or both interior frames.",
+  "recovery": "Physical support and relative speed satisfy the archived criterion over three consecutive frames at p+12; same rule at each plotted offset. Drop confirmation is also exported as a separate field.",
+  "interpretation": "Descriptive replay; replaces the archived intervention branch with the matched continue branch for newly eligible episodes. No new simulation."
+}

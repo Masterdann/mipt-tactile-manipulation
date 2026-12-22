@@ -1,0 +1,110 @@
+{
+  "sample_rule": "first eight outward trials per coefficient with at least ten selected frames without cube support",
+  "support_threshold_n": 0.05,
+  "exact_replays": 24,
+  "trials": [
+    {
+      "seed": 3500,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3501,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3502,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3503,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3504,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3505,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3506,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3509,
+      "coefficient": 0.65
+    },
+    {
+      "seed": 3500,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3501,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3502,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3503,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3504,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3505,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3506,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3507,
+      "coefficient": 1.0
+    },
+    {
+      "seed": 3500,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3501,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3502,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3503,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3504,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3505,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3506,
+      "coefficient": 1.35
+    },
+    {
+      "seed": 3507,
+      "coefficient": 1.35
+    }
+  ],
+  "measured_frames": 923,
+  "selected_without_cube_support": 923,
+  "other_load_among_discordant_frames": {
+    "hand": 923,
+    "world": 0,
+    "other": 0
+  }
+}

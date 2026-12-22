@@ -1,0 +1,150 @@
+{
+  "previous": "runs/loaded-finger-yaw-v1",
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "detector_threshold_m_s": 0.011155927847358594,
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  },
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "filter": {
+    "approximation": "center",
+    "margin_mm": 8,
+    "true_positives": 19,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "true_negatives": 2673,
+    "precision": 0.76,
+    "recall": 1.0,
+    "f0_5": 0.7983193277310925
+  },
+  "routes": {
+    "ff": {
+      "sign": 1,
+      "gain": 0.23103673825027984
+    },
+    "th": {
+      "sign": 1,
+      "gain": 0.808106143419001
+    }
+  },
+  "test_seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137,
+    4138,
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147
+  ],
+  "arms": [
+    "current",
+    "contact_calibrated",
+    "short",
+    "companion",
+    "short_companion"
+  ],
+  "burst_normalized": 0.12,
+  "standard_burst_frames": 4,
+  "short_burst_frames": 2,
+  "minimum_frames_between_starts": 6,
+  "companion_support": "at least one other finger with current and recent tactile load and cube proximity"
+}

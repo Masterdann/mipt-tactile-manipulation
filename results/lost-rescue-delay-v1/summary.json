@@ -1,0 +1,35 @@
+{
+  "cases": 4,
+  "trajectories": 16,
+  "archive_bit_exact_trajectories": 8,
+  "frames": 1376,
+  "by_arm": {
+    "continue": {
+      "drops": 4,
+      "stable_by_pulse_480_ms": 0,
+      "retained_rescues": []
+    },
+    "immediate": {
+      "drops": 0,
+      "stable_by_pulse_480_ms": 0,
+      "retained_rescues": [
+        7181,
+        7231,
+        7243,
+        7261
+      ]
+    },
+    "delay_1": {
+      "drops": 3,
+      "stable_by_pulse_480_ms": 0,
+      "retained_rescues": [
+        7181
+      ]
+    },
+    "delay_2": {
+      "drops": 4,
+      "stable_by_pulse_480_ms": 0,
+      "retained_rescues": []
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# Research log and next steps
+# Research summary
 
 ## Measurements
 
@@ -18,8 +18,10 @@ The dataset contains 420 episodes. Evaluation splits are grouped by seed, and th
 4. **Angular correction after resumption.** We validated finger contact using tactile readings and proximity to the cube, then calibrated the index and thumb. Requiring another finger in support reduced repeated support losses for the 160 ms correction relative to the same correction without the additional requirement. Drop outcomes in that experiment preceded completion of the ramp.
 5. **Directed grip reinforcement during the pause.** The first study tested a tactile unloading rule. A second used cube proximity when the tactile rule could identify no qualifying target. In the 256-seed replication, directed reinforcement reduced falls from 279 to 269 out of 768 trials with the upward pulse. With the outward pulse, both the existing and directed policies had 188 falls out of 768. The main effect across directions fell short of the preregistered adoption criteria. [Protocol](results/pause-boost-replication/protocol.json) · [Results and intervals](results/pause-boost-replication/summary.json)
 
-## Next experiments
+## Final findings
 
-- Measure whether the tactile predictor can warn of a future support loss earlier at a fixed false-alarm budget. In the replication, the velocity-change detector already reacted in the first post-pulse frame for 761 of 768 trials in each direction.
-- Freeze the intervention and the verified ramp. Compare persistence, the current detector, and the tactile predictor on new seeds. Evaluate false alarms and lead time together with falls, recovery, and yaw.
-- Evaluate the information gap between simulator state and physical sensing. A hardware claim requires real-hand trials and calibrated sensing. An RGB-D extension could use a pose estimate under occlusion, building on MathMap QA.
+- **Reactive regrasp in simulation.** In 2,304 paired perturbed episodes, triggering the same regrasp at Δv instead of continuing prevented 87 falls and introduced 13. Falls declined from 543 to 469, an absolute reduction of 3.21 percentage points (95% seed-clustered CI, 2.34 to 4.12). [Paired results](results/support-gap-gate-v1/summary.json)
+- **Alert substitution within budget.** In the 800 ms ramp, a frozen rule combining tactile and kinematic scores with a recalibrated Δv threshold gained nine useful warnings and lost one compared with Δv. It met both false-alarm caps and covered 7 of 621 late losses. [Alert substitution](results/reallocated-coverage-v1/summary.json)
+- **Final signal comparison.** On 384 new seeds, adding signed cube motion and tactile load transfer increased late-loss coverage from 123 to 175 of 619. The expanded rule exceeded the no-pulse control cap (113 versus 96) and retained only 13 of 24 useful Δv alerts. Neither candidate met the criteria for a closed-loop test. [Final comparison](results/directional-coverage-v1/summary.json)
+
+The study establishes a benefit from reactive regrasping in the tested simulation. Whether a budget-compliant advance warning improves closed-loop recovery and rotation remains open. Physical transfer would require calibrated sensing, measured latency and repeated hardware trials. [Scientific report](INFORME_CIENTIFICO.md)

@@ -1,0 +1,49 @@
+{
+  "source": "runs/explicit-forecast-support-v1",
+  "retrospective_only": true,
+  "anchor_frame": 15,
+  "steps_inside": 3,
+  "resumptions": 406,
+  "supported_and_stable_resumptions": 349,
+  "resumptions_after_confirmed_drop": 28,
+  "resumptions_with_zero_cube_contacts": 32,
+  "selected_radius_m": 0.05,
+  "radii_m": {
+    "0.02": {
+      "all_resumptions_inside": 224,
+      "supported_and_stable_resumptions_inside": 197,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    },
+    "0.025": {
+      "all_resumptions_inside": 261,
+      "supported_and_stable_resumptions_inside": 234,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    },
+    "0.03": {
+      "all_resumptions_inside": 288,
+      "supported_and_stable_resumptions_inside": 261,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    },
+    "0.035": {
+      "all_resumptions_inside": 316,
+      "supported_and_stable_resumptions_inside": 289,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    },
+    "0.04": {
+      "all_resumptions_inside": 339,
+      "supported_and_stable_resumptions_inside": 312,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    },
+    "0.05": {
+      "all_resumptions_inside": 363,
+      "supported_and_stable_resumptions_inside": 336,
+      "resumptions_after_confirmed_drop_inside": 0,
+      "resumptions_with_zero_cube_contacts_inside": 4
+    }
+  }
+}

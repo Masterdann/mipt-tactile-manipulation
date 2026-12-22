@@ -1,0 +1,16 @@
+{
+  "thresholds": {
+    "velocity_change": 0.011155927847358594,
+    "unloading": null
+  },
+  "development_limits": {
+    "false_alarm": 78,
+    "control_alarm": 4
+  },
+  "development_search": {
+    "unloading": {
+      "candidates_including_no_alarm": 156,
+      "feasible_including_no_alarm": 1
+    }
+  }
+}

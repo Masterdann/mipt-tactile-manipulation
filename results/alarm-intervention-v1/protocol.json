@@ -1,0 +1,172 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "source": "runs/yaw-dose-v1",
+  "seeds": [
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215,
+    5216,
+    5217,
+    5218,
+    5219,
+    5220,
+    5221,
+    5222,
+    5223,
+    5224,
+    5225,
+    5226,
+    5227,
+    5228,
+    5229,
+    5230,
+    5231,
+    5232,
+    5233,
+    5234,
+    5235,
+    5236,
+    5237,
+    5238,
+    5239,
+    5240,
+    5241,
+    5242,
+    5243,
+    5244,
+    5245,
+    5246,
+    5247,
+    5248,
+    5249,
+    5250,
+    5251,
+    5252,
+    5253,
+    5254,
+    5255,
+    5256,
+    5257,
+    5258,
+    5259,
+    5260,
+    5261,
+    5262,
+    5263
+  ],
+  "frictions": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "arms": {
+    "continue": "feedback",
+    "intervene": "regrasp"
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  },
+  "threshold_m_s": 0.011155927847358594,
+  "filter": {
+    "approximation": "center",
+    "margin_mm": 8,
+    "true_positives": 19,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "true_negatives": 2673,
+    "precision": 0.76,
+    "recall": 1.0,
+    "f0_5": 0.7983193277310925
+  },
+  "routes": {
+    "ff": {
+      "sign": 1,
+      "gain": 0.23103673825027984
+    },
+    "th": {
+      "sign": 1,
+      "gain": 0.808106143419001
+    }
+  },
+  "angular_burst_normalized": 0.12,
+  "angular_burst_frames": 4,
+  "minimum_frames_between_angular_starts": 6,
+  "require_companion": true,
+  "pulse_profiles_n": {
+    "control": [
+      0.0
+    ],
+    "abrupt": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "ramp": [
+      0.4444444444444444,
+      0.8888888888888888,
+      1.3333333333333333,
+      1.7777777777777777,
+      2.2222222222222223,
+      2.6666666666666665,
+      3.111111111111111,
+      3.5555555555555554
+    ]
+  },
+  "pulse_direction_world": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "pulse_start": "evaluation_start(seed); force on action p after observing frame p",
+  "alarm": "First eligible fixed \u0394v alarm. Same online input and score through the alarm.",
+  "intervention": "Frozen guarded yaw-dose regrasp, with no additional closure beyond the frozen maneuver",
+  "primary": "Intervene minus continue drop risk across all abrupt and ramp pairs",
+  "recovery": "Standard physical-grasp recovery by pulse start + 12 frames, regardless of preceding loss",
+  "low_support_after_alarm_s": "Count physical support <2 at frames a+1 through a+12 times 0.04 s, complete windows",
+  "alarm_features": {
+    "unloading_history_frames": 3,
+    "unloading_group_threshold": 0.25,
+    "delta_v_group_threshold_m_s": 0.02231185569471719,
+    "support_group_threshold": 2,
+    "grasp_margin_m": "Frozen zone radius less distance to palm-relative anchor at frame 15"
+  },
+  "bootstrap": {
+    "unit": "seed, retaining all friction and scenario rows",
+    "reps": 5000,
+    "seed": 80176,
+    "confidence": 0.95,
+    "delta": "intervene minus continue"
+  },
+  "step_s": 0.04,
+  "terminal_frame": 85
+}

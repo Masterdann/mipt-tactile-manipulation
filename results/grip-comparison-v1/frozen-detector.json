@@ -1,0 +1,5649 @@
+{
+  "selected": {
+    "scorer": "velocity_change",
+    "threshold": 0.011155927847358594,
+    "timely": 554,
+    "timely_by_case": {
+      "lateral": 174,
+      "upward": 190,
+      "outward": 190
+    },
+    "control_alarms": 5,
+    "pre_pulse_alarms": 6,
+    "late": 2,
+    "median_latency_steps": 1.0
+  },
+  "control_episodes": 192,
+  "disturbed_episodes": 576,
+  "grid_quantiles": 201,
+  "candidates": [
+    {
+      "scorer": "speed",
+      "threshold": 7.513202979068361e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 5.955342354667438e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 9.051969591215983e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.2271640134430145e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.4794511619718492e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.7029433404016844e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.9577013162820984e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 2.467478119063045e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 3.950352224383408e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 8.549081417570088e-05,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00014395286582044828,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00018483217419072888,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00021240500189643408,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00023268310386358597,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00025342819671096293,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00027079599546349137,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0002864650880370235,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00030407024684887026,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0003224960294674132,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0003451598566306175,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00036232809906136797,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00037681099764274857,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0004007436783044635,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00042536528381043677,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00044375341708343356,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0004593194618618561,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000474904072708559,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0004899131293315561,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005073029655333905,
+      "timely": 6,
+      "timely_by_case": {
+        "lateral": 2,
+        "upward": 2,
+        "outward": 2
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 570,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005251925329673182,
+      "timely": 6,
+      "timely_by_case": {
+        "lateral": 2,
+        "upward": 2,
+        "outward": 2
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 570,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005418670833621368,
+      "timely": 9,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 3,
+        "outward": 3
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 567,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005546675491129607,
+      "timely": 9,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 3,
+        "outward": 3
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 567,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000570870518637109,
+      "timely": 9,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 3,
+        "outward": 3
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 567,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005832092177000091,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0005982031914038876,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006115496481061853,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006230280365097573,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006372224106298115,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006515595727348021,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000666544898463663,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006804578008665458,
+      "timely": 15,
+      "timely_by_case": {
+        "lateral": 5,
+        "upward": 5,
+        "outward": 5
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 561,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0006938270679204121,
+      "timely": 15,
+      "timely_by_case": {
+        "lateral": 5,
+        "upward": 5,
+        "outward": 5
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 561,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007070145333997939,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007196344747730001,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007318272406499299,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007454190811287027,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007585463239288611,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000769996977841583,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007815378254004878,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0007951278470595652,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008059188385822838,
+      "timely": 18,
+      "timely_by_case": {
+        "lateral": 6,
+        "upward": 6,
+        "outward": 6
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 558,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008165377918201039,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008281605117705709,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008393531925267306,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008503725022835063,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008623957145383741,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008737134297747403,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008838030488051943,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0008945516899188905,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009074617184615238,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009203330709263696,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009321386486828236,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009452727007918225,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000958406750434355,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009693897191130034,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.000980829219171826,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0009942136376178091,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010067823955789473,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010189697175855713,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010307069328268962,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010445365265239037,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010564016188939383,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010710401412435148,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0010856550504920904,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0011016164109804115,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0011194494836770565,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.001137166386278087,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0011538788850029627,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0011731314410196381,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0011913740286670369,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0012146949501871695,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0012302892407097708,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.001247957672910909,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0012677976287584246,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0012889264214419223,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.001311294305333715,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.001332188191555742,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0013536987454933183,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0013782795871853232,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0014004982402250163,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0014291901375668992,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0014552310528582074,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0014818500761427749,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0015119617822101652,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0015432784040989148,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0015790480884843052,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0016185802871170115,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0016528791561981554,
+      "timely": 54,
+      "timely_by_case": {
+        "lateral": 18,
+        "upward": 18,
+        "outward": 18
+      },
+      "control_alarms": 188,
+      "pre_pulse_alarms": 522,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0016944399869398218,
+      "timely": 54,
+      "timely_by_case": {
+        "lateral": 18,
+        "upward": 18,
+        "outward": 18
+      },
+      "control_alarms": 187,
+      "pre_pulse_alarms": 522,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0017314589060758957,
+      "timely": 57,
+      "timely_by_case": {
+        "lateral": 19,
+        "upward": 19,
+        "outward": 19
+      },
+      "control_alarms": 187,
+      "pre_pulse_alarms": 519,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0017744764376903303,
+      "timely": 57,
+      "timely_by_case": {
+        "lateral": 19,
+        "upward": 19,
+        "outward": 19
+      },
+      "control_alarms": 187,
+      "pre_pulse_alarms": 519,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0018140847151972763,
+      "timely": 57,
+      "timely_by_case": {
+        "lateral": 19,
+        "upward": 19,
+        "outward": 19
+      },
+      "control_alarms": 187,
+      "pre_pulse_alarms": 519,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0018556617194158817,
+      "timely": 60,
+      "timely_by_case": {
+        "lateral": 20,
+        "upward": 20,
+        "outward": 20
+      },
+      "control_alarms": 186,
+      "pre_pulse_alarms": 516,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0018940055225309177,
+      "timely": 63,
+      "timely_by_case": {
+        "lateral": 21,
+        "upward": 21,
+        "outward": 21
+      },
+      "control_alarms": 186,
+      "pre_pulse_alarms": 513,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0019352470481683245,
+      "timely": 63,
+      "timely_by_case": {
+        "lateral": 21,
+        "upward": 21,
+        "outward": 21
+      },
+      "control_alarms": 186,
+      "pre_pulse_alarms": 513,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.001973456010885617,
+      "timely": 63,
+      "timely_by_case": {
+        "lateral": 21,
+        "upward": 21,
+        "outward": 21
+      },
+      "control_alarms": 185,
+      "pre_pulse_alarms": 513,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0020233824526008177,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 185,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0020670619552877858,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 185,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0021076099819414902,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 185,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0021466716480697296,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 185,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0021836051666753033,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0022208386107440766,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002264895255996749,
+      "timely": 69,
+      "timely_by_case": {
+        "lateral": 23,
+        "upward": 23,
+        "outward": 23
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 507,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00231003495005345,
+      "timely": 72,
+      "timely_by_case": {
+        "lateral": 24,
+        "upward": 24,
+        "outward": 24
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 504,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00235181291404697,
+      "timely": 72,
+      "timely_by_case": {
+        "lateral": 24,
+        "upward": 24,
+        "outward": 24
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 504,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0024009660047207737,
+      "timely": 78,
+      "timely_by_case": {
+        "lateral": 26,
+        "upward": 26,
+        "outward": 26
+      },
+      "control_alarms": 183,
+      "pre_pulse_alarms": 498,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0024440073977918058,
+      "timely": 87,
+      "timely_by_case": {
+        "lateral": 29,
+        "upward": 29,
+        "outward": 29
+      },
+      "control_alarms": 182,
+      "pre_pulse_alarms": 489,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002489488706042871,
+      "timely": 87,
+      "timely_by_case": {
+        "lateral": 29,
+        "upward": 29,
+        "outward": 29
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 489,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002547978907677977,
+      "timely": 90,
+      "timely_by_case": {
+        "lateral": 30,
+        "upward": 30,
+        "outward": 30
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 486,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0026007925513417077,
+      "timely": 96,
+      "timely_by_case": {
+        "lateral": 32,
+        "upward": 32,
+        "outward": 32
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 480,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0026490188787018517,
+      "timely": 99,
+      "timely_by_case": {
+        "lateral": 33,
+        "upward": 33,
+        "outward": 33
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 477,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0027037617344253823,
+      "timely": 99,
+      "timely_by_case": {
+        "lateral": 33,
+        "upward": 33,
+        "outward": 33
+      },
+      "control_alarms": 180,
+      "pre_pulse_alarms": 477,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002766998464385034,
+      "timely": 99,
+      "timely_by_case": {
+        "lateral": 33,
+        "upward": 33,
+        "outward": 33
+      },
+      "control_alarms": 179,
+      "pre_pulse_alarms": 477,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002831613050295697,
+      "timely": 108,
+      "timely_by_case": {
+        "lateral": 36,
+        "upward": 36,
+        "outward": 36
+      },
+      "control_alarms": 179,
+      "pre_pulse_alarms": 468,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.002891284599768784,
+      "timely": 120,
+      "timely_by_case": {
+        "lateral": 40,
+        "upward": 40,
+        "outward": 40
+      },
+      "control_alarms": 176,
+      "pre_pulse_alarms": 456,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0029606234391434563,
+      "timely": 132,
+      "timely_by_case": {
+        "lateral": 44,
+        "upward": 44,
+        "outward": 44
+      },
+      "control_alarms": 175,
+      "pre_pulse_alarms": 444,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0030336173961592714,
+      "timely": 138,
+      "timely_by_case": {
+        "lateral": 46,
+        "upward": 46,
+        "outward": 46
+      },
+      "control_alarms": 174,
+      "pre_pulse_alarms": 438,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0030916985724060444,
+      "timely": 144,
+      "timely_by_case": {
+        "lateral": 48,
+        "upward": 48,
+        "outward": 48
+      },
+      "control_alarms": 174,
+      "pre_pulse_alarms": 432,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.003168227163907009,
+      "timely": 162,
+      "timely_by_case": {
+        "lateral": 54,
+        "upward": 54,
+        "outward": 54
+      },
+      "control_alarms": 171,
+      "pre_pulse_alarms": 414,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.003236673690319852,
+      "timely": 162,
+      "timely_by_case": {
+        "lateral": 54,
+        "upward": 54,
+        "outward": 54
+      },
+      "control_alarms": 170,
+      "pre_pulse_alarms": 414,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.003318568687111507,
+      "timely": 165,
+      "timely_by_case": {
+        "lateral": 55,
+        "upward": 55,
+        "outward": 55
+      },
+      "control_alarms": 169,
+      "pre_pulse_alarms": 411,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.003394461159841345,
+      "timely": 168,
+      "timely_by_case": {
+        "lateral": 56,
+        "upward": 56,
+        "outward": 56
+      },
+      "control_alarms": 167,
+      "pre_pulse_alarms": 408,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0034731699350368686,
+      "timely": 183,
+      "timely_by_case": {
+        "lateral": 61,
+        "upward": 61,
+        "outward": 61
+      },
+      "control_alarms": 162,
+      "pre_pulse_alarms": 393,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0035424501733530168,
+      "timely": 189,
+      "timely_by_case": {
+        "lateral": 63,
+        "upward": 63,
+        "outward": 63
+      },
+      "control_alarms": 162,
+      "pre_pulse_alarms": 387,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0036348480782193594,
+      "timely": 198,
+      "timely_by_case": {
+        "lateral": 66,
+        "upward": 66,
+        "outward": 66
+      },
+      "control_alarms": 161,
+      "pre_pulse_alarms": 378,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0037176700445385137,
+      "timely": 204,
+      "timely_by_case": {
+        "lateral": 68,
+        "upward": 68,
+        "outward": 68
+      },
+      "control_alarms": 159,
+      "pre_pulse_alarms": 372,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0038189214003013596,
+      "timely": 216,
+      "timely_by_case": {
+        "lateral": 72,
+        "upward": 72,
+        "outward": 72
+      },
+      "control_alarms": 155,
+      "pre_pulse_alarms": 360,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0039049230523484375,
+      "timely": 231,
+      "timely_by_case": {
+        "lateral": 77,
+        "upward": 77,
+        "outward": 77
+      },
+      "control_alarms": 154,
+      "pre_pulse_alarms": 345,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004001953252163618,
+      "timely": 240,
+      "timely_by_case": {
+        "lateral": 80,
+        "upward": 80,
+        "outward": 80
+      },
+      "control_alarms": 153,
+      "pre_pulse_alarms": 336,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0041134095952695265,
+      "timely": 249,
+      "timely_by_case": {
+        "lateral": 83,
+        "upward": 83,
+        "outward": 83
+      },
+      "control_alarms": 153,
+      "pre_pulse_alarms": 327,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004234530006402668,
+      "timely": 252,
+      "timely_by_case": {
+        "lateral": 84,
+        "upward": 84,
+        "outward": 84
+      },
+      "control_alarms": 151,
+      "pre_pulse_alarms": 324,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004339499544807579,
+      "timely": 267,
+      "timely_by_case": {
+        "lateral": 89,
+        "upward": 89,
+        "outward": 89
+      },
+      "control_alarms": 149,
+      "pre_pulse_alarms": 309,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00445049457069792,
+      "timely": 273,
+      "timely_by_case": {
+        "lateral": 91,
+        "upward": 91,
+        "outward": 91
+      },
+      "control_alarms": 148,
+      "pre_pulse_alarms": 303,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004581255518582206,
+      "timely": 282,
+      "timely_by_case": {
+        "lateral": 94,
+        "upward": 94,
+        "outward": 94
+      },
+      "control_alarms": 146,
+      "pre_pulse_alarms": 294,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004702013239077553,
+      "timely": 291,
+      "timely_by_case": {
+        "lateral": 97,
+        "upward": 97,
+        "outward": 97
+      },
+      "control_alarms": 141,
+      "pre_pulse_alarms": 285,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.004858293648684786,
+      "timely": 297,
+      "timely_by_case": {
+        "lateral": 99,
+        "upward": 99,
+        "outward": 99
+      },
+      "control_alarms": 138,
+      "pre_pulse_alarms": 279,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.005034446546740759,
+      "timely": 300,
+      "timely_by_case": {
+        "lateral": 100,
+        "upward": 100,
+        "outward": 100
+      },
+      "control_alarms": 135,
+      "pre_pulse_alarms": 276,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.005212515908899554,
+      "timely": 306,
+      "timely_by_case": {
+        "lateral": 102,
+        "upward": 102,
+        "outward": 102
+      },
+      "control_alarms": 131,
+      "pre_pulse_alarms": 270,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.005432341289891759,
+      "timely": 315,
+      "timely_by_case": {
+        "lateral": 105,
+        "upward": 105,
+        "outward": 105
+      },
+      "control_alarms": 126,
+      "pre_pulse_alarms": 261,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0056509116065978394,
+      "timely": 321,
+      "timely_by_case": {
+        "lateral": 107,
+        "upward": 107,
+        "outward": 107
+      },
+      "control_alarms": 123,
+      "pre_pulse_alarms": 255,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.005863749692428255,
+      "timely": 324,
+      "timely_by_case": {
+        "lateral": 108,
+        "upward": 108,
+        "outward": 108
+      },
+      "control_alarms": 120,
+      "pre_pulse_alarms": 252,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.006127996004540771,
+      "timely": 327,
+      "timely_by_case": {
+        "lateral": 109,
+        "upward": 109,
+        "outward": 109
+      },
+      "control_alarms": 117,
+      "pre_pulse_alarms": 249,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.006362895837093543,
+      "timely": 336,
+      "timely_by_case": {
+        "lateral": 112,
+        "upward": 112,
+        "outward": 112
+      },
+      "control_alarms": 115,
+      "pre_pulse_alarms": 240,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.006631111174745988,
+      "timely": 345,
+      "timely_by_case": {
+        "lateral": 115,
+        "upward": 115,
+        "outward": 115
+      },
+      "control_alarms": 110,
+      "pre_pulse_alarms": 231,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00690739684058096,
+      "timely": 354,
+      "timely_by_case": {
+        "lateral": 118,
+        "upward": 118,
+        "outward": 118
+      },
+      "control_alarms": 104,
+      "pre_pulse_alarms": 222,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.007226676760369031,
+      "timely": 372,
+      "timely_by_case": {
+        "lateral": 124,
+        "upward": 124,
+        "outward": 124
+      },
+      "control_alarms": 100,
+      "pre_pulse_alarms": 204,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00754457617372858,
+      "timely": 387,
+      "timely_by_case": {
+        "lateral": 129,
+        "upward": 129,
+        "outward": 129
+      },
+      "control_alarms": 89,
+      "pre_pulse_alarms": 189,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.007885801240678614,
+      "timely": 389,
+      "timely_by_case": {
+        "lateral": 129,
+        "upward": 130,
+        "outward": 130
+      },
+      "control_alarms": 86,
+      "pre_pulse_alarms": 186,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00831420358366948,
+      "timely": 389,
+      "timely_by_case": {
+        "lateral": 129,
+        "upward": 130,
+        "outward": 130
+      },
+      "control_alarms": 82,
+      "pre_pulse_alarms": 186,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.008717016551703828,
+      "timely": 400,
+      "timely_by_case": {
+        "lateral": 132,
+        "upward": 134,
+        "outward": 134
+      },
+      "control_alarms": 75,
+      "pre_pulse_alarms": 174,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.00917963810792059,
+      "timely": 402,
+      "timely_by_case": {
+        "lateral": 132,
+        "upward": 135,
+        "outward": 135
+      },
+      "control_alarms": 72,
+      "pre_pulse_alarms": 171,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.009607946844059755,
+      "timely": 410,
+      "timely_by_case": {
+        "lateral": 134,
+        "upward": 138,
+        "outward": 138
+      },
+      "control_alarms": 70,
+      "pre_pulse_alarms": 162,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.010241910200290642,
+      "timely": 413,
+      "timely_by_case": {
+        "lateral": 133,
+        "upward": 140,
+        "outward": 140
+      },
+      "control_alarms": 65,
+      "pre_pulse_alarms": 156,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.010787933459795201,
+      "timely": 414,
+      "timely_by_case": {
+        "lateral": 132,
+        "upward": 141,
+        "outward": 141
+      },
+      "control_alarms": 64,
+      "pre_pulse_alarms": 153,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.011408925749841693,
+      "timely": 413,
+      "timely_by_case": {
+        "lateral": 127,
+        "upward": 143,
+        "outward": 143
+      },
+      "control_alarms": 63,
+      "pre_pulse_alarms": 147,
+      "late": 4,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.012026340144473785,
+      "timely": 415,
+      "timely_by_case": {
+        "lateral": 125,
+        "upward": 145,
+        "outward": 145
+      },
+      "control_alarms": 60,
+      "pre_pulse_alarms": 141,
+      "late": 5,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.012780138846960363,
+      "timely": 423,
+      "timely_by_case": {
+        "lateral": 125,
+        "upward": 149,
+        "outward": 149
+      },
+      "control_alarms": 56,
+      "pre_pulse_alarms": 129,
+      "late": 4,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.013552158117933324,
+      "timely": 429,
+      "timely_by_case": {
+        "lateral": 123,
+        "upward": 153,
+        "outward": 153
+      },
+      "control_alarms": 52,
+      "pre_pulse_alarms": 117,
+      "late": 7,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.01433375374515023,
+      "timely": 441,
+      "timely_by_case": {
+        "lateral": 123,
+        "upward": 159,
+        "outward": 159
+      },
+      "control_alarms": 50,
+      "pre_pulse_alarms": 99,
+      "late": 8,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.015207833998780864,
+      "timely": 450,
+      "timely_by_case": {
+        "lateral": 116,
+        "upward": 167,
+        "outward": 167
+      },
+      "control_alarms": 45,
+      "pre_pulse_alarms": 75,
+      "late": 11,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.01620965188258721,
+      "timely": 451,
+      "timely_by_case": {
+        "lateral": 109,
+        "upward": 171,
+        "outward": 171
+      },
+      "control_alarms": 39,
+      "pre_pulse_alarms": 63,
+      "late": 13,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0171530921696774,
+      "timely": 450,
+      "timely_by_case": {
+        "lateral": 104,
+        "upward": 173,
+        "outward": 173
+      },
+      "control_alarms": 35,
+      "pre_pulse_alarms": 57,
+      "late": 8,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.01833483523466089,
+      "timely": 448,
+      "timely_by_case": {
+        "lateral": 90,
+        "upward": 179,
+        "outward": 179
+      },
+      "control_alarms": 20,
+      "pre_pulse_alarms": 39,
+      "late": 6,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.019751964477065752,
+      "timely": 446,
+      "timely_by_case": {
+        "lateral": 75,
+        "upward": 185,
+        "outward": 186
+      },
+      "control_alarms": 9,
+      "pre_pulse_alarms": 18,
+      "late": 7,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.021874291778706062,
+      "timely": 440,
+      "timely_by_case": {
+        "lateral": 63,
+        "upward": 188,
+        "outward": 189
+      },
+      "control_alarms": 4,
+      "pre_pulse_alarms": 9,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.02404833804170184,
+      "timely": 431,
+      "timely_by_case": {
+        "lateral": 52,
+        "upward": 188,
+        "outward": 191
+      },
+      "control_alarms": 1,
+      "pre_pulse_alarms": 3,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.027311966929053032,
+      "timely": 422,
+      "timely_by_case": {
+        "lateral": 42,
+        "upward": 188,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.030917002966483725,
+      "timely": 418,
+      "timely_by_case": {
+        "lateral": 38,
+        "upward": 188,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.034825815442343006,
+      "timely": 413,
+      "timely_by_case": {
+        "lateral": 34,
+        "upward": 187,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.03926261948486167,
+      "timely": 406,
+      "timely_by_case": {
+        "lateral": 29,
+        "upward": 185,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.044759398460441635,
+      "timely": 400,
+      "timely_by_case": {
+        "lateral": 29,
+        "upward": 179,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.0506570183940375,
+      "timely": 397,
+      "timely_by_case": {
+        "lateral": 26,
+        "upward": 179,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.05736313000595163,
+      "timely": 391,
+      "timely_by_case": {
+        "lateral": 23,
+        "upward": 176,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.07769780913248386,
+      "timely": 378,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 171,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.10289171465076276,
+      "timely": 364,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 165,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.13607985368054734,
+      "timely": 355,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 162,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.17770616942093026,
+      "timely": 343,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 150,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 5,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.2189590609788239,
+      "timely": 333,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 140,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 6,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.2774934982544662,
+      "timely": 305,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 131,
+        "outward": 173
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 14,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.33514325245599824,
+      "timely": 244,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 99,
+        "outward": 145
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 25,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.4042764267986235,
+      "timely": 171,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 68,
+        "outward": 103
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 38,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.5378883307113171,
+      "timely": 114,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 56,
+        "outward": 58
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 41,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 0.7457953325937807,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 43,
+        "outward": 2
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 84,
+      "median_latency_steps": 2.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.0551974215246824,
+      "timely": 31,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 31,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 97,
+      "median_latency_steps": 2.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.421464027735642,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 27,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 95,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 1.8048500020060148,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 24,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 90,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 2.2360341599834745,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 21,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 73,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 2.7213711000240575,
+      "timely": 16,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 16,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 59,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 3.311917963429424,
+      "timely": 11,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 11,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 52,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "speed",
+      "threshold": 4.271681670075511,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 28,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "speed",
+      "threshold": 6.990002736615865,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 1,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.7811979202643776e-08,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.2481863638593534e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.756857654469175e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.231815964631122e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.207088813542415e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.690090564243827e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.076290773337998e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.628919958534435e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 9.74150541137385e-07,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.0803838586030194e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.236157138475426e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.371968890778142e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.5506450048988023e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.7663765022461432e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.9421386329251243e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.219249157470906e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.482276623535336e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.7466942985045815e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.948244803510078e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.136555423957041e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.381483493916433e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.72609414514885e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.106242931803027e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.399228849460802e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.828172049343236e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.345528603375393e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.700281323246999e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.101207501013101e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.4844202553247774e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.040887952000236e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.550461680111897e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.116193255456985e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.752454088782706e-06,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 576,
+      "late": 0,
+      "median_latency_steps": null
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 9.38281264935712e-06,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 9.911851758928502e-06,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.0559858505418024e-05,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.111598844307852e-05,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.1782982687980461e-05,
+      "timely": 3,
+      "timely_by_case": {
+        "lateral": 1,
+        "upward": 1,
+        "outward": 1
+      },
+      "control_alarms": 192,
+      "pre_pulse_alarms": 573,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.2506968658246801e-05,
+      "timely": 6,
+      "timely_by_case": {
+        "lateral": 2,
+        "upward": 2,
+        "outward": 2
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 570,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.3288818689884352e-05,
+      "timely": 9,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 3,
+        "outward": 3
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 567,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.4074392178315345e-05,
+      "timely": 9,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 3,
+        "outward": 3
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 567,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.4770684603219897e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.5486114870423202e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.628205795888405e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.6985270283914595e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.7882770185240067e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.8734198873618105e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.9740255622945534e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.0727557153464688e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.1633316581055676e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.27370945441596e-05,
+      "timely": 12,
+      "timely_by_case": {
+        "lateral": 4,
+        "upward": 4,
+        "outward": 4
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 564,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.3782678963034734e-05,
+      "timely": 15,
+      "timely_by_case": {
+        "lateral": 5,
+        "upward": 5,
+        "outward": 5
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 561,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.497017192871509e-05,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.622271622037709e-05,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.762488310480879e-05,
+      "timely": 21,
+      "timely_by_case": {
+        "lateral": 7,
+        "upward": 7,
+        "outward": 7
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 555,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 2.8943343785140686e-05,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.0220398687191776e-05,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.169773942624693e-05,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.31600791537229e-05,
+      "timely": 24,
+      "timely_by_case": {
+        "lateral": 8,
+        "upward": 8,
+        "outward": 8
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 552,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.477358543525196e-05,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.6258916787490797e-05,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.8003569218782754e-05,
+      "timely": 27,
+      "timely_by_case": {
+        "lateral": 9,
+        "upward": 9,
+        "outward": 9
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 549,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 3.9751704471794606e-05,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.1788545319815854e-05,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.364964008291806e-05,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.5523267383465864e-05,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.729954486483255e-05,
+      "timely": 30,
+      "timely_by_case": {
+        "lateral": 10,
+        "upward": 10,
+        "outward": 10
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 546,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 4.928802196478734e-05,
+      "timely": 33,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 11,
+        "outward": 11
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 543,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.142117300768704e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.3657132839706105e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.5829247413585926e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 5.827417065743166e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.0602380696976513e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.312497133313864e-05,
+      "timely": 36,
+      "timely_by_case": {
+        "lateral": 12,
+        "upward": 12,
+        "outward": 12
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 540,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.539739228450525e-05,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.825260300789604e-05,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.15255729273772e-05,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.39653995387285e-05,
+      "timely": 39,
+      "timely_by_case": {
+        "lateral": 13,
+        "upward": 13,
+        "outward": 13
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 537,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.696145266164471e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 7.98841132544116e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.290549716581228e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.620382634085084e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 8.964490759505599e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 9.341752009212535e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 9.7536122888476e-05,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00010140798563936452,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00010541523146044397,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00010947183132011332,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0001136467964779632,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0001176563548342155,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00012226889021556243,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0001268215320378094,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00013143752761837603,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00013643844106577061,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00014092167162618434,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 191,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00014586503421851166,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00015150625322806095,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00015669788634456162,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0001621987832736838,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00016834477586471198,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00017495023828613109,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00018099598998846367,
+      "timely": 42,
+      "timely_by_case": {
+        "lateral": 14,
+        "upward": 14,
+        "outward": 14
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 534,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00018663567774337086,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00019206722692408527,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00019840259161530755,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00020485702468568602,
+      "timely": 45,
+      "timely_by_case": {
+        "lateral": 15,
+        "upward": 15,
+        "outward": 15
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 531,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00021162203197309495,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00021990597056634786,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0002279818721816168,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00023596718349481303,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0002450159456027182,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00025434893825296826,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.000263448058795241,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0002734976005834176,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00028235163891590187,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00029181364029933046,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0003037669483477801,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00031452283938108257,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00032507137415155,
+      "timely": 48,
+      "timely_by_case": {
+        "lateral": 16,
+        "upward": 16,
+        "outward": 16
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 528,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0003372326166975864,
+      "timely": 51,
+      "timely_by_case": {
+        "lateral": 17,
+        "upward": 17,
+        "outward": 17
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 525,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0003504870917612669,
+      "timely": 51,
+      "timely_by_case": {
+        "lateral": 17,
+        "upward": 17,
+        "outward": 17
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 525,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00036432833782162953,
+      "timely": 54,
+      "timely_by_case": {
+        "lateral": 18,
+        "upward": 18,
+        "outward": 18
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 522,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0003795490016886329,
+      "timely": 57,
+      "timely_by_case": {
+        "lateral": 19,
+        "upward": 19,
+        "outward": 19
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 519,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0003950973417025944,
+      "timely": 60,
+      "timely_by_case": {
+        "lateral": 20,
+        "upward": 20,
+        "outward": 20
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 516,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0004093079931589036,
+      "timely": 66,
+      "timely_by_case": {
+        "lateral": 22,
+        "upward": 22,
+        "outward": 22
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 510,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0004249085847043517,
+      "timely": 72,
+      "timely_by_case": {
+        "lateral": 24,
+        "upward": 24,
+        "outward": 24
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 504,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.00044217523966243606,
+      "timely": 75,
+      "timely_by_case": {
+        "lateral": 25,
+        "upward": 25,
+        "outward": 25
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 501,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0004575931049840713,
+      "timely": 78,
+      "timely_by_case": {
+        "lateral": 26,
+        "upward": 26,
+        "outward": 26
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 498,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0004758734978693958,
+      "timely": 84,
+      "timely_by_case": {
+        "lateral": 28,
+        "upward": 28,
+        "outward": 28
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 492,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0004940718945125693,
+      "timely": 90,
+      "timely_by_case": {
+        "lateral": 30,
+        "upward": 30,
+        "outward": 30
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 486,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0005106418736791915,
+      "timely": 96,
+      "timely_by_case": {
+        "lateral": 32,
+        "upward": 32,
+        "outward": 32
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 480,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0005286547737250234,
+      "timely": 105,
+      "timely_by_case": {
+        "lateral": 35,
+        "upward": 35,
+        "outward": 35
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 471,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0005508821183524806,
+      "timely": 108,
+      "timely_by_case": {
+        "lateral": 36,
+        "upward": 36,
+        "outward": 36
+      },
+      "control_alarms": 190,
+      "pre_pulse_alarms": 468,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0005711410486993304,
+      "timely": 120,
+      "timely_by_case": {
+        "lateral": 40,
+        "upward": 40,
+        "outward": 40
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 456,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0005944290562601508,
+      "timely": 129,
+      "timely_by_case": {
+        "lateral": 43,
+        "upward": 43,
+        "outward": 43
+      },
+      "control_alarms": 189,
+      "pre_pulse_alarms": 447,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0006207275251863969,
+      "timely": 135,
+      "timely_by_case": {
+        "lateral": 45,
+        "upward": 45,
+        "outward": 45
+      },
+      "control_alarms": 188,
+      "pre_pulse_alarms": 441,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0006497184894118567,
+      "timely": 147,
+      "timely_by_case": {
+        "lateral": 49,
+        "upward": 49,
+        "outward": 49
+      },
+      "control_alarms": 187,
+      "pre_pulse_alarms": 429,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0006810751783162905,
+      "timely": 153,
+      "timely_by_case": {
+        "lateral": 51,
+        "upward": 51,
+        "outward": 51
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 423,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0007123659244531018,
+      "timely": 156,
+      "timely_by_case": {
+        "lateral": 52,
+        "upward": 52,
+        "outward": 52
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 420,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0007472776144970327,
+      "timely": 165,
+      "timely_by_case": {
+        "lateral": 55,
+        "upward": 55,
+        "outward": 55
+      },
+      "control_alarms": 184,
+      "pre_pulse_alarms": 411,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0007846645960787789,
+      "timely": 171,
+      "timely_by_case": {
+        "lateral": 57,
+        "upward": 57,
+        "outward": 57
+      },
+      "control_alarms": 183,
+      "pre_pulse_alarms": 405,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0008265400526843255,
+      "timely": 177,
+      "timely_by_case": {
+        "lateral": 59,
+        "upward": 59,
+        "outward": 59
+      },
+      "control_alarms": 182,
+      "pre_pulse_alarms": 399,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0008671567430679084,
+      "timely": 177,
+      "timely_by_case": {
+        "lateral": 59,
+        "upward": 59,
+        "outward": 59
+      },
+      "control_alarms": 182,
+      "pre_pulse_alarms": 399,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0009141104173070336,
+      "timely": 186,
+      "timely_by_case": {
+        "lateral": 62,
+        "upward": 62,
+        "outward": 62
+      },
+      "control_alarms": 182,
+      "pre_pulse_alarms": 390,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0009599136151372599,
+      "timely": 189,
+      "timely_by_case": {
+        "lateral": 63,
+        "upward": 63,
+        "outward": 63
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 387,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0010047370346267627,
+      "timely": 189,
+      "timely_by_case": {
+        "lateral": 63,
+        "upward": 63,
+        "outward": 63
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 387,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0010508855225776347,
+      "timely": 201,
+      "timely_by_case": {
+        "lateral": 67,
+        "upward": 67,
+        "outward": 67
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 375,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001101472350239597,
+      "timely": 204,
+      "timely_by_case": {
+        "lateral": 68,
+        "upward": 68,
+        "outward": 68
+      },
+      "control_alarms": 181,
+      "pre_pulse_alarms": 372,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001158329218227413,
+      "timely": 210,
+      "timely_by_case": {
+        "lateral": 70,
+        "upward": 70,
+        "outward": 70
+      },
+      "control_alarms": 179,
+      "pre_pulse_alarms": 366,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0012218729179191347,
+      "timely": 213,
+      "timely_by_case": {
+        "lateral": 71,
+        "upward": 71,
+        "outward": 71
+      },
+      "control_alarms": 177,
+      "pre_pulse_alarms": 363,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001283759822786429,
+      "timely": 222,
+      "timely_by_case": {
+        "lateral": 74,
+        "upward": 74,
+        "outward": 74
+      },
+      "control_alarms": 174,
+      "pre_pulse_alarms": 354,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001350307791670175,
+      "timely": 228,
+      "timely_by_case": {
+        "lateral": 76,
+        "upward": 76,
+        "outward": 76
+      },
+      "control_alarms": 172,
+      "pre_pulse_alarms": 348,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0014394371599507944,
+      "timely": 234,
+      "timely_by_case": {
+        "lateral": 78,
+        "upward": 78,
+        "outward": 78
+      },
+      "control_alarms": 169,
+      "pre_pulse_alarms": 342,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0015183692994392485,
+      "timely": 240,
+      "timely_by_case": {
+        "lateral": 80,
+        "upward": 80,
+        "outward": 80
+      },
+      "control_alarms": 168,
+      "pre_pulse_alarms": 336,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001593229139038857,
+      "timely": 249,
+      "timely_by_case": {
+        "lateral": 83,
+        "upward": 83,
+        "outward": 83
+      },
+      "control_alarms": 167,
+      "pre_pulse_alarms": 327,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.001686097704821444,
+      "timely": 258,
+      "timely_by_case": {
+        "lateral": 86,
+        "upward": 86,
+        "outward": 86
+      },
+      "control_alarms": 167,
+      "pre_pulse_alarms": 318,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0017804941434186143,
+      "timely": 285,
+      "timely_by_case": {
+        "lateral": 95,
+        "upward": 95,
+        "outward": 95
+      },
+      "control_alarms": 161,
+      "pre_pulse_alarms": 291,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0018974140815129093,
+      "timely": 294,
+      "timely_by_case": {
+        "lateral": 98,
+        "upward": 98,
+        "outward": 98
+      },
+      "control_alarms": 156,
+      "pre_pulse_alarms": 282,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.002009391360208565,
+      "timely": 306,
+      "timely_by_case": {
+        "lateral": 102,
+        "upward": 102,
+        "outward": 102
+      },
+      "control_alarms": 156,
+      "pre_pulse_alarms": 270,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0021512980338978843,
+      "timely": 318,
+      "timely_by_case": {
+        "lateral": 106,
+        "upward": 106,
+        "outward": 106
+      },
+      "control_alarms": 155,
+      "pre_pulse_alarms": 258,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0023039071318475815,
+      "timely": 324,
+      "timely_by_case": {
+        "lateral": 108,
+        "upward": 108,
+        "outward": 108
+      },
+      "control_alarms": 150,
+      "pre_pulse_alarms": 252,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0024555776463244684,
+      "timely": 339,
+      "timely_by_case": {
+        "lateral": 113,
+        "upward": 113,
+        "outward": 113
+      },
+      "control_alarms": 146,
+      "pre_pulse_alarms": 237,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0026130336306159937,
+      "timely": 351,
+      "timely_by_case": {
+        "lateral": 117,
+        "upward": 117,
+        "outward": 117
+      },
+      "control_alarms": 139,
+      "pre_pulse_alarms": 225,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.002819095489398903,
+      "timely": 366,
+      "timely_by_case": {
+        "lateral": 122,
+        "upward": 122,
+        "outward": 122
+      },
+      "control_alarms": 131,
+      "pre_pulse_alarms": 210,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.003034873565442407,
+      "timely": 384,
+      "timely_by_case": {
+        "lateral": 128,
+        "upward": 128,
+        "outward": 128
+      },
+      "control_alarms": 122,
+      "pre_pulse_alarms": 192,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0033060242265666928,
+      "timely": 390,
+      "timely_by_case": {
+        "lateral": 130,
+        "upward": 130,
+        "outward": 130
+      },
+      "control_alarms": 114,
+      "pre_pulse_alarms": 186,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.003555941152143431,
+      "timely": 414,
+      "timely_by_case": {
+        "lateral": 138,
+        "upward": 138,
+        "outward": 138
+      },
+      "control_alarms": 106,
+      "pre_pulse_alarms": 162,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0038841767722578783,
+      "timely": 432,
+      "timely_by_case": {
+        "lateral": 144,
+        "upward": 144,
+        "outward": 144
+      },
+      "control_alarms": 97,
+      "pre_pulse_alarms": 144,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.004196242146906451,
+      "timely": 459,
+      "timely_by_case": {
+        "lateral": 153,
+        "upward": 153,
+        "outward": 153
+      },
+      "control_alarms": 85,
+      "pre_pulse_alarms": 117,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0045252004972093605,
+      "timely": 483,
+      "timely_by_case": {
+        "lateral": 161,
+        "upward": 161,
+        "outward": 161
+      },
+      "control_alarms": 74,
+      "pre_pulse_alarms": 93,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0049188103028857955,
+      "timely": 504,
+      "timely_by_case": {
+        "lateral": 168,
+        "upward": 168,
+        "outward": 168
+      },
+      "control_alarms": 62,
+      "pre_pulse_alarms": 72,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.005393987169561028,
+      "timely": 516,
+      "timely_by_case": {
+        "lateral": 172,
+        "upward": 172,
+        "outward": 172
+      },
+      "control_alarms": 54,
+      "pre_pulse_alarms": 60,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.006235247478519498,
+      "timely": 530,
+      "timely_by_case": {
+        "lateral": 176,
+        "upward": 177,
+        "outward": 177
+      },
+      "control_alarms": 43,
+      "pre_pulse_alarms": 45,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.007396775306465114,
+      "timely": 545,
+      "timely_by_case": {
+        "lateral": 179,
+        "upward": 183,
+        "outward": 183
+      },
+      "control_alarms": 28,
+      "pre_pulse_alarms": 27,
+      "late": 0,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.008878999609770325,
+      "timely": 559,
+      "timely_by_case": {
+        "lateral": 181,
+        "upward": 189,
+        "outward": 189
+      },
+      "control_alarms": 12,
+      "pre_pulse_alarms": 9,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.011155927847358594,
+      "timely": 554,
+      "timely_by_case": {
+        "lateral": 174,
+        "upward": 190,
+        "outward": 190
+      },
+      "control_alarms": 5,
+      "pre_pulse_alarms": 6,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.01380472381424481,
+      "timely": 536,
+      "timely_by_case": {
+        "lateral": 152,
+        "upward": 192,
+        "outward": 192
+      },
+      "control_alarms": 1,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.01696450848633383,
+      "timely": 499,
+      "timely_by_case": {
+        "lateral": 116,
+        "upward": 191,
+        "outward": 192
+      },
+      "control_alarms": 1,
+      "pre_pulse_alarms": 0,
+      "late": 1,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.021235522283406808,
+      "timely": 453,
+      "timely_by_case": {
+        "lateral": 72,
+        "upward": 189,
+        "outward": 192
+      },
+      "control_alarms": 1,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.02711430323962108,
+      "timely": 425,
+      "timely_by_case": {
+        "lateral": 47,
+        "upward": 186,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 3,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.03576611664631171,
+      "timely": 406,
+      "timely_by_case": {
+        "lateral": 33,
+        "upward": 181,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 4,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.04951343712197686,
+      "timely": 396,
+      "timely_by_case": {
+        "lateral": 27,
+        "upward": 177,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 3,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.0664292715354547,
+      "timely": 383,
+      "timely_by_case": {
+        "lateral": 20,
+        "upward": 171,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 3,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.08883992319665746,
+      "timely": 370,
+      "timely_by_case": {
+        "lateral": 11,
+        "upward": 167,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.11622778160630484,
+      "timely": 358,
+      "timely_by_case": {
+        "lateral": 3,
+        "upward": 163,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 2,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.1511056988491849,
+      "timely": 350,
+      "timely_by_case": {
+        "lateral": 2,
+        "upward": 156,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 4,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.18826700373110042,
+      "timely": 343,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 151,
+        "outward": 192
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 5,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.23409169438503336,
+      "timely": 320,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 139,
+        "outward": 181
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 12,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.28368288116258294,
+      "timely": 270,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 120,
+        "outward": 150
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 30,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.34277024185263677,
+      "timely": 201,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 83,
+        "outward": 118
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 43,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.3715699526692896,
+      "timely": 168,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 67,
+        "outward": 101
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 45,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.379995873589506,
+      "timely": 164,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 65,
+        "outward": 99
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 45,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.384984108227375,
+      "timely": 161,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 64,
+        "outward": 97
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 44,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.3892724173867958,
+      "timely": 158,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 63,
+        "outward": 95
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 42,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.3939683619051995,
+      "timely": 153,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 62,
+        "outward": 91
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 41,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.3989247964180219,
+      "timely": 147,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 60,
+        "outward": 87
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 42,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.40590690397369816,
+      "timely": 141,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 58,
+        "outward": 83
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 42,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.4168342976862812,
+      "timely": 132,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 54,
+        "outward": 78
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 46,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 0.58292242714455,
+      "timely": 76,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 37,
+        "outward": 39
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 62,
+      "median_latency_steps": 1.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 1.2897930305108216,
+      "timely": 25,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 25,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 96,
+      "median_latency_steps": 3.0
+    },
+    {
+      "scorer": "velocity_change",
+      "threshold": 6.698986547262675,
+      "timely": 0,
+      "timely_by_case": {
+        "lateral": 0,
+        "upward": 0,
+        "outward": 0
+      },
+      "control_alarms": 0,
+      "pre_pulse_alarms": 0,
+      "late": 1,
+      "median_latency_steps": null
+    }
+  ]
+}

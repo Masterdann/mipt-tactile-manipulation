@@ -1,0 +1,152 @@
+{
+  "previous": "runs/recovery-lead-v1",
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "seeds": [
+    2900,
+    2901,
+    2902,
+    2903,
+    2904,
+    2905,
+    2906,
+    2907,
+    2908,
+    2909,
+    2910,
+    2911,
+    2912,
+    2913,
+    2914,
+    2915,
+    2916,
+    2917,
+    2918,
+    2919,
+    2920,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2929,
+    2930,
+    2931,
+    2932,
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2947,
+    2948,
+    2949,
+    2950,
+    2951,
+    2952,
+    2953,
+    2954,
+    2955,
+    2956,
+    2957,
+    2958,
+    2959,
+    2960,
+    2961,
+    2962,
+    2963
+  ],
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "methods": [
+    "nominal",
+    "continuous",
+    "brief"
+  ],
+  "light_grip": 0.045,
+  "brief_grip": 0.135,
+  "brief_steps": 3,
+  "grip_digits": "thumb and strongest tactile non-turning finger at the turn anchor",
+  "detector": {
+    "scorer": "velocity_change",
+    "threshold": 0.011155927847358594,
+    "timely": 554,
+    "timely_by_case": {
+      "lateral": 174,
+      "upward": 190,
+      "outward": 190
+    },
+    "control_alarms": 5,
+    "pre_pulse_alarms": 6,
+    "late": 2,
+    "median_latency_steps": 1.0
+  },
+  "control_false_alarm_budget": 0.05,
+  "timely_detection_steps_from_pulse_start": 3,
+  "zone": {
+    "frame_anchor": 15,
+    "radius_m": 0.05,
+    "coordinate_frame": "palm local",
+    "stable_frames_inside": 3
+  },
+  "pause_min_steps": 5,
+  "ramp_steps": 8,
+  "retain_grip_steps": 4
+}

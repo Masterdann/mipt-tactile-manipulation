@@ -1,0 +1,304 @@
+{
+  "source": "runs/selective-alarm-validation-v1",
+  "counts": {
+    "continued_and_survived": 222,
+    "no_pulse_control": 14,
+    "both_dropped": 26,
+    "rescue_lost": 6
+  },
+  "continued_survivors_also_survive_intervention": 221,
+  "exact_matched_prefix_and_full_selected_replay": 6,
+  "lost_strict_history_identical_to_unpulsed_control": 4,
+  "offsets": {
+    "strict_pre_alarm": [
+      -5,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "alarm_available_before_action": 0
+  },
+  "strata": [
+    {
+      "cohort": "continued_and_survived",
+      "condition": "abrupt",
+      "friction": 0.65,
+      "alarm_latency": 1,
+      "n": 34
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 3,
+      "n": 5
+    },
+    {
+      "cohort": "no_pulse_control",
+      "condition": "control",
+      "friction": 0.65,
+      "alarm_latency": null,
+      "n": 11
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 2,
+      "n": 9
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 6,
+      "n": 2
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "abrupt",
+      "friction": 0.65,
+      "alarm_latency": 1,
+      "n": 3
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 8,
+      "n": 3
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 7,
+      "n": 2
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "abrupt",
+      "friction": 0.65,
+      "alarm_latency": -1,
+      "n": 3
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": -1,
+      "n": 3
+    },
+    {
+      "cohort": "rescue_lost",
+      "condition": "abrupt",
+      "friction": 0.65,
+      "alarm_latency": 1,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 4,
+      "n": 2
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "abrupt",
+      "friction": 0.65,
+      "alarm_latency": 0,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 0.65,
+      "alarm_latency": 0,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 3,
+      "n": 13
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 4,
+      "n": 8
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "abrupt",
+      "friction": 1.0,
+      "alarm_latency": 1,
+      "n": 42
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "abrupt",
+      "friction": 1.0,
+      "alarm_latency": 1,
+      "n": 8
+    },
+    {
+      "cohort": "rescue_lost",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 2,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 5,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 2,
+      "n": 7
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 3,
+      "n": 1
+    },
+    {
+      "cohort": "rescue_lost",
+      "condition": "abrupt",
+      "friction": 1.0,
+      "alarm_latency": 1,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 8,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 7,
+      "n": 2
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 5,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.0,
+      "alarm_latency": 6,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 4,
+      "n": 6
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 5,
+      "n": 5
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 2,
+      "n": 5
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "abrupt",
+      "friction": 1.35,
+      "alarm_latency": 1,
+      "n": 43
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 8,
+      "n": 3
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 3,
+      "n": 18
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "abrupt",
+      "friction": 1.35,
+      "alarm_latency": 1,
+      "n": 12
+    },
+    {
+      "cohort": "both_dropped",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 5,
+      "n": 1
+    },
+    {
+      "cohort": "no_pulse_control",
+      "condition": "control",
+      "friction": 1.35,
+      "alarm_latency": null,
+      "n": 3
+    },
+    {
+      "cohort": "rescue_lost",
+      "condition": "abrupt",
+      "friction": 1.35,
+      "alarm_latency": 1,
+      "n": 2
+    },
+    {
+      "cohort": "rescue_lost",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 5,
+      "n": 1
+    },
+    {
+      "cohort": "continued_and_survived",
+      "condition": "ramp",
+      "friction": 1.35,
+      "alarm_latency": 7,
+      "n": 2
+    }
+  ],
+  "measurement": {
+    "pulse_action": "Timing used only for diagnostics; first possible influence is the following observation p+1",
+    "digit_peak_sum_n": "Sum of the five digit peaks",
+    "top_two_digit_peak_sum_n": "Sum of the two largest digit peaks across the five digits",
+    "top_two_change_from_prior_n": "Current sum minus median over the three strictly previous sums",
+    "verified_physical_supports": "MuJoCo contact-force verification; excluded from all candidate feature comparisons"
+  }
+}

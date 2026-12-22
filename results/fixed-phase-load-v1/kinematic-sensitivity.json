@@ -1,0 +1,136 @@
+{
+  "rescues_without_survivor_match": 0,
+  "matched_rescues": 17,
+  "nonrescue_matched_rescues": 17,
+  "common_fall_matched_rescues": 16,
+  "nonrescue_concordance_by_frame": {
+    "-5": 0.8048642533936653,
+    "-4": 0.8010734572061231,
+    "-3": 0.82588812939251,
+    "-2": 0.8246124963897179,
+    "-1": 0.8094372773659383,
+    "0": 0.3719914315971887
+  },
+  "common_fall_concordance_by_frame": {
+    "-5": 0.5634920634920635,
+    "-4": 0.6011904761904762,
+    "-3": 0.6651785714285715,
+    "-2": 0.5749007936507936,
+    "-1": 0.46924603174603174,
+    "0": 0.3948412698412698
+  },
+  "distinct_rescue_seeds": 17,
+  "distinct_neighbor_seeds": 7,
+  "rescues_within_both_survivor_ranges": 17,
+  "rescues_within_survivor_yaw_range": 17,
+  "neighbor_concordance_a_minus_1": 0.23529411764705882,
+  "original_concordance_a_minus_1": 0.8783002735978113,
+  "median_neighbor_distance_iqr": 2.0968434965919145,
+  "maximum_neighbor_distance_iqr": 2.2424934907647716,
+  "median_load_delta_rescue_minus_neighbor_n": 0.08357825897939064,
+  "eligibility_flow": [
+    {
+      "profile": "abrupt",
+      "friction": 0.65,
+      "total_pairs": 256,
+      "alarm_after_pulse": 232,
+      "nonzero_unloading_after_pulse": 177,
+      "zero_unloading_after_pulse": 55,
+      "both_survive": 48,
+      "both_drop": 7,
+      "alarm_at_or_before_pulse": 24
+    },
+    {
+      "profile": "abrupt",
+      "friction": 1.0,
+      "total_pairs": 256,
+      "alarm_after_pulse": 252,
+      "nonzero_unloading_after_pulse": 149,
+      "zero_unloading_after_pulse": 103,
+      "both_survive": 80,
+      "alarm_at_or_before_pulse": 4,
+      "rescue": 9,
+      "both_drop": 14
+    },
+    {
+      "profile": "abrupt",
+      "friction": 1.35,
+      "total_pairs": 256,
+      "alarm_after_pulse": 255,
+      "nonzero_unloading_after_pulse": 144,
+      "zero_unloading_after_pulse": 111,
+      "both_survive": 85,
+      "alarm_at_or_before_pulse": 1,
+      "both_drop": 18,
+      "rescue": 7,
+      "intervention_only_drop": 1
+    },
+    {
+      "profile": "control",
+      "friction": 0.65,
+      "total_pairs": 256,
+      "no_alarm": 223,
+      "alarm_at_or_before_pulse": 24,
+      "alarm_after_pulse": 9,
+      "zero_unloading_after_pulse": 3,
+      "both_survive": 3,
+      "nonzero_unloading_after_pulse": 6
+    },
+    {
+      "profile": "control",
+      "friction": 1.0,
+      "total_pairs": 256,
+      "no_alarm": 241,
+      "alarm_after_pulse": 11,
+      "nonzero_unloading_after_pulse": 9,
+      "alarm_at_or_before_pulse": 4,
+      "zero_unloading_after_pulse": 2,
+      "both_survive": 2
+    },
+    {
+      "profile": "control",
+      "friction": 1.35,
+      "total_pairs": 256,
+      "no_alarm": 245,
+      "alarm_after_pulse": 10,
+      "zero_unloading_after_pulse": 3,
+      "both_survive": 3,
+      "alarm_at_or_before_pulse": 1,
+      "nonzero_unloading_after_pulse": 7
+    },
+    {
+      "profile": "ramp",
+      "friction": 0.65,
+      "total_pairs": 256,
+      "alarm_after_pulse": 232,
+      "nonzero_unloading_after_pulse": 213,
+      "alarm_at_or_before_pulse": 24,
+      "zero_unloading_after_pulse": 19,
+      "both_survive": 17,
+      "both_drop": 1,
+      "rescue": 1
+    },
+    {
+      "profile": "ramp",
+      "friction": 1.0,
+      "total_pairs": 256,
+      "alarm_after_pulse": 252,
+      "nonzero_unloading_after_pulse": 221,
+      "zero_unloading_after_pulse": 31,
+      "both_survive": 28,
+      "alarm_at_or_before_pulse": 4,
+      "both_drop": 3
+    },
+    {
+      "profile": "ramp",
+      "friction": 1.35,
+      "total_pairs": 256,
+      "alarm_after_pulse": 255,
+      "nonzero_unloading_after_pulse": 223,
+      "alarm_at_or_before_pulse": 1,
+      "zero_unloading_after_pulse": 32,
+      "both_survive": 29,
+      "both_drop": 3
+    }
+  ]
+}

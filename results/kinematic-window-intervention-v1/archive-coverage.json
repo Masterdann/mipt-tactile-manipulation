@@ -1,0 +1,48 @@
+{
+  "source": "runs/fixed-phase-load-v1 (control, continue only)",
+  "frame_range": [
+    22,
+    44
+  ],
+  "windows": {
+    "w1": {
+      "0.65": {
+        "low": 38,
+        "mid": 47,
+        "high": 36
+      },
+      "1.0": {
+        "low": 39,
+        "mid": 35,
+        "high": 47
+      },
+      "1.35": {
+        "low": 54,
+        "mid": 40,
+        "high": 46
+      }
+    },
+    "w2": {
+      "0.65": {
+        "low": 23,
+        "mid": 29,
+        "high": 21
+      },
+      "1.0": {
+        "low": 27,
+        "mid": 28,
+        "high": 36
+      },
+      "1.35": {
+        "low": 33,
+        "mid": 19,
+        "high": 45
+      }
+    }
+  },
+  "bands_n": [
+    "<0.5",
+    "[0.5,1.0)",
+    ">=1.0"
+  ]
+}

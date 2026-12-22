@@ -101,12 +101,18 @@ def support_events(contact_forces, *, threshold_n=SUPPORT_THRESHOLD_N):
 
 
 def collect(env, seed, actions, *, render=False, pulse_force_n=0.0, pulse_start_step=PULSE_START_STEP,
-            pulse_direction=(1.0, 0.0, 0.0), pulse_steps=PULSE_STEPS, policy=None, measure_motion=False, reset_scene=None):
+            pulse_direction=(1.0, 0.0, 0.0), pulse_steps=PULSE_STEPS, policy=None, measure_motion=False,
+            reset_scene=None, pulse_profile_n=None):
     direction = np.asarray(pulse_direction, dtype=float)
     if direction.shape != (3,) or not np.isclose(np.linalg.norm(direction), 1.0):
         raise ValueError("pulse_direction must be a unit 3-vector")
     if pulse_steps < 1:
         raise ValueError("pulse_steps must be positive")
+    if pulse_profile_n is not None:
+        pulse_profile_n = np.asarray(pulse_profile_n, dtype=float)
+        if (pulse_profile_n.shape != (pulse_steps,) or not np.isfinite(pulse_profile_n).all()
+                or np.any(pulse_profile_n < 0) or not np.isfinite(pulse_force_n) or pulse_force_n != 0):
+            raise ValueError("pulse_profile_n must contain one finite nonnegative magnitude per pulse step and replace pulse_force_n")
     observation, _ = env.reset(seed=seed) if reset_scene is None else reset_scene(env, seed)
     timestamps, states, poses, frames = [], [], [], []
     contact_forces, applied_force, executed_actions = [], [], []
@@ -154,7 +160,10 @@ def collect(env, seed, actions, *, render=False, pulse_force_n=0.0, pulse_start_
         if policy is not None:
             action = policy(observation["observation"][-TOUCH_CHANNELS:], action.copy())
         executed_actions.append(action.copy())
-        force = pulse_force_n if pulse_start_step <= step < pulse_start_step + pulse_steps else 0.0
+        pulse_index = step - pulse_start_step
+        force = 0.0
+        if 0 <= pulse_index < pulse_steps:
+            force = pulse_force_n if pulse_profile_n is None else pulse_profile_n[pulse_index]
         data.xfrc_applied[cube_body, :3] = force * direction
         try:
             observation, _, terminated, truncated, _ = env.step(action)

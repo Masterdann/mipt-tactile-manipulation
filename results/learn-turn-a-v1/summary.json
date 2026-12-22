@@ -1,0 +1,777 @@
+{
+  "selected_update": 64,
+  "training_actions": 65536,
+  "validation": [
+    {
+      "update": 0,
+      "training_actions": 0,
+      "episodes": 24,
+      "goals": 12,
+      "drops": 0,
+      "final_error_mean_deg": 2.7241160988531994,
+      "sustained_losses": 18
+    },
+    {
+      "update": 8,
+      "training_actions": 8192,
+      "episodes": 24,
+      "goals": 13,
+      "drops": 0,
+      "final_error_mean_deg": 2.6551842217598214,
+      "sustained_losses": 19
+    },
+    {
+      "update": 16,
+      "training_actions": 16384,
+      "episodes": 24,
+      "goals": 13,
+      "drops": 0,
+      "final_error_mean_deg": 2.637200481374022,
+      "sustained_losses": 19
+    },
+    {
+      "update": 24,
+      "training_actions": 24576,
+      "episodes": 24,
+      "goals": 14,
+      "drops": 0,
+      "final_error_mean_deg": 2.6270769481777214,
+      "sustained_losses": 20
+    },
+    {
+      "update": 32,
+      "training_actions": 32768,
+      "episodes": 24,
+      "goals": 14,
+      "drops": 0,
+      "final_error_mean_deg": 2.6004522839746826,
+      "sustained_losses": 17
+    },
+    {
+      "update": 40,
+      "training_actions": 40960,
+      "episodes": 24,
+      "goals": 13,
+      "drops": 0,
+      "final_error_mean_deg": 2.635548828155739,
+      "sustained_losses": 21
+    },
+    {
+      "update": 48,
+      "training_actions": 49152,
+      "episodes": 24,
+      "goals": 14,
+      "drops": 0,
+      "final_error_mean_deg": 2.57085418142886,
+      "sustained_losses": 21
+    },
+    {
+      "update": 56,
+      "training_actions": 57344,
+      "episodes": 24,
+      "goals": 14,
+      "drops": 0,
+      "final_error_mean_deg": 2.5297512876390855,
+      "sustained_losses": 19
+    },
+    {
+      "update": 64,
+      "training_actions": 65536,
+      "episodes": 24,
+      "goals": 14,
+      "drops": 0,
+      "final_error_mean_deg": 2.4954220775423983,
+      "sustained_losses": 18
+    }
+  ],
+  "test_nominal": {
+    "episodes": 40,
+    "goals": 25,
+    "drops": 0,
+    "final_error_mean_deg": 2.7521591554989286,
+    "sustained_losses": 28
+  },
+  "test_learned": {
+    "episodes": 40,
+    "goals": 24,
+    "drops": 0,
+    "final_error_mean_deg": 2.7877855372497953,
+    "sustained_losses": 35
+  },
+  "paired_test": {
+    "goal": {
+      "delta": -0.025,
+      "ci_95": [
+        -0.1,
+        0.05
+      ]
+    },
+    "dropped": {
+      "delta": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "final_error": {
+      "delta": 0.035626381750866895,
+      "ci_95": [
+        -0.17776877696683963,
+        0.2372283924497148
+      ]
+    },
+    "sustained_losses": {
+      "delta": 0.175,
+      "ci_95": [
+        -0.025,
+        0.4
+      ]
+    }
+  },
+  "test_episodes": {
+    "nominal": [
+      {
+        "seed": 1100,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.0757668199933335,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1101,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.135802689985667,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1102,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.07043839902303262,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1103,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.506078258312101,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1104,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.4094468535230646,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1105,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.7839489347689153,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1106,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.010819840661241642,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1107,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.407028974566515,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1108,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.7459105273035789,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1109,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.415349788906724,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1110,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.19815513759201053,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1111,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.025496313957461325,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1112,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.4417938281331715,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1113,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.2131601221499864,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1114,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.220054606345229,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1115,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.1541203635356965,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1116,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.025517468306816227,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1117,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.716159113901341,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1118,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.273370284165253,
+        "frames": 86,
+        "sustained_losses": 3
+      },
+      {
+        "seed": 1119,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.8343984493940582,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1120,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.12282475753318067,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1121,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.1353394239639556,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1122,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.19253163694170894,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1123,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.5008057921794205,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1124,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.7386769986802619,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1125,
+        "goal": false,
+        "dropped": false,
+        "final_error": 7.025590529946783,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1126,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.163885006139708,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1127,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.349726887393416,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1128,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.8186392673689511,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1129,
+        "goal": false,
+        "dropped": false,
+        "final_error": 5.812953671937322,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1130,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.827198605413287,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1131,
+        "goal": false,
+        "dropped": false,
+        "final_error": 9.998889215595455,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1132,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.8324208165390701,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1133,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.8019997968359291,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1134,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.12093460881553142,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1135,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.933622467541909,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1136,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.024759096464038,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1137,
+        "goal": false,
+        "dropped": false,
+        "final_error": 10.059122296174422,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1138,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.8758228455395454,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1139,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.0878057244280512,
+        "frames": 86,
+        "sustained_losses": 0
+      }
+    ],
+    "learned": [
+      {
+        "seed": 1100,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.139015677856776,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1101,
+        "goal": false,
+        "dropped": false,
+        "final_error": 5.220286608449811,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1102,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.17289481927403472,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1103,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.5647081063610244,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1104,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.8295888292520317,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1105,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.444666752722668,
+        "frames": 86,
+        "sustained_losses": 3
+      },
+      {
+        "seed": 1106,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.048224708547337514,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1107,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.17873355498218757,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1108,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.9342668476179199,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1109,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.902461794725099,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1110,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.49711784137213044,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1111,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.039371961965230184,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1112,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.5590379817354858,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1113,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.007931529584255,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1114,
+        "goal": false,
+        "dropped": false,
+        "final_error": 2.913755862645388,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1115,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.813258022234322,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1116,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.16816768847039043,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1117,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.976383465510082,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1118,
+        "goal": false,
+        "dropped": false,
+        "final_error": 4.236747032275247,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1119,
+        "goal": true,
+        "dropped": false,
+        "final_error": 2.218721654596237,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1120,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.19044892473181108,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1121,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.3229815699182552,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1122,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.25532990323301874,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1123,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.7842954850395358,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1124,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.16721997923434628,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1125,
+        "goal": false,
+        "dropped": false,
+        "final_error": 7.245258830809604,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1126,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.543553410906668,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1127,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.123282793450869,
+        "frames": 86,
+        "sustained_losses": 2
+      },
+      {
+        "seed": 1128,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.4402264479631981,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1129,
+        "goal": false,
+        "dropped": false,
+        "final_error": 6.2206253729814875,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1130,
+        "goal": false,
+        "dropped": false,
+        "final_error": 8.10776937675081,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1131,
+        "goal": false,
+        "dropped": false,
+        "final_error": 10.831773382826782,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1132,
+        "goal": true,
+        "dropped": false,
+        "final_error": 1.2345453668932578,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1133,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.5934670857291167,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1134,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.19491022974091265,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1135,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.2636355291924133,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1136,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.9793453875839191,
+        "frames": 86,
+        "sustained_losses": 1
+      },
+      {
+        "seed": 1137,
+        "goal": false,
+        "dropped": false,
+        "final_error": 10.386474953867236,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1138,
+        "goal": true,
+        "dropped": false,
+        "final_error": 0.7398444399772472,
+        "frames": 86,
+        "sustained_losses": 0
+      },
+      {
+        "seed": 1139,
+        "goal": false,
+        "dropped": false,
+        "final_error": 3.021092278983673,
+        "frames": 86,
+        "sustained_losses": 0
+      }
+    ]
+  }
+}

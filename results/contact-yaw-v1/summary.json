@@ -1,0 +1,2933 @@
+{
+  "overall": {
+    "outcomes": {
+      "current": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 191,
+          "recoveries": 357,
+          "joint": 171,
+          "drops": 108,
+          "losses": 273,
+          "mean_final_yaw_error_deg": 12.480389584599838
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 137,
+            "recoveries": 175,
+            "joint": 130,
+            "drops": 0,
+            "losses": 83,
+            "mean_final_yaw_error_deg": 2.4308684875895774
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 125,
+            "recoveries": 164,
+            "joint": 120,
+            "drops": 0,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 3.1510111959934517
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 62,
+            "recoveries": 70,
+            "joint": 50,
+            "drops": 74,
+            "losses": 103,
+            "mean_final_yaw_error_deg": 10.392670510400597
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 4,
+            "recoveries": 123,
+            "joint": 1,
+            "drops": 34,
+            "losses": 84,
+            "mean_final_yaw_error_deg": 23.897487047405463
+          }
+        }
+      },
+      "fixed_ring": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 191,
+          "recoveries": 357,
+          "joint": 171,
+          "drops": 108,
+          "losses": 276,
+          "mean_final_yaw_error_deg": 12.052728416679624
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 137,
+            "recoveries": 175,
+            "joint": 130,
+            "drops": 0,
+            "losses": 83,
+            "mean_final_yaw_error_deg": 2.430828832593201
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 125,
+            "recoveries": 164,
+            "joint": 120,
+            "drops": 0,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 3.1507660335063252
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 62,
+            "recoveries": 70,
+            "joint": 50,
+            "drops": 74,
+            "losses": 104,
+            "mean_final_yaw_error_deg": 10.351221332950457
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 4,
+            "recoveries": 123,
+            "joint": 1,
+            "drops": 34,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 22.65619788358209
+          }
+        }
+      },
+      "tactile_selected": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 191,
+          "recoveries": 357,
+          "joint": 171,
+          "drops": 108,
+          "losses": 276,
+          "mean_final_yaw_error_deg": 12.088417591417482
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 137,
+            "recoveries": 175,
+            "joint": 130,
+            "drops": 0,
+            "losses": 83,
+            "mean_final_yaw_error_deg": 2.430828832593201
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 125,
+            "recoveries": 164,
+            "joint": 120,
+            "drops": 0,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 3.1507659671765182
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 62,
+            "recoveries": 70,
+            "joint": 50,
+            "drops": 74,
+            "losses": 104,
+            "mean_final_yaw_error_deg": 10.355635447316663
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 4,
+            "recoveries": 123,
+            "joint": 1,
+            "drops": 34,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 22.758851359759266
+          }
+        }
+      }
+    },
+    "paired_vs_current": {
+      "fixed_ring": {
+        "disturbed": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.4276611679202121,
+            "seed_cluster_ci_95": [
+              -0.7721560077155787,
+              -0.17782757264630547
+            ]
+          }
+        },
+        "control": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -3.9654996376518405e-05,
+            "seed_cluster_ci_95": [
+              -0.00011896498912955522,
+              0.0
+            ]
+          }
+        },
+        "lateral": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.00024516248712647126,
+            "seed_cluster_ci_95": [
+              -0.0007617638798239253,
+              1.8566282843875587e-05
+            ]
+          }
+        },
+        "upward": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.04144917745013954,
+            "seed_cluster_ci_95": [
+              -0.11949224701718504,
+              -6.782515941774156e-05
+            ]
+          }
+        },
+        "outward": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -1.2412891638233703,
+            "seed_cluster_ci_95": [
+              -2.2671809852934937,
+              -0.4974513330365872
+            ]
+          }
+        }
+      },
+      "tactile_selected": {
+        "disturbed": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.3919719931823551,
+            "seed_cluster_ci_95": [
+              -0.6953609873699749,
+              -0.16664515536532265
+            ]
+          }
+        },
+        "control": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -3.9654996376518405e-05,
+            "seed_cluster_ci_95": [
+              -0.00011896498912955522,
+              0.0
+            ]
+          }
+        },
+        "lateral": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.0002452288169328594,
+            "seed_cluster_ci_95": [
+              -0.0007618302096303134,
+              1.8499953037487415e-05
+            ]
+          }
+        },
+        "upward": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.03703506308393356,
+            "seed_cluster_ci_95": [
+              -0.1091402722203077,
+              -3.726840901036073e-05
+            ]
+          }
+        },
+        "outward": {
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -1.1386356876461987,
+            "seed_cluster_ci_95": [
+              -2.037738545398418,
+              -0.4649012504135935
+            ]
+          }
+        }
+      }
+    },
+    "baseline_survived_with_positive_yaw_excess": {
+      "current": {
+        "trials": 147,
+        "goals": 1,
+        "drops": 0,
+        "mean_final_error_deg": 24.601854948891276,
+        "assisted_trials": 0,
+        "saturated_trials": 146
+      },
+      "fixed_ring": {
+        "trials": 147,
+        "goals": 1,
+        "drops": 0,
+        "mean_final_error_deg": 22.980579157035198,
+        "assisted_trials": 146,
+        "saturated_trials": 146
+      },
+      "tactile_selected": {
+        "trials": 147,
+        "goals": 1,
+        "drops": 0,
+        "mean_final_error_deg": 23.114657166735984,
+        "assisted_trials": 146,
+        "saturated_trials": 146
+      }
+    },
+    "selection_metrics": {
+      "current": {
+        "disturbed": {
+          "active_trials": 0,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 0,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 0,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 0
+        },
+        "control": {
+          "active_trials": 0,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 0,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 0,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 0
+        },
+        "lateral": {
+          "active_trials": 0,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 0,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 0,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 0
+        },
+        "upward": {
+          "active_trials": 0,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 0,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 0,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 0
+        },
+        "outward": {
+          "active_trials": 0,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 0,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 0,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 0
+        }
+      },
+      "fixed_ring": {
+        "disturbed": {
+          "active_trials": 194,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 7121,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 7121,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 71,
+          "selected_tactile_support_frames": 6914
+        },
+        "control": {
+          "active_trials": 1,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 35,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 35,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 35
+        },
+        "lateral": {
+          "active_trials": 12,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 229,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 229,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 2,
+          "selected_tactile_support_frames": 211
+        },
+        "upward": {
+          "active_trials": 35,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 835,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 835,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 798
+        },
+        "outward": {
+          "active_trials": 147,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 6057,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 6057,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 69,
+          "selected_tactile_support_frames": 5905
+        }
+      },
+      "tactile_selected": {
+        "disturbed": {
+          "active_trials": 193,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 6628,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 6628,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 60,
+          "selected_tactile_support_frames": 6628
+        },
+        "control": {
+          "active_trials": 1,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 35,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 35,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 35
+        },
+        "lateral": {
+          "active_trials": 11,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 207,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 207,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 2,
+          "selected_tactile_support_frames": 207
+        },
+        "upward": {
+          "active_trials": 35,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 763,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 763,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 0,
+          "selected_tactile_support_frames": 763
+        },
+        "outward": {
+          "active_trials": 147,
+          "trials_with_switches": 0,
+          "finger_assist_frames": 5658,
+          "selected_index_frames": 0,
+          "selected_middle_frames": 0,
+          "selected_ring_frames": 5658,
+          "switches_between_active_fingers": 0,
+          "selected_real_support_frames": 58,
+          "selected_tactile_support_frames": 5658
+        }
+      }
+    }
+  },
+  "by_coefficient": {
+    "0.65": {
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 59,
+            "recoveries": 103,
+            "joint": 52,
+            "drops": 50,
+            "losses": 91,
+            "mean_final_yaw_error_deg": 9.733098701785952
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 56,
+              "joint": 39,
+              "drops": 0,
+              "losses": 21,
+              "mean_final_yaw_error_deg": 2.4284754152145465
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 40,
+              "recoveries": 53,
+              "joint": 37,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.258248448109177
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 21,
+              "joint": 14,
+              "drops": 32,
+              "losses": 34,
+              "mean_final_yaw_error_deg": 5.443789665968709
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 4,
+              "recoveries": 29,
+              "joint": 1,
+              "drops": 18,
+              "losses": 29,
+              "mean_final_yaw_error_deg": 20.49725799127997
+            }
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 59,
+            "recoveries": 103,
+            "joint": 52,
+            "drops": 50,
+            "losses": 93,
+            "mean_final_yaw_error_deg": 9.64435711698595
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 56,
+              "joint": 39,
+              "drops": 0,
+              "losses": 21,
+              "mean_final_yaw_error_deg": 2.428356450225417
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 40,
+              "recoveries": 53,
+              "joint": 37,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.2582887077166496
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 21,
+              "joint": 14,
+              "drops": 32,
+              "losses": 35,
+              "mean_final_yaw_error_deg": 5.442349343863264
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 4,
+              "recoveries": 29,
+              "joint": 1,
+              "drops": 18,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 20.23243329937793
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 59,
+            "recoveries": 103,
+            "joint": 52,
+            "drops": 50,
+            "losses": 93,
+            "mean_final_yaw_error_deg": 9.653545628223048
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 56,
+              "joint": 39,
+              "drops": 0,
+              "losses": 21,
+              "mean_final_yaw_error_deg": 2.428356450225417
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 40,
+              "recoveries": 53,
+              "joint": 37,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.2582886385364533
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 21,
+              "joint": 14,
+              "drops": 32,
+              "losses": 35,
+              "mean_final_yaw_error_deg": 5.442467198289262
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 4,
+              "recoveries": 29,
+              "joint": 1,
+              "drops": 18,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 20.25988104784343
+            }
+          }
+        }
+      },
+      "paired_vs_current": {
+        "fixed_ring": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.0887415848000046,
+              "seed_cluster_ci_95": [
+                -0.1655064363591605,
+                -0.027967039943496027
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.00011896498912955522,
+              "seed_cluster_ci_95": [
+                -0.00035689496738866566,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 4.025960747267021e-05,
+              "seed_cluster_ci_95": [
+                -2.0154445223852235e-08,
+                0.00011602660534602011
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.001440322105445091,
+              "seed_cluster_ci_95": [
+                -0.0050272180786778645,
+                0.0017032132377294504
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.2648246919020414,
+              "seed_cluster_ci_95": [
+                -0.49510518528479985,
+                -0.08214138409223871
+              ]
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.07955307356290353,
+              "seed_cluster_ci_95": [
+                -0.14983819821729513,
+                -0.023776436229786868
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.00011896498912955522,
+              "seed_cluster_ci_95": [
+                -0.00035689496738866566,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 4.019042727643196e-05,
+              "seed_cluster_ci_95": [
+                -2.1621174184360825e-08,
+                0.00011602417914485794
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.0013224676794472146,
+              "seed_cluster_ci_95": [
+                -0.0046522556785403065,
+                0.0017028133156412046
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.2373769434365398,
+              "seed_cluster_ci_95": [
+                -0.449522150488164,
+                -0.07058021117078483
+              ]
+            }
+          }
+        }
+      },
+      "baseline_survived_with_positive_yaw_excess": {
+        "current": {
+          "trials": 41,
+          "goals": 1,
+          "drops": 0,
+          "mean_final_error_deg": 22.562676887097805,
+          "assisted_trials": 0,
+          "saturated_trials": 40
+        },
+        "fixed_ring": {
+          "trials": 41,
+          "goals": 1,
+          "drops": 0,
+          "mean_final_error_deg": 22.149292002177543,
+          "assisted_trials": 40,
+          "saturated_trials": 40
+        },
+        "tactile_selected": {
+          "trials": 41,
+          "goals": 1,
+          "drops": 0,
+          "mean_final_error_deg": 22.192137268074912,
+          "assisted_trials": 40,
+          "saturated_trials": 40
+        }
+      },
+      "selection_metrics": {
+        "current": {
+          "disturbed": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "upward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "outward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "active_trials": 55,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 1903,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 1903,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 3,
+            "selected_tactile_support_frames": 1847
+          },
+          "control": {
+            "active_trials": 1,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 35,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 35,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 35
+          },
+          "lateral": {
+            "active_trials": 5,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 69,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 69,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 63
+          },
+          "upward": {
+            "active_trials": 10,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 226,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 226,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 222
+          },
+          "outward": {
+            "active_trials": 40,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 1608,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 1608,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 3,
+            "selected_tactile_support_frames": 1562
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "active_trials": 54,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 1771,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 1771,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 3,
+            "selected_tactile_support_frames": 1771
+          },
+          "control": {
+            "active_trials": 1,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 35,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 35,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 35
+          },
+          "lateral": {
+            "active_trials": 4,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 62,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 62,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 62
+          },
+          "upward": {
+            "active_trials": 10,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 219,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 219,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 219
+          },
+          "outward": {
+            "active_trials": 40,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 1490,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 1490,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 3,
+            "selected_tactile_support_frames": 1490
+          }
+        }
+      },
+      "audit": {
+        "trials": 768,
+        "frames": 66048,
+        "verified_prefixes": 512,
+        "identical_action_pairs": 401,
+        "replays": 3,
+        "archived_replays": 0
+      }
+    },
+    "1.00": {
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 67,
+            "recoveries": 126,
+            "joint": 62,
+            "drops": 34,
+            "losses": 91,
+            "mean_final_yaw_error_deg": 12.743148779685148
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 48,
+              "recoveries": 59,
+              "joint": 46,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 2.3322413187932325
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 57,
+              "joint": 43,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 3.068666682925672
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 24,
+              "recoveries": 23,
+              "joint": 19,
+              "drops": 24,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 9.452316369194817
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 46,
+              "joint": 0,
+              "drops": 10,
+              "losses": 29,
+              "mean_final_yaw_error_deg": 25.70846328693495
+            }
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 67,
+            "recoveries": 126,
+            "joint": 62,
+            "drops": 34,
+            "losses": 90,
+            "mean_final_yaw_error_deg": 12.317745880752296
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 48,
+              "recoveries": 59,
+              "joint": 46,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 2.3322413187932325
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 57,
+              "joint": 43,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 3.0687613294965677
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 24,
+              "recoveries": 23,
+              "joint": 19,
+              "drops": 24,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 9.451275808413483
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 46,
+              "joint": 0,
+              "drops": 10,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 24.433200504346843
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 67,
+            "recoveries": 126,
+            "joint": 62,
+            "drops": 34,
+            "losses": 90,
+            "mean_final_yaw_error_deg": 12.382307176768805
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 48,
+              "recoveries": 59,
+              "joint": 46,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 2.3322413187932325
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 43,
+              "recoveries": 57,
+              "joint": 43,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 3.0687612525939527
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 24,
+              "recoveries": 23,
+              "joint": 19,
+              "drops": 24,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 9.451147395509588
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 46,
+              "joint": 0,
+              "drops": 10,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 24.627012882202877
+            }
+          }
+        }
+      },
+      "paired_vs_current": {
+        "fixed_ring": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.42540289893285,
+              "seed_cluster_ci_95": [
+                -0.9709359091310743,
+                -0.0973523137764719
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 9.464657089575113e-05,
+              "seed_cluster_ci_95": [
+                -1.802926345995104e-07,
+                0.0002839743515790083
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.001040560781335742,
+              "seed_cluster_ci_95": [
+                -0.00312503352503255,
+                2.0337951886917337e-05
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -1.27526278258811,
+              "seed_cluster_ci_95": [
+                -2.912838557746184,
+                -0.2910267900818516
+              ]
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.36084160291634176,
+              "seed_cluster_ci_95": [
+                -0.783240227382625,
+                -0.09941583170651083
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 9.456966828080837e-05,
+              "seed_cluster_ci_95": [
+                -2.2685070355521475e-07,
+                0.00028383675987209145
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.0011689736852296129,
+              "seed_cluster_ci_95": [
+                -0.0036664332889733697,
+                0.00011726556942157627
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -1.0814504047320765,
+              "seed_cluster_ci_95": [
+                -2.3487497478512376,
+                -0.2975913311226922
+              ]
+            }
+          }
+        }
+      },
+      "baseline_survived_with_positive_yaw_excess": {
+        "current": {
+          "trials": 52,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 24.494548232748283,
+          "assisted_trials": 0,
+          "saturated_trials": 52
+        },
+        "fixed_ring": {
+          "trials": 52,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 22.9249936167022,
+          "assisted_trials": 52,
+          "saturated_trials": 52
+        },
+        "tactile_selected": {
+          "trials": 52,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 23.163531927909624,
+          "assisted_trials": 52,
+          "saturated_trials": 52
+        }
+      },
+      "selection_metrics": {
+        "current": {
+          "disturbed": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "upward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "outward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "active_trials": 64,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2461,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2461,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 27,
+            "selected_tactile_support_frames": 2389
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 4,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 91,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 91,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 83
+          },
+          "upward": {
+            "active_trials": 7,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 185,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 185,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 178
+          },
+          "outward": {
+            "active_trials": 53,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2185,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2185,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 27,
+            "selected_tactile_support_frames": 2128
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "active_trials": 64,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2291,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2291,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 20,
+            "selected_tactile_support_frames": 2291
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 4,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 81,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 81,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 81
+          },
+          "upward": {
+            "active_trials": 7,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 170,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 170,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 170
+          },
+          "outward": {
+            "active_trials": 53,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2040,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2040,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 20,
+            "selected_tactile_support_frames": 2040
+          }
+        }
+      },
+      "audit": {
+        "trials": 768,
+        "frames": 66048,
+        "verified_prefixes": 512,
+        "identical_action_pairs": 384,
+        "replays": 3,
+        "archived_replays": 0
+      }
+    },
+    "1.35": {
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 65,
+            "recoveries": 128,
+            "joint": 57,
+            "drops": 24,
+            "losses": 91,
+            "mean_final_yaw_error_deg": 14.96492127232841
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 46,
+              "recoveries": 60,
+              "joint": 45,
+              "drops": 0,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 2.531888728760953
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 42,
+              "recoveries": 54,
+              "joint": 40,
+              "drops": 0,
+              "losses": 32,
+              "mean_final_yaw_error_deg": 3.126118456945506
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 23,
+              "recoveries": 26,
+              "joint": 17,
+              "drops": 18,
+              "losses": 33,
+              "mean_final_yaw_error_deg": 16.28190549603826
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 48,
+              "joint": 0,
+              "drops": 6,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 25.486739864001464
+            }
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 65,
+            "recoveries": 128,
+            "joint": 57,
+            "drops": 24,
+            "losses": 93,
+            "mean_final_yaw_error_deg": 14.196082252300629
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 46,
+              "recoveries": 60,
+              "joint": 45,
+              "drops": 0,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 2.531888728760953
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 42,
+              "recoveries": 54,
+              "joint": 40,
+              "drops": 0,
+              "losses": 32,
+              "mean_final_yaw_error_deg": 3.125248063305758
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 23,
+              "recoveries": 26,
+              "joint": 17,
+              "drops": 18,
+              "losses": 33,
+              "mean_final_yaw_error_deg": 16.160038846574622
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 48,
+              "joint": 0,
+              "drops": 6,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 23.302959847021505
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 65,
+            "recoveries": 128,
+            "joint": 57,
+            "drops": 24,
+            "losses": 93,
+            "mean_final_yaw_error_deg": 14.22939996926059
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 46,
+              "recoveries": 60,
+              "joint": 45,
+              "drops": 0,
+              "losses": 36,
+              "mean_final_yaw_error_deg": 2.531888728760953
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 42,
+              "recoveries": 54,
+              "joint": 40,
+              "drops": 0,
+              "losses": 32,
+              "mean_final_yaw_error_deg": 3.12524801039915
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 23,
+              "recoveries": 26,
+              "joint": 17,
+              "drops": 18,
+              "losses": 33,
+              "mean_final_yaw_error_deg": 16.173291748151136
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 48,
+              "joint": 0,
+              "drops": 6,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 23.38966014923149
+            }
+          }
+        }
+      },
+      "paired_vs_current": {
+        "fixed_ring": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.7688390200277816,
+              "seed_cluster_ci_95": [
+                -1.3558435454072584,
+                -0.2644010181802005
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.0008703936397478351,
+              "seed_cluster_ci_95": [
+                -0.002655841300863049,
+                4.414307522582206e-05
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.12186664946363779,
+              "seed_cluster_ci_95": [
+                -0.35432489725062033,
+                3.5098295585833365e-05
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -2.1837800169799593,
+              "seed_cluster_ci_95": [
+                -3.947842939233625,
+                -0.6841890498877743
+              ]
+            }
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.7355213030678199,
+              "seed_cluster_ci_95": [
+                -1.319329637894979,
+                -0.2439005646087534
+              ]
+            }
+          },
+          "control": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "lateral": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.0008704465463558186,
+              "seed_cluster_ci_95": [
+                -0.002655841300863049,
+                4.414307522582206e-05
+              ]
+            }
+          },
+          "upward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.10861374788712386,
+              "seed_cluster_ci_95": [
+                -0.3237945123322044,
+                8.229442535720979e-05
+              ]
+            }
+          },
+          "outward": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "goal_reached": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -2.09707971476998,
+              "seed_cluster_ci_95": [
+                -3.8501655820032368,
+                -0.6326175268341495
+              ]
+            }
+          }
+        }
+      },
+      "baseline_survived_with_positive_yaw_excess": {
+        "current": {
+          "trials": 54,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 26.253452166909213,
+          "assisted_trials": 0,
+          "saturated_trials": 54
+        },
+        "fixed_ring": {
+          "trials": 54,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 23.665268443081114,
+          "assisted_trials": 54,
+          "saturated_trials": 54
+        },
+        "tactile_selected": {
+          "trials": 54,
+          "goals": 0,
+          "drops": 0,
+          "mean_final_error_deg": 23.76802435681146,
+          "assisted_trials": 54,
+          "saturated_trials": 54
+        }
+      },
+      "selection_metrics": {
+        "current": {
+          "disturbed": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "upward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "outward": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          }
+        },
+        "fixed_ring": {
+          "disturbed": {
+            "active_trials": 75,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2757,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2757,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 41,
+            "selected_tactile_support_frames": 2678
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 3,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 69,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 69,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 2,
+            "selected_tactile_support_frames": 65
+          },
+          "upward": {
+            "active_trials": 18,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 424,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 424,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 398
+          },
+          "outward": {
+            "active_trials": 54,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2264,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2264,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 39,
+            "selected_tactile_support_frames": 2215
+          }
+        },
+        "tactile_selected": {
+          "disturbed": {
+            "active_trials": 75,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2566,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2566,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 37,
+            "selected_tactile_support_frames": 2566
+          },
+          "control": {
+            "active_trials": 0,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 0,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 0,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 0
+          },
+          "lateral": {
+            "active_trials": 3,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 64,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 64,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 2,
+            "selected_tactile_support_frames": 64
+          },
+          "upward": {
+            "active_trials": 18,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 374,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 374,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 0,
+            "selected_tactile_support_frames": 374
+          },
+          "outward": {
+            "active_trials": 54,
+            "trials_with_switches": 0,
+            "finger_assist_frames": 2128,
+            "selected_index_frames": 0,
+            "selected_middle_frames": 0,
+            "selected_ring_frames": 2128,
+            "switches_between_active_fingers": 0,
+            "selected_real_support_frames": 35,
+            "selected_tactile_support_frames": 2128
+          }
+        }
+      },
+      "audit": {
+        "trials": 768,
+        "frames": 66048,
+        "verified_prefixes": 512,
+        "identical_action_pairs": 362,
+        "replays": 3,
+        "archived_replays": 2
+      }
+    }
+  },
+  "elapsed_seconds": 203.2959879169939
+}

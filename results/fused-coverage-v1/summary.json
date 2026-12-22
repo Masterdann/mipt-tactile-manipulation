@@ -1,0 +1,924 @@
+{
+  "models": {
+    "fused": {
+      "episodes": 4608,
+      "eligible_late_losses": 1447,
+      "late_losses_with_timing_window": 815,
+      "new_late_coverage": 0,
+      "late_coverage_rate": 0.0,
+      "new_late_coverage_seeds": 0,
+      "decision_changed": 0,
+      "baseline_hit": 107,
+      "joint_hit": 107,
+      "baseline_hits_retained": 107,
+      "retention": 1.0,
+      "useful_gains": 0,
+      "useful_losses": 0,
+      "budgets": {
+        "false_1_5": {
+          "baseline": 3122,
+          "joint": 3122
+        },
+        "control_alarm": {
+          "baseline": 67,
+          "joint": 67
+        }
+      },
+      "control_added": 0,
+      "control_alarm_moved_earlier": 0,
+      "predictor_crossed": 0,
+      "predictor_crossed_at_or_after_baseline": 0,
+      "early_or_at_pulse_perturbed": 42,
+      "net_useful_gain_per_perturbed_episode": 0.0,
+      "net_useful_gain_ci_95": [
+        0.0,
+        0.0
+      ],
+      "by_profile": {
+        "control": {
+          "episodes": 1152,
+          "eligible_late_losses": 0,
+          "late_losses_with_timing_window": 0,
+          "new_late_coverage": 0,
+          "late_coverage_rate": null,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 0,
+          "joint_hit": 0,
+          "baseline_hits_retained": 0,
+          "retention": null,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 63,
+              "joint": 63
+            },
+            "control_alarm": {
+              "baseline": 67,
+              "joint": 67
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 0
+        },
+        "ramp": {
+          "episodes": 1152,
+          "eligible_late_losses": 294,
+          "late_losses_with_timing_window": 15,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 68,
+          "joint_hit": 68,
+          "baseline_hits_retained": 68,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 1059,
+              "joint": 1059
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        },
+        "ramp12": {
+          "episodes": 1152,
+          "eligible_late_losses": 519,
+          "late_losses_with_timing_window": 248,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 20,
+          "joint_hit": 20,
+          "baseline_hits_retained": 20,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 1086,
+              "joint": 1086
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        },
+        "ramp20": {
+          "episodes": 1152,
+          "eligible_late_losses": 634,
+          "late_losses_with_timing_window": 552,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 19,
+          "joint_hit": 19,
+          "baseline_hits_retained": 19,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 914,
+              "joint": 914
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        }
+      },
+      "budget_passed": true,
+      "advance_to_control": false,
+      "late_coverage_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "retrospective_same_budget": {
+        "note": "Optimized on test outcomes; descriptive, does not alter the frozen model.",
+        "new_late_coverage": 2,
+        "decision_changed": 20,
+        "budgets": {
+          "false_1_5": {
+            "baseline": 3122,
+            "joint": 3116
+          },
+          "control_alarm": {
+            "baseline": 67,
+            "joint": 67
+          }
+        },
+        "by_profile": {
+          "control": {
+            "episodes": 1152,
+            "eligible_late_losses": 0,
+            "late_losses_with_timing_window": 0,
+            "new_late_coverage": 0,
+            "late_coverage_rate": null,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 0,
+            "joint_hit": 0,
+            "baseline_hits_retained": 0,
+            "retention": null,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 63,
+                "joint": 63
+              },
+              "control_alarm": {
+                "baseline": 67,
+                "joint": 67
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 0
+          },
+          "ramp": {
+            "episodes": 1152,
+            "eligible_late_losses": 294,
+            "late_losses_with_timing_window": 15,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 10,
+            "baseline_hit": 68,
+            "joint_hit": 68,
+            "baseline_hits_retained": 68,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1059,
+                "joint": 1059
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 59,
+            "predictor_crossed_at_or_after_baseline": 49,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp12": {
+            "episodes": 1152,
+            "eligible_late_losses": 519,
+            "late_losses_with_timing_window": 248,
+            "new_late_coverage": 1,
+            "late_coverage_rate": 0.0019267822736030828,
+            "new_late_coverage_seeds": 1,
+            "decision_changed": 8,
+            "baseline_hit": 20,
+            "joint_hit": 21,
+            "baseline_hits_retained": 20,
+            "retention": 1.0,
+            "useful_gains": 1,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1086,
+                "joint": 1081
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 28,
+            "predictor_crossed_at_or_after_baseline": 20,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp20": {
+            "episodes": 1152,
+            "eligible_late_losses": 634,
+            "late_losses_with_timing_window": 552,
+            "new_late_coverage": 1,
+            "late_coverage_rate": 0.0015772870662460567,
+            "new_late_coverage_seeds": 1,
+            "decision_changed": 2,
+            "baseline_hit": 19,
+            "joint_hit": 20,
+            "baseline_hits_retained": 19,
+            "retention": 1.0,
+            "useful_gains": 1,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 914,
+                "joint": 913
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 22,
+            "predictor_crossed_at_or_after_baseline": 20,
+            "early_or_at_pulse_perturbed": 14
+          }
+        },
+        "useful_gains": 2,
+        "useful_losses": 0,
+        "late_coverage_by_lead": {
+          "2": 2,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "examples": [
+          {
+            "seed": 8663,
+            "friction": 0.65,
+            "profile": "ramp12",
+            "pulse": 30,
+            "physical_loss": 33,
+            "reactive_alarm": 34,
+            "joint_alarm": 31
+          },
+          {
+            "seed": 8877,
+            "friction": 0.65,
+            "profile": "ramp20",
+            "pulse": 30,
+            "physical_loss": 34,
+            "reactive_alarm": 41,
+            "joint_alarm": 32
+          }
+        ]
+      },
+      "retrospective_without_retention_guard": {
+        "new_late_coverage": 2,
+        "baseline_hits_retained": 107,
+        "budgets": {
+          "false_1_5": {
+            "baseline": 3122,
+            "joint": 3116
+          },
+          "control_alarm": {
+            "baseline": 67,
+            "joint": 67
+          }
+        },
+        "by_profile": {
+          "control": {
+            "episodes": 1152,
+            "eligible_late_losses": 0,
+            "late_losses_with_timing_window": 0,
+            "new_late_coverage": 0,
+            "late_coverage_rate": null,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 0,
+            "joint_hit": 0,
+            "baseline_hits_retained": 0,
+            "retention": null,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 63,
+                "joint": 63
+              },
+              "control_alarm": {
+                "baseline": 67,
+                "joint": 67
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 0
+          },
+          "ramp": {
+            "episodes": 1152,
+            "eligible_late_losses": 294,
+            "late_losses_with_timing_window": 15,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 10,
+            "baseline_hit": 68,
+            "joint_hit": 68,
+            "baseline_hits_retained": 68,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1059,
+                "joint": 1059
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 59,
+            "predictor_crossed_at_or_after_baseline": 49,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp12": {
+            "episodes": 1152,
+            "eligible_late_losses": 519,
+            "late_losses_with_timing_window": 248,
+            "new_late_coverage": 1,
+            "late_coverage_rate": 0.0019267822736030828,
+            "new_late_coverage_seeds": 1,
+            "decision_changed": 8,
+            "baseline_hit": 20,
+            "joint_hit": 21,
+            "baseline_hits_retained": 20,
+            "retention": 1.0,
+            "useful_gains": 1,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1086,
+                "joint": 1081
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 28,
+            "predictor_crossed_at_or_after_baseline": 20,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp20": {
+            "episodes": 1152,
+            "eligible_late_losses": 634,
+            "late_losses_with_timing_window": 552,
+            "new_late_coverage": 1,
+            "late_coverage_rate": 0.0015772870662460567,
+            "new_late_coverage_seeds": 1,
+            "decision_changed": 2,
+            "baseline_hit": 19,
+            "joint_hit": 20,
+            "baseline_hits_retained": 19,
+            "retention": 1.0,
+            "useful_gains": 1,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 914,
+                "joint": 913
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 22,
+            "predictor_crossed_at_or_after_baseline": 20,
+            "early_or_at_pulse_perturbed": 14
+          }
+        }
+      }
+    },
+    "kinematic": {
+      "episodes": 4608,
+      "eligible_late_losses": 1447,
+      "late_losses_with_timing_window": 815,
+      "new_late_coverage": 0,
+      "late_coverage_rate": 0.0,
+      "new_late_coverage_seeds": 0,
+      "decision_changed": 0,
+      "baseline_hit": 107,
+      "joint_hit": 107,
+      "baseline_hits_retained": 107,
+      "retention": 1.0,
+      "useful_gains": 0,
+      "useful_losses": 0,
+      "budgets": {
+        "false_1_5": {
+          "baseline": 3122,
+          "joint": 3122
+        },
+        "control_alarm": {
+          "baseline": 67,
+          "joint": 67
+        }
+      },
+      "control_added": 0,
+      "control_alarm_moved_earlier": 0,
+      "predictor_crossed": 0,
+      "predictor_crossed_at_or_after_baseline": 0,
+      "early_or_at_pulse_perturbed": 42,
+      "net_useful_gain_per_perturbed_episode": 0.0,
+      "net_useful_gain_ci_95": [
+        0.0,
+        0.0
+      ],
+      "by_profile": {
+        "control": {
+          "episodes": 1152,
+          "eligible_late_losses": 0,
+          "late_losses_with_timing_window": 0,
+          "new_late_coverage": 0,
+          "late_coverage_rate": null,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 0,
+          "joint_hit": 0,
+          "baseline_hits_retained": 0,
+          "retention": null,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 63,
+              "joint": 63
+            },
+            "control_alarm": {
+              "baseline": 67,
+              "joint": 67
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 0
+        },
+        "ramp": {
+          "episodes": 1152,
+          "eligible_late_losses": 294,
+          "late_losses_with_timing_window": 15,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 68,
+          "joint_hit": 68,
+          "baseline_hits_retained": 68,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 1059,
+              "joint": 1059
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        },
+        "ramp12": {
+          "episodes": 1152,
+          "eligible_late_losses": 519,
+          "late_losses_with_timing_window": 248,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 20,
+          "joint_hit": 20,
+          "baseline_hits_retained": 20,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 1086,
+              "joint": 1086
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        },
+        "ramp20": {
+          "episodes": 1152,
+          "eligible_late_losses": 634,
+          "late_losses_with_timing_window": 552,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 19,
+          "joint_hit": 19,
+          "baseline_hits_retained": 19,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 914,
+              "joint": 914
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 14
+        }
+      },
+      "budget_passed": true,
+      "advance_to_control": false,
+      "late_coverage_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "retrospective_same_budget": {
+        "note": "Optimized on test outcomes; descriptive, does not alter the frozen model.",
+        "new_late_coverage": 0,
+        "decision_changed": 0,
+        "budgets": {
+          "false_1_5": {
+            "baseline": 3122,
+            "joint": 3122
+          },
+          "control_alarm": {
+            "baseline": 67,
+            "joint": 67
+          }
+        },
+        "by_profile": {
+          "control": {
+            "episodes": 1152,
+            "eligible_late_losses": 0,
+            "late_losses_with_timing_window": 0,
+            "new_late_coverage": 0,
+            "late_coverage_rate": null,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 0,
+            "joint_hit": 0,
+            "baseline_hits_retained": 0,
+            "retention": null,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 63,
+                "joint": 63
+              },
+              "control_alarm": {
+                "baseline": 67,
+                "joint": 67
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 0
+          },
+          "ramp": {
+            "episodes": 1152,
+            "eligible_late_losses": 294,
+            "late_losses_with_timing_window": 15,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 68,
+            "joint_hit": 68,
+            "baseline_hits_retained": 68,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1059,
+                "joint": 1059
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp12": {
+            "episodes": 1152,
+            "eligible_late_losses": 519,
+            "late_losses_with_timing_window": 248,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 20,
+            "joint_hit": 20,
+            "baseline_hits_retained": 20,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1086,
+                "joint": 1086
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp20": {
+            "episodes": 1152,
+            "eligible_late_losses": 634,
+            "late_losses_with_timing_window": 552,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 19,
+            "joint_hit": 19,
+            "baseline_hits_retained": 19,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 914,
+                "joint": 914
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          }
+        },
+        "useful_gains": 0,
+        "useful_losses": 0,
+        "late_coverage_by_lead": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "examples": []
+      },
+      "retrospective_without_retention_guard": {
+        "new_late_coverage": 0,
+        "baseline_hits_retained": 107,
+        "budgets": {
+          "false_1_5": {
+            "baseline": 3122,
+            "joint": 3122
+          },
+          "control_alarm": {
+            "baseline": 67,
+            "joint": 67
+          }
+        },
+        "by_profile": {
+          "control": {
+            "episodes": 1152,
+            "eligible_late_losses": 0,
+            "late_losses_with_timing_window": 0,
+            "new_late_coverage": 0,
+            "late_coverage_rate": null,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 0,
+            "joint_hit": 0,
+            "baseline_hits_retained": 0,
+            "retention": null,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 63,
+                "joint": 63
+              },
+              "control_alarm": {
+                "baseline": 67,
+                "joint": 67
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 0
+          },
+          "ramp": {
+            "episodes": 1152,
+            "eligible_late_losses": 294,
+            "late_losses_with_timing_window": 15,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 68,
+            "joint_hit": 68,
+            "baseline_hits_retained": 68,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1059,
+                "joint": 1059
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp12": {
+            "episodes": 1152,
+            "eligible_late_losses": 519,
+            "late_losses_with_timing_window": 248,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 20,
+            "joint_hit": 20,
+            "baseline_hits_retained": 20,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 1086,
+                "joint": 1086
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          },
+          "ramp20": {
+            "episodes": 1152,
+            "eligible_late_losses": 634,
+            "late_losses_with_timing_window": 552,
+            "new_late_coverage": 0,
+            "late_coverage_rate": 0.0,
+            "new_late_coverage_seeds": 0,
+            "decision_changed": 0,
+            "baseline_hit": 19,
+            "joint_hit": 19,
+            "baseline_hits_retained": 19,
+            "retention": 1.0,
+            "useful_gains": 0,
+            "useful_losses": 0,
+            "budgets": {
+              "false_1_5": {
+                "baseline": 914,
+                "joint": 914
+              },
+              "control_alarm": {
+                "baseline": 0,
+                "joint": 0
+              }
+            },
+            "control_added": 0,
+            "control_alarm_moved_earlier": 0,
+            "predictor_crossed": 0,
+            "predictor_crossed_at_or_after_baseline": 0,
+            "early_or_at_pulse_perturbed": 14
+          }
+        }
+      }
+    }
+  },
+  "fused_minus_kinematic_late_coverage_per_episode": {
+    "difference": 0.0,
+    "ci_95": [
+      0.0,
+      0.0
+    ]
+  }
+}

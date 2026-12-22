@@ -1,0 +1,115 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "dependencies": {
+    "gymnasium": "1.4.0",
+    "gymnasium-robotics": "1.4.2",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5"
+  },
+  "source": "runs/grip-comparison-v1",
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "seeds": {
+    "development": [
+      5000,
+      5001,
+      5002,
+      5003,
+      5004,
+      5005,
+      5006,
+      5007,
+      5008,
+      5009,
+      5010,
+      5011,
+      5012,
+      5013,
+      5014,
+      5015
+    ],
+    "evaluation": [
+      5016,
+      5017,
+      5018,
+      5019,
+      5020,
+      5021,
+      5022,
+      5023,
+      5024,
+      5025,
+      5026,
+      5027,
+      5028,
+      5029,
+      5030,
+      5031
+    ]
+  },
+  "frictions": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "pulse_profiles_n": {
+    "control": [
+      0.0
+    ],
+    "abrupt": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "ramp": [
+      0.4444444444444444,
+      0.8888888888888888,
+      1.3333333333333333,
+      1.7777777777777777,
+      2.2222222222222223,
+      2.6666666666666665,
+      3.111111111111111,
+      3.5555555555555554
+    ]
+  },
+  "pulse_direction_world": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "same_disturbed_impulse_n_s": 0.64,
+  "pulse_start": "evaluation_start(seed); first nonzero force on action p, after observing frame p",
+  "nominal": "GripController variant=nominal, no intervention; matched_reset at each friction",
+  "replay_policy": "First seed per split, friction and condition; matched prefixes for every perturbed episode",
+  "step_s": 0.04,
+  "terminal_frame": 85,
+  "horizon_frames": 5,
+  "stable_to_arm_frames": 3,
+  "loss_confirmation_frames_after_onset": 2,
+  "support_threshold_n": 0.05,
+  "target_window_frames": 12,
+  "secondary_sensitivity_window_frames": 16,
+  "methods": [
+    "velocity_change",
+    "unloading"
+  ],
+  "fixed_velocity_change_threshold_m_s": 0.011155927847358594,
+  "unloading_history_frames": 3,
+  "alarm": "One first eligible threshold crossing. No pulse phase or counterfactual data in the alarm rule.",
+  "eligibility": "Causal nominal gate, complete prediction horizon and loss confirmation window",
+  "false_alarm": "Alarm with no physical support-loss onset in the next 1\u20135 frames",
+  "target": "First confirmed physical loss strictly after pulse through p+12 in a perturbed episode",
+  "opportunity": "Eligible postpulse frame 2\u20135 before target with maximum tactile channel difference from matched control >=0.01 N; earlier than the first fixed alarm if it preceded loss",
+  "diagnostic_tactile_difference_floor_n": 0.01,
+  "development_calibration": [
+    "Global false and control alarm ceilings match fixed \u0394v counts",
+    "maximize strictly postpulse target hits with 2\u20135 frame lead",
+    "maximize all target hits with 2\u20135 frame lead",
+    "minimize false alarms",
+    "highest threshold; no alarm is represented by null"
+  ]
+}

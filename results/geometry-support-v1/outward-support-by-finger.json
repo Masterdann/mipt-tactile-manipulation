@@ -1,0 +1,102 @@
+{
+  "th": {
+    "tactile": {
+      "true_positives": 2435,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 1271,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f0_5": 1.0
+    },
+    "tactile_and_geometry": {
+      "true_positives": 1545,
+      "false_positives": 0,
+      "false_negatives": 890,
+      "true_negatives": 1271,
+      "precision": 1.0,
+      "recall": 0.6344969199178645,
+      "f0_5": 0.8966918165989554
+    }
+  },
+  "ff": {
+    "tactile": {
+      "true_positives": 3530,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 176,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f0_5": 1.0
+    },
+    "tactile_and_geometry": {
+      "true_positives": 2752,
+      "false_positives": 0,
+      "false_negatives": 778,
+      "true_negatives": 176,
+      "precision": 1.0,
+      "recall": 0.7796033994334277,
+      "f0_5": 0.94648507360022
+    }
+  },
+  "mf": {
+    "tactile": {
+      "true_positives": 2059,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 1647,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f0_5": 1.0
+    },
+    "tactile_and_geometry": {
+      "true_positives": 1664,
+      "false_positives": 0,
+      "false_negatives": 395,
+      "true_negatives": 1647,
+      "precision": 1.0,
+      "recall": 0.8081593006313744,
+      "f0_5": 0.9546758462421113
+    }
+  },
+  "rf": {
+    "tactile": {
+      "true_positives": 60,
+      "false_positives": 3451,
+      "false_negatives": 0,
+      "true_negatives": 195,
+      "precision": 0.01708914839077186,
+      "recall": 1.0,
+      "f0_5": 0.02127056154282473
+    },
+    "tactile_and_geometry": {
+      "true_positives": 54,
+      "false_positives": 43,
+      "false_negatives": 6,
+      "true_negatives": 3603,
+      "precision": 0.5567010309278351,
+      "recall": 0.9,
+      "f0_5": 0.6026785714285714
+    }
+  },
+  "lf": {
+    "tactile": {
+      "true_positives": 451,
+      "false_positives": 3074,
+      "false_negatives": 0,
+      "true_negatives": 181,
+      "precision": 0.1279432624113475,
+      "recall": 1.0,
+      "f0_5": 0.15497216686138407
+    },
+    "tactile_and_geometry": {
+      "true_positives": 378,
+      "false_positives": 60,
+      "false_negatives": 73,
+      "true_negatives": 3195,
+      "precision": 0.863013698630137,
+      "recall": 0.8381374722838137,
+      "f0_5": 0.8579210167952791
+    }
+  }
+}

@@ -1,0 +1,4244 @@
+{
+  "coefficients": {
+    "0.65": {
+      "triggers": {
+        "reactive": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 39,
+                "recoveries": 72,
+                "joint": 35,
+                "drops": 51,
+                "losses": 92,
+                "mean_final_yaw_error_deg": 11.975432808068133
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 26,
+                  "recoveries": 45,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 13,
+                  "mean_final_yaw_error_deg": 3.0283794329766973
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 43,
+                  "joint": 23,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 3.440541987978499
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 14,
+                  "recoveries": 12,
+                  "joint": 11,
+                  "drops": 28,
+                  "losses": 43,
+                  "mean_final_yaw_error_deg": 9.144495091962375
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 17,
+                  "joint": 1,
+                  "drops": 23,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 23.34126134426353
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 39,
+                "recoveries": 72,
+                "joint": 35,
+                "drops": 51,
+                "losses": 92,
+                "mean_final_yaw_error_deg": 12.021931990815734
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 26,
+                  "recoveries": 45,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 13,
+                  "mean_final_yaw_error_deg": 3.0283794329766973
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 43,
+                  "joint": 23,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 3.440541987978499
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 14,
+                  "recoveries": 12,
+                  "joint": 11,
+                  "drops": 28,
+                  "losses": 43,
+                  "mean_final_yaw_error_deg": 9.22284255946786
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 17,
+                  "joint": 1,
+                  "drops": 23,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 23.40241142500084
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.046499182747599316,
+                "deltas_by_training_seed": [
+                  0.046499182747599316
+                ],
+                "paired_seed_ci_95": [
+                  -8.889579443168334e-05,
+                  0.1190956327037767
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.07834746750548523,
+                "deltas_by_training_seed": [
+                  0.07834746750548523
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.23498641969446984
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.06115008073731273,
+                "deltas_by_training_seed": [
+                  0.06115008073731273
+                ],
+                "paired_seed_ci_95": [
+                  -0.0007010062903128519,
+                  0.18441730200107642
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 88,
+              "resumed": 40,
+              "finished_ramp": 40,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 4,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 9.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 88,
+              "resumed": 36,
+              "finished_ramp": 35,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 5,
+              "median_alarm_to_resume_steps": 9.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 88,
+              "resumed": 40,
+              "finished_ramp": 40,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 4,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 9.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 88,
+              "resumed": 36,
+              "finished_ramp": 35,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 5,
+              "median_alarm_to_resume_steps": 9.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 1,
+            "prevented_until_end": 4,
+            "delay_steps_median": 46.0
+          }
+        },
+        "persistence": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 34,
+                "recoveries": 69,
+                "joint": 30,
+                "drops": 51,
+                "losses": 84,
+                "mean_final_yaw_error_deg": 11.125112384354809
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 21,
+                  "recoveries": 45,
+                  "joint": 20,
+                  "drops": 0,
+                  "losses": 12,
+                  "mean_final_yaw_error_deg": 3.5910284853211145
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 20,
+                  "recoveries": 43,
+                  "joint": 19,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.7707766658946427
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 14,
+                  "recoveries": 11,
+                  "joint": 11,
+                  "drops": 27,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 7.0275884986031825
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 15,
+                  "joint": 0,
+                  "drops": 24,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 22.576971988566598
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 34,
+                "recoveries": 69,
+                "joint": 30,
+                "drops": 51,
+                "losses": 84,
+                "mean_final_yaw_error_deg": 11.125112384354809
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 21,
+                  "recoveries": 45,
+                  "joint": 20,
+                  "drops": 0,
+                  "losses": 12,
+                  "mean_final_yaw_error_deg": 3.5910284853211145
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 20,
+                  "recoveries": 43,
+                  "joint": 19,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.7707766658946427
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 14,
+                  "recoveries": 11,
+                  "joint": 11,
+                  "drops": 27,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 7.0275884986031825
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 15,
+                  "joint": 0,
+                  "drops": 24,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 22.576971988566598
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 25,
+              "resumed": 24,
+              "finished_ramp": 24,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 25,
+              "resumed": 24,
+              "finished_ramp": 24,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 9,
+              "resumed": 9,
+              "finished_ramp": 9,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 9,
+              "resumed": 9,
+              "finished_ramp": 9,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 0,
+            "prevented_until_end": 0,
+            "delay_steps_median": null
+          }
+        },
+        "forecast": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 39,
+                "recoveries": 75,
+                "joint": 32,
+                "drops": 44,
+                "losses": 81,
+                "mean_final_yaw_error_deg": 11.376227978083888
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 45,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 2.9774642414351242
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 42,
+                  "joint": 21,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 3.472543752147093
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 15,
+                  "recoveries": 11,
+                  "joint": 11,
+                  "drops": 24,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 7.749744624600637
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 22,
+                  "joint": 0,
+                  "drops": 20,
+                  "losses": 32,
+                  "mean_final_yaw_error_deg": 22.906395557503938
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 39,
+                "recoveries": 75,
+                "joint": 32,
+                "drops": 44,
+                "losses": 81,
+                "mean_final_yaw_error_deg": 11.360393962967818
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 45,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 2.9774642414351242
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 42,
+                  "joint": 21,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 3.472543752147093
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 15,
+                  "recoveries": 11,
+                  "joint": 11,
+                  "drops": 24,
+                  "losses": 35,
+                  "mean_final_yaw_error_deg": 7.750542497891824
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 22,
+                  "joint": 0,
+                  "drops": 20,
+                  "losses": 32,
+                  "mean_final_yaw_error_deg": 22.85809563886453
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.01583401511607205,
+                "deltas_by_training_seed": [
+                  -0.01583401511607205
+                ],
+                "paired_seed_ci_95": [
+                  -0.04799983227760485,
+                  0.0004317876102568124
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0007978732911867089,
+                "deltas_by_training_seed": [
+                  0.0007978732911867089
+                ],
+                "paired_seed_ci_95": [
+                  4.284668668693333e-05,
+                  0.0018100883447893907
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.04829991863940286,
+                "deltas_by_training_seed": [
+                  -0.04829991863940286
+                ],
+                "paired_seed_ci_95": [
+                  -0.14447014553494655,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 51,
+              "resumed": 34,
+              "finished_ramp": 34,
+              "after_confirmed_drop": 6,
+              "zero_contacts": 6,
+              "without_three_contact_frames": 7,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.5
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 51,
+              "resumed": 28,
+              "finished_ramp": 28,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 7,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 46,
+              "resumed": 29,
+              "finished_ramp": 29,
+              "after_confirmed_drop": 6,
+              "zero_contacts": 6,
+              "without_three_contact_frames": 7,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 46,
+              "resumed": 23,
+              "finished_ramp": 23,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 7,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 1,
+            "prevented_until_end": 6,
+            "delay_steps_median": 22.0
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 576,
+        "reset_state_checks": 1152,
+        "changed_resume_pairs": 12,
+        "replays": 6,
+        "archived_trajectory_replays": 0,
+        "frames": 99072
+      }
+    },
+    "1.00": {
+      "triggers": {
+        "reactive": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 42,
+                "recoveries": 83,
+                "joint": 35,
+                "drops": 33,
+                "losses": 90,
+                "mean_final_yaw_error_deg": 13.54302470129267
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 45,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 2.9558060368744807
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 42,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.4997620648611423
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 15,
+                  "recoveries": 16,
+                  "joint": 11,
+                  "drops": 17,
+                  "losses": 45,
+                  "mean_final_yaw_error_deg": 10.257931307643908
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 25,
+                  "joint": 0,
+                  "drops": 16,
+                  "losses": 27,
+                  "mean_final_yaw_error_deg": 26.871380731372955
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 42,
+                "recoveries": 83,
+                "joint": 35,
+                "drops": 33,
+                "losses": 90,
+                "mean_final_yaw_error_deg": 13.535911572081792
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 45,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 2.9558060368744807
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 42,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.4997620648611423
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 15,
+                  "recoveries": 16,
+                  "joint": 11,
+                  "drops": 17,
+                  "losses": 45,
+                  "mean_final_yaw_error_deg": 10.257969139341375
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 25,
+                  "joint": 0,
+                  "drops": 16,
+                  "losses": 27,
+                  "mean_final_yaw_error_deg": 26.850003512042864
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.007113129210874862,
+                "deltas_by_training_seed": [
+                  -0.007113129210874862
+                ],
+                "paired_seed_ci_95": [
+                  -0.07130909908950005,
+                  0.05002614938662949
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 3.783169746718329e-05,
+                "deltas_by_training_seed": [
+                  3.783169746718329e-05
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.00011349509240154987
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.021377219330091773,
+                "deltas_by_training_seed": [
+                  -0.021377219330091773
+                ],
+                "paired_seed_ci_95": [
+                  -0.21396512896596734,
+                  0.1500027847649541
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 84,
+              "resumed": 52,
+              "finished_ramp": 52,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 3,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 84,
+              "resumed": 48,
+              "finished_ramp": 48,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 5,
+              "median_alarm_to_resume_steps": 8.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 84,
+              "resumed": 52,
+              "finished_ramp": 52,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 3,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 84,
+              "resumed": 48,
+              "finished_ramp": 48,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 5,
+              "median_alarm_to_resume_steps": 8.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 1,
+            "prevented_until_end": 4,
+            "delay_steps_median": 25.0
+          }
+        },
+        "persistence": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 38,
+                "recoveries": 80,
+                "joint": 34,
+                "drops": 31,
+                "losses": 79,
+                "mean_final_yaw_error_deg": 14.15118795603013
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 44,
+                  "joint": 23,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.178173281073633
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 41,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 21,
+                  "mean_final_yaw_error_deg": 3.674906962960817
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 13,
+                  "recoveries": 14,
+                  "joint": 11,
+                  "drops": 16,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 11.38612892050755
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 25,
+                  "joint": 1,
+                  "drops": 15,
+                  "losses": 24,
+                  "mean_final_yaw_error_deg": 27.392527984622024
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 38,
+                "recoveries": 80,
+                "joint": 34,
+                "drops": 31,
+                "losses": 79,
+                "mean_final_yaw_error_deg": 14.17088273397605
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 44,
+                  "joint": 23,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.178173281073633
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 41,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 21,
+                  "mean_final_yaw_error_deg": 3.674906962960817
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 13,
+                  "recoveries": 14,
+                  "joint": 11,
+                  "drops": 16,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 11.386129625990444
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 25,
+                  "joint": 1,
+                  "drops": 15,
+                  "losses": 24,
+                  "mean_final_yaw_error_deg": 27.45161161297689
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.01969477794592045,
+                "deltas_by_training_seed": [
+                  0.01969477794592045
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.059084098676795684
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 7.054828969899063e-07,
+                "deltas_by_training_seed": [
+                  7.054828969899063e-07
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  2.116448690969719e-06
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.05908362835486436,
+                "deltas_by_training_seed": [
+                  0.05908362835486436
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.17725088506459308
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 42,
+              "resumed": 40,
+              "finished_ramp": 38,
+              "after_confirmed_drop": 1,
+              "zero_contacts": 1,
+              "without_three_contact_frames": 3,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 42,
+              "resumed": 39,
+              "finished_ramp": 38,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 2,
+              "episodes_blocked_at_least_once": 2,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 26,
+              "resumed": 25,
+              "finished_ramp": 23,
+              "after_confirmed_drop": 1,
+              "zero_contacts": 1,
+              "without_three_contact_frames": 2,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 26,
+              "resumed": 24,
+              "finished_ramp": 23,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 2,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 1,
+            "prevented_until_end": 1,
+            "delay_steps_median": 13.0
+          }
+        },
+        "forecast": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 40,
+                "recoveries": 84,
+                "joint": 37,
+                "drops": 26,
+                "losses": 76,
+                "mean_final_yaw_error_deg": 14.063346087694526
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 46,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 2.92161369744982
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 43,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 16,
+                  "mean_final_yaw_error_deg": 3.466075786107533
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 13,
+                  "joint": 11,
+                  "drops": 14,
+                  "losses": 36,
+                  "mean_final_yaw_error_deg": 12.79008919756454
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 28,
+                  "joint": 1,
+                  "drops": 12,
+                  "losses": 24,
+                  "mean_final_yaw_error_deg": 25.93387327941151
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 41,
+                "recoveries": 84,
+                "joint": 38,
+                "drops": 26,
+                "losses": 76,
+                "mean_final_yaw_error_deg": 13.97285647186749
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 46,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 14,
+                  "mean_final_yaw_error_deg": 2.92161369744982
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 27,
+                  "recoveries": 43,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 16,
+                  "mean_final_yaw_error_deg": 3.466075786107533
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 13,
+                  "joint": 11,
+                  "drops": 14,
+                  "losses": 36,
+                  "mean_final_yaw_error_deg": 12.790671027937174
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 2,
+                  "recoveries": 28,
+                  "joint": 2,
+                  "drops": 12,
+                  "losses": 24,
+                  "mean_final_yaw_error_deg": 25.66182260155776
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.006944444444444444,
+                "deltas_by_training_seed": [
+                  0.006944444444444444
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.020833333333333332
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.006944444444444444,
+                "deltas_by_training_seed": [
+                  0.006944444444444444
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.020833333333333332
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.09048961582703763,
+                "deltas_by_training_seed": [
+                  -0.09048961582703763
+                ],
+                "paired_seed_ci_95": [
+                  -1.0202792574141004,
+                  0.8152330855836991
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  -0.020833333333333332,
+                  0.020833333333333332
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0005818303726338551,
+                "deltas_by_training_seed": [
+                  0.0005818303726338551
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.001687733110265673
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.020833333333333332,
+                "deltas_by_training_seed": [
+                  0.020833333333333332
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0625
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.020833333333333332,
+                "deltas_by_training_seed": [
+                  0.020833333333333332
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0625
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.2720506778537466,
+                "deltas_by_training_seed": [
+                  -0.2720506778537466
+                ],
+                "paired_seed_ci_95": [
+                  -3.06147591667238,
+                  2.445498677811864
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  -0.0625,
+                  0.0625
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 51,
+              "resumed": 39,
+              "finished_ramp": 39,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 10,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 51,
+              "resumed": 36,
+              "finished_ramp": 36,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 7,
+              "episodes_blocked_at_least_once": 6,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 45,
+              "resumed": 33,
+              "finished_ramp": 33,
+              "after_confirmed_drop": 3,
+              "zero_contacts": 3,
+              "without_three_contact_frames": 8,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 45,
+              "resumed": 30,
+              "finished_ramp": 30,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 5,
+              "episodes_blocked_at_least_once": 6,
+              "median_alarm_to_resume_steps": 6.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 3,
+            "prevented_until_end": 3,
+            "delay_steps_median": 16.0
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 576,
+        "reset_state_checks": 1152,
+        "changed_resume_pairs": 13,
+        "replays": 6,
+        "archived_trajectory_replays": 1,
+        "frames": 99072
+      }
+    },
+    "1.35": {
+      "triggers": {
+        "reactive": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 38,
+                "recoveries": 89,
+                "joint": 32,
+                "drops": 27,
+                "losses": 85,
+                "mean_final_yaw_error_deg": 14.708566187416327
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 26,
+                  "recoveries": 45,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.2313452751116643
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 41,
+                  "joint": 21,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.8111868948425163
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 15,
+                  "joint": 10,
+                  "drops": 15,
+                  "losses": 42,
+                  "mean_final_yaw_error_deg": 13.618464418932277
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 33,
+                  "joint": 1,
+                  "drops": 12,
+                  "losses": 25,
+                  "mean_final_yaw_error_deg": 26.696047248474184
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 38,
+                "recoveries": 89,
+                "joint": 32,
+                "drops": 27,
+                "losses": 86,
+                "mean_final_yaw_error_deg": 15.465444133824652
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 26,
+                  "recoveries": 45,
+                  "joint": 25,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.2313452751116643
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 41,
+                  "joint": 21,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.8111868948425163
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 15,
+                  "joint": 10,
+                  "drops": 15,
+                  "losses": 42,
+                  "mean_final_yaw_error_deg": 13.618503003418121
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 1,
+                  "recoveries": 33,
+                  "joint": 1,
+                  "drops": 12,
+                  "losses": 26,
+                  "mean_final_yaw_error_deg": 28.96664250321332
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.7568779464083284,
+                "deltas_by_training_seed": [
+                  0.7568779464083284
+                ],
+                "paired_seed_ci_95": [
+                  -0.24262649032855377,
+                  2.598010670011062
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.006944444444444444,
+                "deltas_by_training_seed": [
+                  0.006944444444444444
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.020833333333333332
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 3.858448584518707e-05,
+                "deltas_by_training_seed": [
+                  3.858448584518707e-05
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.00011575345753556121
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 2.2705952547391397,
+                "deltas_by_training_seed": [
+                  2.2705952547391397
+                ],
+                "paired_seed_ci_95": [
+                  -0.727890702965353,
+                  7.794032010033186
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.020833333333333332,
+                "deltas_by_training_seed": [
+                  0.020833333333333332
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0625
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 85,
+              "resumed": 61,
+              "finished_ramp": 60,
+              "after_confirmed_drop": 6,
+              "zero_contacts": 6,
+              "without_three_contact_frames": 7,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 85,
+              "resumed": 55,
+              "finished_ramp": 54,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 11,
+              "median_alarm_to_resume_steps": 8.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 85,
+              "resumed": 61,
+              "finished_ramp": 60,
+              "after_confirmed_drop": 6,
+              "zero_contacts": 6,
+              "without_three_contact_frames": 7,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 85,
+              "resumed": 55,
+              "finished_ramp": 54,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 11,
+              "median_alarm_to_resume_steps": 8.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 5,
+            "prevented_until_end": 6,
+            "delay_steps_median": 13.0
+          }
+        },
+        "persistence": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 34,
+                "recoveries": 84,
+                "joint": 29,
+                "drops": 22,
+                "losses": 86,
+                "mean_final_yaw_error_deg": 14.427548476241144
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 43,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.3894198287023847
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 22,
+                  "recoveries": 40,
+                  "joint": 19,
+                  "drops": 0,
+                  "losses": 23,
+                  "mean_final_yaw_error_deg": 3.732125078419538
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 14,
+                  "joint": 10,
+                  "drops": 12,
+                  "losses": 41,
+                  "mean_final_yaw_error_deg": 10.923587205737386
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 30,
+                  "joint": 0,
+                  "drops": 10,
+                  "losses": 22,
+                  "mean_final_yaw_error_deg": 28.626933144566504
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 34,
+                "recoveries": 84,
+                "joint": 29,
+                "drops": 22,
+                "losses": 86,
+                "mean_final_yaw_error_deg": 14.42754454120008
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 24,
+                  "recoveries": 43,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 15,
+                  "mean_final_yaw_error_deg": 3.3894198287023847
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 22,
+                  "recoveries": 40,
+                  "joint": 19,
+                  "drops": 0,
+                  "losses": 23,
+                  "mean_final_yaw_error_deg": 3.732125078419538
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 14,
+                  "joint": 10,
+                  "drops": 12,
+                  "losses": 41,
+                  "mean_final_yaw_error_deg": 10.923587205737386
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 30,
+                  "joint": 0,
+                  "drops": 10,
+                  "losses": 22,
+                  "mean_final_yaw_error_deg": 28.62692133944331
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -3.935041064353742e-06,
+                "deltas_by_training_seed": [
+                  -3.935041064353742e-06
+                ],
+                "paired_seed_ci_95": [
+                  -1.1805123193061226e-05,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -1.1805123193061226e-05,
+                "deltas_by_training_seed": [
+                  -1.1805123193061226e-05
+                ],
+                "paired_seed_ci_95": [
+                  -3.5415369579183675e-05,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 55,
+              "resumed": 54,
+              "finished_ramp": 54,
+              "after_confirmed_drop": 1,
+              "zero_contacts": 1,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 55,
+              "resumed": 53,
+              "finished_ramp": 53,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 1,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 36,
+              "resumed": 35,
+              "finished_ramp": 35,
+              "after_confirmed_drop": 1,
+              "zero_contacts": 1,
+              "without_three_contact_frames": 1,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 5.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 36,
+              "resumed": 34,
+              "finished_ramp": 34,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 0,
+              "episodes_blocked_at_least_once": 1,
+              "median_alarm_to_resume_steps": 5.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 0,
+            "prevented_until_end": 1,
+            "delay_steps_median": null
+          }
+        },
+        "forecast": {
+          "outcomes": {
+            "current": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 37,
+                "recoveries": 91,
+                "joint": 32,
+                "drops": 21,
+                "losses": 72,
+                "mean_final_yaw_error_deg": 14.673443072205576
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 46,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 13,
+                  "mean_final_yaw_error_deg": 3.211655547752574
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 42,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.754350885825532
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 14,
+                  "joint": 10,
+                  "drops": 13,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 12.900137582910778
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 35,
+                  "joint": 0,
+                  "drops": 8,
+                  "losses": 20,
+                  "mean_final_yaw_error_deg": 27.365840747880416
+                }
+              }
+            },
+            "geometry": {
+              "disturbed": {
+                "episodes": 144,
+                "goals": 37,
+                "recoveries": 91,
+                "joint": 32,
+                "drops": 21,
+                "losses": 73,
+                "mean_final_yaw_error_deg": 14.487931268585802
+              },
+              "by_case": {
+                "control": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 46,
+                  "joint": 24,
+                  "drops": 0,
+                  "losses": 13,
+                  "mean_final_yaw_error_deg": 3.211655547752574
+                },
+                "lateral": {
+                  "episodes": 48,
+                  "goals": 25,
+                  "recoveries": 42,
+                  "joint": 22,
+                  "drops": 0,
+                  "losses": 18,
+                  "mean_final_yaw_error_deg": 3.754350885825532
+                },
+                "upward": {
+                  "episodes": 48,
+                  "goals": 12,
+                  "recoveries": 14,
+                  "joint": 10,
+                  "drops": 13,
+                  "losses": 34,
+                  "mean_final_yaw_error_deg": 12.992023605842803
+                },
+                "outward": {
+                  "episodes": 48,
+                  "goals": 0,
+                  "recoveries": 35,
+                  "joint": 0,
+                  "drops": 8,
+                  "losses": 21,
+                  "mean_final_yaw_error_deg": 26.717419314089074
+                }
+              }
+            }
+          },
+          "geometry_minus_current": {
+            "disturbed": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.1855118036197718,
+                "deltas_by_training_seed": [
+                  -0.1855118036197718
+                ],
+                "paired_seed_ci_95": [
+                  -0.4230321008953305,
+                  0.017536359140602125
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.006944444444444444,
+                "deltas_by_training_seed": [
+                  0.006944444444444444
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.020833333333333332
+                ]
+              }
+            },
+            "control": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "lateral": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "upward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": 0.09188602293202663,
+                "deltas_by_training_seed": [
+                  0.09188602293202663
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.27512503482492373
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "outward": {
+              "joint_success": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "dropped": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "recovered": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "goal": {
+                "mean_delta": 0.0,
+                "deltas_by_training_seed": [
+                  0.0
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "error_deg": {
+                "mean_delta": -0.648421433791342,
+                "deltas_by_training_seed": [
+                  -0.648421433791342
+                ],
+                "paired_seed_ci_95": [
+                  -1.338634693975896,
+                  -0.08654571647995649
+                ]
+              },
+              "losses": {
+                "mean_delta": 0.020833333333333332,
+                "deltas_by_training_seed": [
+                  0.020833333333333332
+                ],
+                "paired_seed_ci_95": [
+                  0.0,
+                  0.0625
+                ]
+              }
+            }
+          },
+          "resume_all": {
+            "current": {
+              "episodes": 192,
+              "alerted": 47,
+              "resumed": 41,
+              "finished_ramp": 41,
+              "after_confirmed_drop": 4,
+              "zero_contacts": 4,
+              "without_three_contact_frames": 16,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 7.0
+            },
+            "geometry": {
+              "episodes": 192,
+              "alerted": 47,
+              "resumed": 36,
+              "finished_ramp": 36,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 11,
+              "episodes_blocked_at_least_once": 12,
+              "median_alarm_to_resume_steps": 6.0
+            }
+          },
+          "resume_disturbed": {
+            "current": {
+              "episodes": 144,
+              "alerted": 42,
+              "resumed": 36,
+              "finished_ramp": 36,
+              "after_confirmed_drop": 4,
+              "zero_contacts": 4,
+              "without_three_contact_frames": 13,
+              "episodes_blocked_at_least_once": 0,
+              "median_alarm_to_resume_steps": 8.0
+            },
+            "geometry": {
+              "episodes": 144,
+              "alerted": 42,
+              "resumed": 31,
+              "finished_ramp": 31,
+              "after_confirmed_drop": 0,
+              "zero_contacts": 0,
+              "without_three_contact_frames": 8,
+              "episodes_blocked_at_least_once": 12,
+              "median_alarm_to_resume_steps": 7.0
+            }
+          },
+          "paired_resumption": {
+            "delayed_but_resumed": 7,
+            "prevented_until_end": 5,
+            "delay_steps_median": 11.0
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 576,
+        "reset_state_checks": 1152,
+        "changed_resume_pairs": 24,
+        "replays": 6,
+        "archived_trajectory_replays": 0,
+        "frames": 99072
+      }
+    }
+  },
+  "elapsed_seconds": 299.7913717079791
+}

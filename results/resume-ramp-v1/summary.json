@@ -1,0 +1,1366 @@
+{
+  "control": {
+    "episodes_per_method": 38,
+    "baseline_lost_by_deadline": 3,
+    "methods": {
+      "baseline": {
+        "recovered_by_deadline": 0.9473684210526315,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 4.0104865841664905,
+        "low_support_frames": 3.973684210526316,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 1,
+        "triggered": 0,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 9,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0
+      },
+      "feedback": {
+        "recovered_by_deadline": 0.9473684210526315,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 4.0104865841664905,
+        "low_support_frames": 3.973684210526316,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 1,
+        "triggered": 0,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 9,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0
+      },
+      "ramp": {
+        "recovered_by_deadline": 0.9473684210526315,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 4.0104865841664905,
+        "low_support_frames": 3.973684210526316,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 1,
+        "triggered": 0,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 9,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0
+      },
+      "guarded": {
+        "recovered_by_deadline": 0.9473684210526315,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 4.0104865841664905,
+        "low_support_frames": 3.973684210526316,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 1,
+        "triggered": 0,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 9,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0
+      }
+    },
+    "common_resumed": 0,
+    "common_resumed_with_full_window": 0
+  },
+  "lateral": {
+    "episodes_per_method": 38,
+    "baseline_lost_by_deadline": 6,
+    "methods": {
+      "baseline": {
+        "recovered_by_deadline": 0.8157894736842105,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 5.002904081105988,
+        "low_support_frames": 6.526315789473684,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 1,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 11,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 1,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0,
+        "early_relapse_delta": 0.0,
+        "early_relapse_delta_ci_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feedback": {
+        "recovered_by_deadline": 0.8157894736842105,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 5.005266795284822,
+        "low_support_frames": 6.105263157894737,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0023627141788340935,
+            "ci_95": [
+              0.0,
+              0.0070881425365022805
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -0.42105263157894735,
+            "ci_95": [
+              -1.263157894736842,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 1,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 11,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0
+      },
+      "ramp": {
+        "recovered_by_deadline": 0.8157894736842105,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 5.002924506690686,
+        "low_support_frames": 6.552631578947368,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 2.042558469832712e-05,
+            "ci_95": [
+              0.0,
+              6.127675409498137e-05
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.02631578947368421,
+            "ci_95": [
+              0.0,
+              0.07894736842105263
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 1,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 11,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 1,
+        "completed_ramp": 1,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0,
+        "early_relapse_delta": 0.0,
+        "early_relapse_delta_ci_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "guarded": {
+        "recovered_by_deadline": 0.8157894736842105,
+        "dropped": 0.0,
+        "goal_reached": 0.34210526315789475,
+        "final_yaw_error_deg": 5.002924506690686,
+        "low_support_frames": 6.552631578947368,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 2.042558469832712e-05,
+            "ci_95": [
+              0.0,
+              6.127675409498137e-05
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.02631578947368421,
+            "ci_95": [
+              0.0,
+              0.07894736842105263
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 1,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 11,
+        "joint_recovery_goal": 12,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 1,
+        "completed_ramp": 1,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 0,
+        "relapse_any_after_resume": 0,
+        "early_relapse_delta": 0.0,
+        "early_relapse_delta_ci_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "common_resumed": 1,
+    "common_resumed_with_full_window": 1
+  },
+  "upward": {
+    "episodes_per_method": 38,
+    "baseline_lost_by_deadline": 29,
+    "methods": {
+      "baseline": {
+        "recovered_by_deadline": 0.2631578947368421,
+        "dropped": 0.39473684210526316,
+        "goal_reached": 0.18421052631578946,
+        "final_yaw_error_deg": 13.792445660932296,
+        "low_support_frames": 36.63157894736842,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 2,
+        "triggered": 33,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 43,
+        "joint_recovery_goal": 4,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 21,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 8,
+        "relapse_any_after_resume": 11,
+        "early_relapse_delta": 0.0,
+        "early_relapse_delta_ci_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feedback": {
+        "recovered_by_deadline": 0.21052631578947367,
+        "dropped": 0.39473684210526316,
+        "goal_reached": 0.18421052631578946,
+        "final_yaw_error_deg": 9.749107135211341,
+        "low_support_frames": 36.973684210526315,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": -0.05263157894736842,
+            "ci_95": [
+              -0.13157894736842105,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              -0.07894736842105263,
+              0.07894736842105263
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": -4.043338525720958,
+            "ci_95": [
+              -8.057676752235611,
+              -0.9338078053715092
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.34210526315789475,
+            "ci_95": [
+              -1.631578947368421,
+              2.579605263157885
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 33,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 34,
+        "joint_recovery_goal": 4,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0
+      },
+      "ramp": {
+        "recovered_by_deadline": 0.3157894736842105,
+        "dropped": 0.39473684210526316,
+        "goal_reached": 0.15789473684210525,
+        "final_yaw_error_deg": 13.812098820092448,
+        "low_support_frames": 36.5,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.05263157894736842,
+            "ci_95": [
+              0.0,
+              0.13157894736842105
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": -0.02631578947368421,
+            "ci_95": [
+              -0.07894736842105263,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.01965315916015062,
+            "ci_95": [
+              -0.5692173030170363,
+              0.6225516238871635
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -0.13157894736842105,
+            "ci_95": [
+              -1.0526315789473684,
+              0.7894736842105263
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 4,
+        "triggered": 33,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 42,
+        "joint_recovery_goal": 4,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 21,
+        "completed_ramp": 21,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 7,
+        "relapse_any_after_resume": 11,
+        "early_relapse_delta": -0.047619047619047616,
+        "early_relapse_delta_ci_95": [
+          -0.19047619047619047,
+          0.09523809523809523
+        ]
+      },
+      "guarded": {
+        "recovered_by_deadline": 0.3157894736842105,
+        "dropped": 0.39473684210526316,
+        "goal_reached": 0.15789473684210525,
+        "final_yaw_error_deg": 13.983711138543702,
+        "low_support_frames": 36.18421052631579,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.05263157894736842,
+            "ci_95": [
+              0.0,
+              0.13157894736842105
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": -0.02631578947368421,
+            "ci_95": [
+              -0.07894736842105263,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.19126547761140844,
+            "ci_95": [
+              -0.2760088312640961,
+              0.7415292318953619
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -0.4473684210526316,
+            "ci_95": [
+              -1.6842105263157894,
+              0.6842105263157895
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 4,
+        "triggered": 33,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 43,
+        "joint_recovery_goal": 4,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 21,
+        "completed_ramp": 21,
+        "waited_during_ramp": 15,
+        "wait_steps": 123,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 6,
+        "relapse_any_after_resume": 11,
+        "early_relapse_delta": -0.09523809523809523,
+        "early_relapse_delta_ci_95": [
+          -0.2857142857142857,
+          0.09523809523809523
+        ]
+      }
+    },
+    "common_resumed": 21,
+    "common_resumed_with_full_window": 21
+  },
+  "outward": {
+    "episodes_per_method": 38,
+    "baseline_lost_by_deadline": 20,
+    "methods": {
+      "baseline": {
+        "recovered_by_deadline": 0.39473684210526316,
+        "dropped": 0.23684210526315788,
+        "goal_reached": 0.05263157894736842,
+        "final_yaw_error_deg": 21.54673529060506,
+        "low_support_frames": 26.657894736842106,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 0,
+        "triggered": 38,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 25,
+        "joint_recovery_goal": 2,
+        "joint_delta": 0.0,
+        "joint_delta_ci_95": [
+          0.0,
+          0.0
+        ],
+        "ever_resumed": 35,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 12,
+        "relapse_any_after_resume": 13,
+        "early_relapse_delta": 0.0,
+        "early_relapse_delta_ci_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feedback": {
+        "recovered_by_deadline": 0.4473684210526316,
+        "dropped": 0.23684210526315788,
+        "goal_reached": 0.0,
+        "final_yaw_error_deg": 25.731801532182484,
+        "low_support_frames": 26.236842105263158,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.05263157894736842,
+            "ci_95": [
+              -0.10526315789473684,
+              0.18421052631578946
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": -0.05263157894736842,
+            "ci_95": [
+              -0.13157894736842105,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 4.18506624157742,
+            "ci_95": [
+              1.0647844192089309,
+              7.9406434381106745
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -0.42105263157894735,
+            "ci_95": [
+              -2.526315789473684,
+              1.868421052631579
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 3,
+        "triggered": 38,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 27,
+        "joint_recovery_goal": 0,
+        "joint_delta": -0.05263157894736842,
+        "joint_delta_ci_95": [
+          -0.13157894736842105,
+          0.0
+        ],
+        "ever_resumed": 0,
+        "completed_ramp": 0,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0
+      },
+      "ramp": {
+        "recovered_by_deadline": 0.5,
+        "dropped": 0.23684210526315788,
+        "goal_reached": 0.07894736842105263,
+        "final_yaw_error_deg": 21.553411114415937,
+        "low_support_frames": 25.55263157894737,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.10526315789473684,
+            "ci_95": [
+              0.02631578947368421,
+              0.21052631578947367
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.02631578947368421,
+            "ci_95": [
+              0.0,
+              0.07894736842105263
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": 0.006675823810872161,
+            "ci_95": [
+              -1.029493273668707,
+              1.0451160295659008
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -1.105263157894737,
+            "ci_95": [
+              -2.1578947368421053,
+              -0.3157894736842105
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 3,
+        "triggered": 38,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 24,
+        "joint_recovery_goal": 3,
+        "joint_delta": 0.02631578947368421,
+        "joint_delta_ci_95": [
+          0.0,
+          0.07894736842105263
+        ],
+        "ever_resumed": 35,
+        "completed_ramp": 35,
+        "waited_during_ramp": 0,
+        "wait_steps": 0,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 10,
+        "relapse_any_after_resume": 12,
+        "early_relapse_delta": -0.05714285714285714,
+        "early_relapse_delta_ci_95": [
+          -0.14285714285714285,
+          0.0
+        ]
+      },
+      "guarded": {
+        "recovered_by_deadline": 0.5,
+        "dropped": 0.23684210526315788,
+        "goal_reached": 0.07894736842105263,
+        "final_yaw_error_deg": 21.493467033236612,
+        "low_support_frames": 25.736842105263158,
+        "paired_vs_baseline": {
+          "recovered_by_deadline": {
+            "mean_delta": 0.10526315789473684,
+            "ci_95": [
+              0.02631578947368421,
+              0.21052631578947367
+            ]
+          },
+          "dropped": {
+            "mean_delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "mean_delta": 0.02631578947368421,
+            "ci_95": [
+              0.0,
+              0.07894736842105263
+            ]
+          },
+          "final_yaw_error_deg": {
+            "mean_delta": -0.05326825736844772,
+            "ci_95": [
+              -1.137480232661344,
+              1.008550640903756
+            ]
+          },
+          "low_support_frames": {
+            "mean_delta": -0.9210526315789473,
+            "ci_95": [
+              -1.8157894736842106,
+              -0.13157894736842105
+            ]
+          }
+        },
+        "recovered_in_baseline_loss_subset": 3,
+        "triggered": 38,
+        "triggered_before_or_at_pulse": 0,
+        "losses": 26,
+        "joint_recovery_goal": 3,
+        "joint_delta": 0.02631578947368421,
+        "joint_delta_ci_95": [
+          0.0,
+          0.07894736842105263
+        ],
+        "ever_resumed": 35,
+        "completed_ramp": 31,
+        "waited_during_ramp": 18,
+        "wait_steps": 224,
+        "wait_steps_with_stable_simulator_grasp": 0,
+        "relapse_within_8": 11,
+        "relapse_any_after_resume": 13,
+        "early_relapse_delta": -0.02857142857142857,
+        "early_relapse_delta_ci_95": [
+          -0.08571428571428572,
+          0.0
+        ]
+      }
+    },
+    "common_resumed": 35,
+    "common_resumed_with_full_window": 35
+  },
+  "audit": {
+    "excluded": [
+      {
+        "seed": 721,
+        "pulse_start_action": 26,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 722,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "seed": 726,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 728,
+        "pulse_start_action": 30,
+        "support_counts": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 731,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 734,
+        "pulse_start_action": 29,
+        "support_counts": [
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "seed": 738,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 741,
+        "pulse_start_action": 24,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 742,
+        "pulse_start_action": 27,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 746,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 751,
+        "pulse_start_action": 24,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 755,
+        "pulse_start_action": 27,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 756,
+        "pulse_start_action": 22,
+        "support_counts": [
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "seed": 757,
+        "pulse_start_action": 23,
+        "support_counts": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "seed": 758,
+        "pulse_start_action": 27,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 760,
+        "pulse_start_action": 24,
+        "support_counts": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 762,
+        "pulse_start_action": 25,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 763,
+        "pulse_start_action": 22,
+        "support_counts": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "seed": 764,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 765,
+        "pulse_start_action": 29,
+        "support_counts": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 766,
+        "pulse_start_action": 26,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 767,
+        "pulse_start_action": 24,
+        "support_counts": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 768,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 769,
+        "pulse_start_action": 27,
+        "support_counts": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "seed": 771,
+        "pulse_start_action": 22,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 775,
+        "pulse_start_action": 27,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 777,
+        "pulse_start_action": 30,
+        "support_counts": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "seed": 778,
+        "pulse_start_action": 23,
+        "support_counts": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 781,
+        "pulse_start_action": 28,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 783,
+        "pulse_start_action": 27,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 786,
+        "pulse_start_action": 30,
+        "support_counts": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "seed": 787,
+        "pulse_start_action": 30,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 788,
+        "pulse_start_action": 30,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 791,
+        "pulse_start_action": 29,
+        "support_counts": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "deterministic_replays": 16,
+    "illustrative_episode": {
+      "seed": 725,
+      "condition": "upward",
+      "resume_frame": 33,
+      "path": "example-resumption.png"
+    },
+    "audited_frames": 52288,
+    "audited_trials": 608
+  }
+}

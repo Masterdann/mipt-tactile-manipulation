@@ -1,0 +1,255 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "previous": "runs/explicit-forecast-support-v1",
+  "checkpoint_source": "runs/tactile-abc-v1",
+  "frozen_checkpoint_sha256": {
+    "C-26021": "83e7bcf5cca5f2ccbb04d1eb7e63cc9714c00b638e201f29087c6313be0b8d75",
+    "C-26022": "fb504517794e240309b76511905cbbb6bd5bf061e6766f33abc5cd279e982128",
+    "C-26023": "c5d61497ec80a902986fcffa7800d13b4f7361aa00980f7b9b92b254cf78cee7"
+  },
+  "thresholds": {
+    "persistence": -0.012441232876529588,
+    "forecast": 0.5485211968421936
+  },
+  "test_seeds": [
+    2500,
+    2501,
+    2502,
+    2503,
+    2504,
+    2505,
+    2506,
+    2507,
+    2508,
+    2509,
+    2510,
+    2511,
+    2512,
+    2513,
+    2514,
+    2515,
+    2516,
+    2517,
+    2518,
+    2519,
+    2520,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525,
+    2526,
+    2527,
+    2528,
+    2529,
+    2530,
+    2531,
+    2532,
+    2533,
+    2534,
+    2535,
+    2536,
+    2537,
+    2538,
+    2539,
+    2540,
+    2541,
+    2542,
+    2543,
+    2544,
+    2545,
+    2546,
+    2547
+  ],
+  "source_trigger_protocol": {
+    "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+    "source": "runs/tactile-abc-v1",
+    "frozen_checkpoint_sha256": {
+      "C-26021": "83e7bcf5cca5f2ccbb04d1eb7e63cc9714c00b638e201f29087c6313be0b8d75",
+      "C-26022": "fb504517794e240309b76511905cbbb6bd5bf061e6766f33abc5cd279e982128",
+      "C-26023": "c5d61497ec80a902986fcffa7800d13b4f7361aa00980f7b9b92b254cf78cee7"
+    },
+    "arms": [
+      "nominal",
+      "reactive",
+      "persistence",
+      "forecast"
+    ],
+    "drive": {
+      "digit": "lf",
+      "sign": 1,
+      "gain": 0.014
+    },
+    "pulse_config": {
+      "control": {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "strength": 0.0,
+        "duration": 2
+      },
+      "lateral": {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "strength": 1.15,
+        "duration": 2
+      },
+      "upward": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "strength": 4.0,
+        "duration": 4
+      },
+      "outward": {
+        "direction": [
+          0.0,
+          -0.8,
+          0.6
+        ],
+        "strength": 6.0,
+        "duration": 4
+      }
+    },
+    "calibration_seeds": [
+      2200,
+      2201,
+      2202,
+      2203,
+      2204,
+      2205,
+      2206,
+      2207,
+      2208,
+      2209,
+      2210,
+      2211,
+      2212,
+      2213,
+      2214,
+      2215,
+      2216,
+      2217,
+      2218,
+      2219,
+      2220,
+      2221,
+      2222,
+      2223,
+      2224,
+      2225,
+      2226,
+      2227,
+      2228,
+      2229,
+      2230,
+      2231
+    ],
+    "calibration_coefficient": 1.0,
+    "test_seeds": [
+      2400,
+      2401,
+      2402,
+      2403,
+      2404,
+      2405,
+      2406,
+      2407,
+      2408,
+      2409,
+      2410,
+      2411,
+      2412,
+      2413,
+      2414,
+      2415,
+      2416,
+      2417,
+      2418,
+      2419,
+      2420,
+      2421,
+      2422,
+      2423,
+      2424,
+      2425,
+      2426,
+      2427,
+      2428,
+      2429,
+      2430,
+      2431,
+      2432,
+      2433,
+      2434,
+      2435,
+      2436,
+      2437,
+      2438,
+      2439,
+      2440,
+      2441,
+      2442,
+      2443,
+      2444,
+      2445,
+      2446,
+      2447
+    ],
+    "pulse_start_action_range": [
+      22,
+      30
+    ],
+    "pulse_schedule_rng_suffix": 9,
+    "test_coefficients": [
+      0.65,
+      1.0,
+      1.35
+    ],
+    "stable_to_arm_frames": 3,
+    "earliest_alarm_frame": 18,
+    "calibration_false_alarm_budget_per_episode": 0.15,
+    "calibration_grid_quantiles": 101,
+    "calibration_tie_break": [
+      "most hits",
+      "least false alarms",
+      "highest threshold"
+    ],
+    "forecast_horizon_frames": 5,
+    "loss_confirmation_frames": 3,
+    "interventions_per_episode_max": 1,
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4,
+    "primary_outcome": "joint recovery and goal in disturbed trials",
+    "full_gate": "Latch after online stable grasp until first alert, subject to earliest frame",
+    "observers_require_current_tactile_support": true,
+    "forecast_aggregation": "mean sigmoid score of frozen heads given runtime history"
+  },
+  "triggers": [
+    "reactive",
+    "persistence",
+    "forecast"
+  ],
+  "ramps": [
+    "current",
+    "geometry"
+  ],
+  "zone": {
+    "frame_anchor": 15,
+    "radius_m": 0.05,
+    "coordinate_frame": "palm local",
+    "stable_frames_inside": 3
+  },
+  "primary_outcomes": [
+    "resume after a confirmed drop",
+    "joint recovery and goal in disturbed trials"
+  ]
+}

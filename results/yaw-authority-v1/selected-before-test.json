@@ -1,0 +1,84 @@
+{
+  "selected": "assist-rf-+1",
+  "configuration": {
+    "finger": "rf",
+    "sign": 1
+  },
+  "cohort_trials": 30,
+  "candidates": {
+    "current": {
+      "trials": 30,
+      "mean_penalized_error_deg": 26.66094911257537,
+      "goal": 0,
+      "drops": 0
+    },
+    "wider_limit": {
+      "trials": 30,
+      "mean_penalized_error_deg": 26.65590716191225,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-ff--1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 29.38351401951386,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-ff-+1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 28.360784391921623,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-mf--1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 29.524885041137242,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-mf-+1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 32.26868990644582,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-rf--1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 27.80926524537637,
+      "goal": 0,
+      "drops": 0
+    },
+    "assist-rf-+1": {
+      "trials": 30,
+      "mean_penalized_error_deg": 25.343892059006595,
+      "goal": 0,
+      "drops": 0
+    }
+  },
+  "audit": {
+    "0.65": {
+      "trials": 128,
+      "frames": 11008,
+      "verified_prefixes": 112,
+      "identical_action_pairs": 63,
+      "replays": 0,
+      "archived_replays": 0
+    },
+    "1.00": {
+      "trials": 128,
+      "frames": 11008,
+      "verified_prefixes": 112,
+      "identical_action_pairs": 35,
+      "replays": 0,
+      "archived_replays": 0
+    },
+    "1.35": {
+      "trials": 128,
+      "frames": 11008,
+      "verified_prefixes": 112,
+      "identical_action_pairs": 28,
+      "replays": 0,
+      "archived_replays": 0
+    }
+  }
+}

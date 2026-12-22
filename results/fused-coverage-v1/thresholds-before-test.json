@@ -1,0 +1,354 @@
+{
+  "fused": {
+    "threshold": null,
+    "budget": {
+      "false_1_5": 1050,
+      "control_alarm": 30
+    },
+    "thresholds_examined": 7179,
+    "feasible_thresholds": 100,
+    "calibration": {
+      "episodes": 1536,
+      "eligible_late_losses": 458,
+      "late_losses_with_timing_window": 288,
+      "new_late_coverage": 0,
+      "late_coverage_rate": 0.0,
+      "new_late_coverage_seeds": 0,
+      "decision_changed": 0,
+      "baseline_hit": 37,
+      "joint_hit": 37,
+      "baseline_hits_retained": 37,
+      "retention": 1.0,
+      "useful_gains": 0,
+      "useful_losses": 0,
+      "budgets": {
+        "false_1_5": {
+          "baseline": 1050,
+          "joint": 1050
+        },
+        "control_alarm": {
+          "baseline": 30,
+          "joint": 30
+        }
+      },
+      "control_added": 0,
+      "control_alarm_moved_earlier": 0,
+      "predictor_crossed": 0,
+      "predictor_crossed_at_or_after_baseline": 0,
+      "early_or_at_pulse_perturbed": 15,
+      "net_useful_gain_per_perturbed_episode": 0.0,
+      "net_useful_gain_ci_95": [
+        0.0,
+        0.0
+      ],
+      "by_profile": {
+        "control": {
+          "episodes": 384,
+          "eligible_late_losses": 0,
+          "late_losses_with_timing_window": 0,
+          "new_late_coverage": 0,
+          "late_coverage_rate": null,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 0,
+          "joint_hit": 0,
+          "baseline_hits_retained": 0,
+          "retention": null,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 26,
+              "joint": 26
+            },
+            "control_alarm": {
+              "baseline": 30,
+              "joint": 30
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 0
+        },
+        "ramp": {
+          "episodes": 384,
+          "eligible_late_losses": 82,
+          "late_losses_with_timing_window": 7,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 24,
+          "joint_hit": 24,
+          "baseline_hits_retained": 24,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 352,
+              "joint": 352
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        },
+        "ramp12": {
+          "episodes": 384,
+          "eligible_late_losses": 172,
+          "late_losses_with_timing_window": 100,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 8,
+          "joint_hit": 8,
+          "baseline_hits_retained": 8,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 359,
+              "joint": 359
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        },
+        "ramp20": {
+          "episodes": 384,
+          "eligible_late_losses": 204,
+          "late_losses_with_timing_window": 181,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 5,
+          "joint_hit": 5,
+          "baseline_hits_retained": 5,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 313,
+              "joint": 313
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        }
+      },
+      "budget_passed": true,
+      "advance_to_control": false,
+      "late_coverage_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "training_frames": 174842,
+    "positive_frames": 3089
+  },
+  "kinematic": {
+    "threshold": null,
+    "budget": {
+      "false_1_5": 1050,
+      "control_alarm": 30
+    },
+    "thresholds_examined": 4281,
+    "feasible_thresholds": 14,
+    "calibration": {
+      "episodes": 1536,
+      "eligible_late_losses": 458,
+      "late_losses_with_timing_window": 288,
+      "new_late_coverage": 0,
+      "late_coverage_rate": 0.0,
+      "new_late_coverage_seeds": 0,
+      "decision_changed": 0,
+      "baseline_hit": 37,
+      "joint_hit": 37,
+      "baseline_hits_retained": 37,
+      "retention": 1.0,
+      "useful_gains": 0,
+      "useful_losses": 0,
+      "budgets": {
+        "false_1_5": {
+          "baseline": 1050,
+          "joint": 1050
+        },
+        "control_alarm": {
+          "baseline": 30,
+          "joint": 30
+        }
+      },
+      "control_added": 0,
+      "control_alarm_moved_earlier": 0,
+      "predictor_crossed": 0,
+      "predictor_crossed_at_or_after_baseline": 0,
+      "early_or_at_pulse_perturbed": 15,
+      "net_useful_gain_per_perturbed_episode": 0.0,
+      "net_useful_gain_ci_95": [
+        0.0,
+        0.0
+      ],
+      "by_profile": {
+        "control": {
+          "episodes": 384,
+          "eligible_late_losses": 0,
+          "late_losses_with_timing_window": 0,
+          "new_late_coverage": 0,
+          "late_coverage_rate": null,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 0,
+          "joint_hit": 0,
+          "baseline_hits_retained": 0,
+          "retention": null,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 26,
+              "joint": 26
+            },
+            "control_alarm": {
+              "baseline": 30,
+              "joint": 30
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 0
+        },
+        "ramp": {
+          "episodes": 384,
+          "eligible_late_losses": 82,
+          "late_losses_with_timing_window": 7,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 24,
+          "joint_hit": 24,
+          "baseline_hits_retained": 24,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 352,
+              "joint": 352
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        },
+        "ramp12": {
+          "episodes": 384,
+          "eligible_late_losses": 172,
+          "late_losses_with_timing_window": 100,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 8,
+          "joint_hit": 8,
+          "baseline_hits_retained": 8,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 359,
+              "joint": 359
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        },
+        "ramp20": {
+          "episodes": 384,
+          "eligible_late_losses": 204,
+          "late_losses_with_timing_window": 181,
+          "new_late_coverage": 0,
+          "late_coverage_rate": 0.0,
+          "new_late_coverage_seeds": 0,
+          "decision_changed": 0,
+          "baseline_hit": 5,
+          "joint_hit": 5,
+          "baseline_hits_retained": 5,
+          "retention": 1.0,
+          "useful_gains": 0,
+          "useful_losses": 0,
+          "budgets": {
+            "false_1_5": {
+              "baseline": 313,
+              "joint": 313
+            },
+            "control_alarm": {
+              "baseline": 0,
+              "joint": 0
+            }
+          },
+          "control_added": 0,
+          "control_alarm_moved_earlier": 0,
+          "predictor_crossed": 0,
+          "predictor_crossed_at_or_after_baseline": 0,
+          "early_or_at_pulse_perturbed": 5
+        }
+      },
+      "budget_passed": true,
+      "advance_to_control": false,
+      "late_coverage_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "training_frames": 174842,
+    "positive_frames": 3089
+  }
+}

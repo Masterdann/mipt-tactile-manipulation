@@ -1,0 +1,2040 @@
+{
+  "audit": {
+    "pairs_verified": 576,
+    "no_alarm_exact": 181,
+    "sample_replays": 12,
+    "archived_replay": "runs/yaw-dose-v1/mu-0.65/traces/4132-outward-companion.npz"
+  },
+  "primary_perturbed": {
+    "pairs": 384,
+    "seeds": 64,
+    "alarm_phases": {
+      "pre": 2,
+      "at": 0,
+      "post": 382
+    },
+    "no_alarm": 0,
+    "drop_outcomes": {
+      "both_survive": 291,
+      "both_drop": 78,
+      "avoided": 15,
+      "new": 0
+    },
+    "joint_outcomes": {
+      "both_fail": 301,
+      "both_succeed": 75,
+      "new_success": 7,
+      "lost_success": 1
+    },
+    "metrics": {
+      "dropped": {
+        "n": 384,
+        "continue": 0.2421875,
+        "intervene": 0.203125,
+        "delta": -0.0390625,
+        "ci_95": [
+          -0.059895833333333336,
+          -0.020833333333333332
+        ]
+      },
+      "recovered_by_deadline": {
+        "n": 384,
+        "continue": 0.2864583333333333,
+        "intervene": 0.2994791666666667,
+        "delta": 0.013020833333333334,
+        "ci_95": [
+          -0.013020833333333334,
+          0.0390625
+        ]
+      },
+      "goal_reached": {
+        "n": 384,
+        "continue": 0.265625,
+        "intervene": 0.2760416666666667,
+        "delta": 0.010416666666666666,
+        "ci_95": [
+          -0.013020833333333334,
+          0.033854166666666664
+        ]
+      },
+      "recovery_and_goal": {
+        "n": 384,
+        "continue": 0.19791666666666666,
+        "intervene": 0.21354166666666666,
+        "delta": 0.015625,
+        "ci_95": [
+          0.0026041666666666665,
+          0.03125
+        ]
+      },
+      "final_yaw_deg": {
+        "n": 384,
+        "continue": 6.451057922132979,
+        "intervene": 6.062827537892031,
+        "delta": -0.3882303842409485,
+        "ci_95": [
+          -2.01833782423468,
+          1.3352584863120591
+        ]
+      },
+      "final_yaw_error_deg": {
+        "n": 384,
+        "continue": 9.782556085765778,
+        "intervene": 9.057233647278613,
+        "delta": -0.7253224384871646,
+        "ci_95": [
+          -2.122028395835725,
+          0.6933177463419221
+        ]
+      },
+      "low_support_after_alarm_s": {
+        "n": 384,
+        "continue": 0.24343749999999997,
+        "intervene": 0.23177083333333334,
+        "delta": -0.011666666666666667,
+        "ci_95": [
+          -0.019270833333333334,
+          -0.004583333333333334
+        ]
+      }
+    }
+  },
+  "by_condition": {
+    "control": {
+      "pairs": 192,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 10
+      },
+      "no_alarm": 181,
+      "drop_outcomes": {
+        "both_survive": 192,
+        "both_drop": 0,
+        "avoided": 0,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 88,
+        "both_succeed": 104,
+        "new_success": 0,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 192,
+          "continue": 0.0,
+          "intervene": 0.0,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 192,
+          "continue": 0.890625,
+          "intervene": 0.890625,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "n": 192,
+          "continue": 0.5520833333333334,
+          "intervene": 0.5520833333333334,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 192,
+          "continue": 0.5416666666666666,
+          "intervene": 0.5416666666666666,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 192,
+          "continue": 3.6125763022940833,
+          "intervene": 3.616195691503311,
+          "delta": 0.003619389209228066,
+          "ci_95": [
+            -0.0008843320512969451,
+            0.00995819013853105
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 192,
+          "continue": 2.8696271941764757,
+          "intervene": 2.8738997621349367,
+          "delta": 0.0042725679584611305,
+          "ci_95": [
+            -0.00017346997846200417,
+            0.010562664542080873
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 11,
+          "continue": 0.007272727272727273,
+          "intervene": 0.007272727272727273,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "abrupt": {
+      "pairs": 192,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 191
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 125,
+        "both_drop": 57,
+        "avoided": 10,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 147,
+        "both_succeed": 37,
+        "new_success": 7,
+        "lost_success": 1
+      },
+      "metrics": {
+        "dropped": {
+          "n": 192,
+          "continue": 0.3489583333333333,
+          "intervene": 0.296875,
+          "delta": -0.052083333333333336,
+          "ci_95": [
+            -0.08854166666666667,
+            -0.020833333333333332
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 192,
+          "continue": 0.3125,
+          "intervene": 0.3541666666666667,
+          "delta": 0.041666666666666664,
+          "ci_95": [
+            0.0,
+            0.08854166666666667
+          ]
+        },
+        "goal_reached": {
+          "n": 192,
+          "continue": 0.2552083333333333,
+          "intervene": 0.2552083333333333,
+          "delta": 0.0,
+          "ci_95": [
+            -0.036458333333333336,
+            0.036458333333333336
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 192,
+          "continue": 0.19791666666666666,
+          "intervene": 0.22916666666666666,
+          "delta": 0.03125,
+          "ci_95": [
+            0.005208333333333333,
+            0.0625
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 192,
+          "continue": 7.8051319146713,
+          "intervene": 8.975490741005125,
+          "delta": 1.1703588263338254,
+          "ci_95": [
+            -1.6042816209345925,
+            4.506395343652644
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 192,
+          "continue": 10.748571326421006,
+          "intervene": 10.442206675375385,
+          "delta": -0.30636465104562055,
+          "ci_95": [
+            -2.9066562928883646,
+            2.3500215458047222
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 192,
+          "continue": 0.281875,
+          "intervene": 0.25958333333333333,
+          "delta": -0.022291666666666664,
+          "ci_95": [
+            -0.03333333333333333,
+            -0.01249479166666674
+          ]
+        }
+      }
+    },
+    "ramp": {
+      "pairs": 192,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 191
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 166,
+        "both_drop": 21,
+        "avoided": 5,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 154,
+        "both_succeed": 38,
+        "new_success": 0,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 192,
+          "continue": 0.13541666666666666,
+          "intervene": 0.109375,
+          "delta": -0.026041666666666668,
+          "ci_95": [
+            -0.052083333333333336,
+            -0.005208333333333333
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 192,
+          "continue": 0.2604166666666667,
+          "intervene": 0.24479166666666666,
+          "delta": -0.015625,
+          "ci_95": [
+            -0.041666666666666664,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "n": 192,
+          "continue": 0.2760416666666667,
+          "intervene": 0.296875,
+          "delta": 0.020833333333333332,
+          "ci_95": [
+            -0.005208333333333333,
+            0.052083333333333336
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 192,
+          "continue": 0.19791666666666666,
+          "intervene": 0.19791666666666666,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 192,
+          "continue": 5.096983929594661,
+          "intervene": 3.1501643347789376,
+          "delta": -1.9468195948157223,
+          "ci_95": [
+            -4.4276324316027,
+            -0.21355856481665084
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 192,
+          "continue": 8.81654084511055,
+          "intervene": 7.672260619181842,
+          "delta": -1.1442802259287086,
+          "ci_95": [
+            -3.3473983305413935,
+            0.44448038091745257
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 192,
+          "continue": 0.20500000000000004,
+          "intervene": 0.20395833333333332,
+          "delta": -0.0010416666666666682,
+          "ci_95": [
+            -0.011666666666666664,
+            0.00895833333333333
+          ]
+        }
+      }
+    }
+  },
+  "perturbed_by_friction": {
+    "0.65": {
+      "pairs": 128,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 2,
+        "at": 0,
+        "post": 126
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 83,
+        "both_drop": 39,
+        "avoided": 6,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 103,
+        "both_succeed": 23,
+        "new_success": 2,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 128,
+          "continue": 0.3515625,
+          "intervene": 0.3046875,
+          "delta": -0.046875,
+          "ci_95": [
+            -0.0859375,
+            -0.015625
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 128,
+          "continue": 0.21875,
+          "intervene": 0.265625,
+          "delta": 0.046875,
+          "ci_95": [
+            0.015625,
+            0.0859375
+          ]
+        },
+        "goal_reached": {
+          "n": 128,
+          "continue": 0.2578125,
+          "intervene": 0.265625,
+          "delta": 0.0078125,
+          "ci_95": [
+            -0.015625,
+            0.0390625
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 128,
+          "continue": 0.1796875,
+          "intervene": 0.1953125,
+          "delta": 0.015625,
+          "ci_95": [
+            0.0,
+            0.0390625
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 128,
+          "continue": 5.792371555749037,
+          "intervene": 4.051606202350891,
+          "delta": -1.7407653533981466,
+          "ci_95": [
+            -5.348246360315893,
+            0.6787935291758109
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 128,
+          "continue": 7.902166420647099,
+          "intervene": 7.318222423060938,
+          "delta": -0.5839439975861602,
+          "ci_95": [
+            -2.9786366915961415,
+            1.160644740441005
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 128,
+          "continue": 0.2821875,
+          "intervene": 0.26937500000000003,
+          "delta": -0.012812499999999998,
+          "ci_95": [
+            -0.023125,
+            -0.0031249999999999976
+          ]
+        }
+      }
+    },
+    "1.00": {
+      "pairs": 128,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 0,
+        "at": 0,
+        "post": 128
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 98,
+        "both_drop": 23,
+        "avoided": 7,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 98,
+        "both_succeed": 25,
+        "new_success": 4,
+        "lost_success": 1
+      },
+      "metrics": {
+        "dropped": {
+          "n": 128,
+          "continue": 0.234375,
+          "intervene": 0.1796875,
+          "delta": -0.0546875,
+          "ci_95": [
+            -0.1015625,
+            -0.015625
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 128,
+          "continue": 0.328125,
+          "intervene": 0.3125,
+          "delta": -0.015625,
+          "ci_95": [
+            -0.0625,
+            0.03125
+          ]
+        },
+        "goal_reached": {
+          "n": 128,
+          "continue": 0.265625,
+          "intervene": 0.296875,
+          "delta": 0.03125,
+          "ci_95": [
+            -0.015625,
+            0.0859375
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 128,
+          "continue": 0.203125,
+          "intervene": 0.2265625,
+          "delta": 0.0234375,
+          "ci_95": [
+            -0.0078125,
+            0.0625
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 128,
+          "continue": 5.68891738728038,
+          "intervene": 5.235115264727319,
+          "delta": -0.45380212255306024,
+          "ci_95": [
+            -4.17161303757477,
+            3.504532997526626
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 128,
+          "continue": 8.775958472615201,
+          "intervene": 8.582870856093889,
+          "delta": -0.193087616521314,
+          "ci_95": [
+            -3.1100398057219465,
+            2.8703883301131503
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 128,
+          "continue": 0.2259375,
+          "intervene": 0.2225,
+          "delta": -0.0034375000000000005,
+          "ci_95": [
+            -0.01625,
+            0.010312499999999999
+          ]
+        }
+      }
+    },
+    "1.35": {
+      "pairs": 128,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 0,
+        "at": 0,
+        "post": 128
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 110,
+        "both_drop": 16,
+        "avoided": 2,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 100,
+        "both_succeed": 27,
+        "new_success": 1,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 128,
+          "continue": 0.140625,
+          "intervene": 0.125,
+          "delta": -0.015625,
+          "ci_95": [
+            -0.0390625,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 128,
+          "continue": 0.3125,
+          "intervene": 0.3203125,
+          "delta": 0.0078125,
+          "ci_95": [
+            -0.0234375,
+            0.046875
+          ]
+        },
+        "goal_reached": {
+          "n": 128,
+          "continue": 0.2734375,
+          "intervene": 0.265625,
+          "delta": -0.0078125,
+          "ci_95": [
+            -0.0546875,
+            0.03125
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 128,
+          "continue": 0.2109375,
+          "intervene": 0.21875,
+          "delta": 0.0078125,
+          "ci_95": [
+            0.0,
+            0.0234375
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 128,
+          "continue": 7.871884823369522,
+          "intervene": 8.901761146597885,
+          "delta": 1.029876323228361,
+          "ci_95": [
+            -2.6529335157529066,
+            5.447173796256421
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 128,
+          "continue": 12.669543364035034,
+          "intervene": 11.270607662681016,
+          "delta": -1.3989357013540196,
+          "ci_95": [
+            -4.296788166023147,
+            1.3975162670321273
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 128,
+          "continue": 0.22218749999999998,
+          "intervene": 0.20343750000000005,
+          "delta": -0.018750000000000003,
+          "ci_95": [
+            -0.0325,
+            -0.006867187500000114
+          ]
+        }
+      }
+    }
+  },
+  "by_condition_friction": {
+    "control": {
+      "0.65": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 1,
+          "at": 0,
+          "post": 3
+        },
+        "no_alarm": 60,
+        "drop_outcomes": {
+          "both_survive": 64,
+          "both_drop": 0,
+          "avoided": 0,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 28,
+          "both_succeed": 36,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.0,
+            "intervene": 0.0,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.90625,
+            "intervene": 0.90625,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.578125,
+            "intervene": 0.578125,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.5625,
+            "intervene": 0.5625,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 3.6148369471838664,
+            "intervene": 3.6213252594431298,
+            "delta": 0.006488312259263565,
+            "ci_95": [
+              -0.00015664046110937246,
+              0.01902135460939497
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 2.7100738717618196,
+            "intervene": 2.716435383622583,
+            "delta": 0.006361511860763613,
+            "ci_95": [
+              -3.0598713078422435e-05,
+              0.018799472951899876
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 4,
+            "continue": 0.02,
+            "intervene": 0.02,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "1.00": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 4
+        },
+        "no_alarm": 60,
+        "drop_outcomes": {
+          "both_survive": 64,
+          "both_drop": 0,
+          "avoided": 0,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 29,
+          "both_succeed": 35,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.0,
+            "intervene": 0.0,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.875,
+            "intervene": 0.875,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.546875,
+            "intervene": 0.546875,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.546875,
+            "intervene": 0.546875,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 3.634175189096306,
+            "intervene": 3.6348505061984175,
+            "delta": 0.0006753171021116194,
+            "ci_95": [
+              -0.002222630346496862,
+              0.0042286757296394195
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 2.8358975535372313,
+            "intervene": 2.836549752782035,
+            "delta": 0.0006521992448038638,
+            "ci_95": [
+              -0.0022457482038049648,
+              0.004208769806446799
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 4,
+            "continue": 0.0,
+            "intervene": 0.0,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "1.35": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 3
+        },
+        "no_alarm": 61,
+        "drop_outcomes": {
+          "both_survive": 64,
+          "both_drop": 0,
+          "avoided": 0,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 31,
+          "both_succeed": 33,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.0,
+            "intervene": 0.0,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.890625,
+            "intervene": 0.890625,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.53125,
+            "intervene": 0.53125,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.515625,
+            "intervene": 0.515625,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 3.588716770602077,
+            "intervene": 3.592411308868386,
+            "delta": 0.0036945382663090137,
+            "ci_95": [
+              -0.0031641817552605783,
+              0.014284443772832417
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 3.0629101572303763,
+            "intervene": 3.068714150000192,
+            "delta": 0.005803992769815913,
+            "ci_95": [
+              -2.4431479096698183e-05,
+              0.01638168253679062
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 3,
+            "continue": 0.0,
+            "intervene": 0.0,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "abrupt": {
+      "0.65": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 1,
+          "at": 0,
+          "post": 63
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 34,
+          "both_drop": 26,
+          "avoided": 4,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 51,
+          "both_succeed": 11,
+          "new_success": 2,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.46875,
+            "intervene": 0.40625,
+            "delta": -0.0625,
+            "ci_95": [
+              -0.125,
+              -0.015625
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.21875,
+            "intervene": 0.3125,
+            "delta": 0.09375,
+            "ci_95": [
+              0.03125,
+              0.171875
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.234375,
+            "intervene": 0.234375,
+            "delta": 0.0,
+            "ci_95": [
+              -0.046875,
+              0.046875
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.171875,
+            "intervene": 0.203125,
+            "delta": 0.03125,
+            "ci_95": [
+              0.0,
+              0.078125
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 5.235355554935383,
+            "intervene": 4.981054456339326,
+            "delta": -0.2543010985960568,
+            "ci_95": [
+              -1.9158564674493657,
+              1.688173707488908
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 6.991348462258707,
+            "intervene": 7.156330786223797,
+            "delta": 0.1649823239650896,
+            "ci_95": [
+              -1.4669209333116584,
+              1.8966416152126095
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.330625,
+            "intervene": 0.29937499999999995,
+            "delta": -0.031249999999999993,
+            "ci_95": [
+              -0.04625,
+              -0.018125000000000002
+            ]
+          }
+        }
+      },
+      "1.00": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 64
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 41,
+          "both_drop": 18,
+          "avoided": 5,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 47,
+          "both_succeed": 12,
+          "new_success": 4,
+          "lost_success": 1
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.359375,
+            "intervene": 0.28125,
+            "delta": -0.078125,
+            "ci_95": [
+              -0.15625,
+              -0.015625
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.375,
+            "intervene": 0.359375,
+            "delta": -0.015625,
+            "ci_95": [
+              -0.109375,
+              0.078125
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.265625,
+            "intervene": 0.28125,
+            "delta": 0.015625,
+            "ci_95": [
+              -0.046875,
+              0.078125
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.203125,
+            "intervene": 0.25,
+            "delta": 0.046875,
+            "ci_95": [
+              -0.015625,
+              0.125
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 6.294525689728516,
+            "intervene": 7.401037884683712,
+            "delta": 1.1065121949551946,
+            "ci_95": [
+              -4.186935903968355,
+              8.010385519344378
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 8.115655846615448,
+            "intervene": 9.43637224874291,
+            "delta": 1.3207164021274616,
+            "ci_95": [
+              -2.8245629699647012,
+              6.473140952325935
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.26312499999999994,
+            "intervene": 0.24875000000000003,
+            "delta": -0.014375,
+            "ci_95": [
+              -0.035625000000000004,
+              0.005624999999999995
+            ]
+          }
+        }
+      },
+      "1.35": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 64
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 50,
+          "both_drop": 13,
+          "avoided": 1,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 49,
+          "both_succeed": 14,
+          "new_success": 1,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.21875,
+            "intervene": 0.203125,
+            "delta": -0.015625,
+            "ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.34375,
+            "intervene": 0.390625,
+            "delta": 0.046875,
+            "ci_95": [
+              0.0,
+              0.109375
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.265625,
+            "intervene": 0.25,
+            "delta": -0.015625,
+            "ci_95": [
+              -0.09375,
+              0.046875
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.21875,
+            "intervene": 0.234375,
+            "delta": 0.015625,
+            "ci_95": [
+              0.0,
+              0.046875
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 11.885514499349998,
+            "intervene": 14.544379881992338,
+            "delta": 2.658865382642336,
+            "ci_95": [
+              -4.2387184341055475,
+              10.676494614196038
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 17.138709670388863,
+            "intervene": 14.733916991159447,
+            "delta": -2.4047926792294128,
+            "ci_95": [
+              -8.341174960896689,
+              3.633822523184702
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.251875,
+            "intervene": 0.230625,
+            "delta": -0.02125,
+            "ci_95": [
+              -0.04000000000000001,
+              -0.00625
+            ]
+          }
+        }
+      }
+    },
+    "ramp": {
+      "0.65": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 1,
+          "at": 0,
+          "post": 63
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 49,
+          "both_drop": 13,
+          "avoided": 2,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 52,
+          "both_succeed": 12,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.234375,
+            "intervene": 0.203125,
+            "delta": -0.03125,
+            "ci_95": [
+              -0.078125,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.21875,
+            "intervene": 0.21875,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.28125,
+            "intervene": 0.296875,
+            "delta": 0.015625,
+            "ci_95": [
+              -0.03125,
+              0.078125
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.1875,
+            "intervene": 0.1875,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 6.349387556562693,
+            "intervene": 3.1221579483624557,
+            "delta": -3.2272296082002367,
+            "ci_95": [
+              -10.009169493125032,
+              0.9431915372965834
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 8.81298437903549,
+            "intervene": 7.480114059898079,
+            "delta": -1.33287031913741,
+            "ci_95": [
+              -5.65899431296656,
+              1.34406382101367
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.23375,
+            "intervene": 0.239375,
+            "delta": 0.005625000000000005,
+            "ci_95": [
+              -0.009999999999999995,
+              0.022500000000000003
+            ]
+          }
+        }
+      },
+      "1.00": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 64
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 57,
+          "both_drop": 5,
+          "avoided": 2,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 51,
+          "both_succeed": 13,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.109375,
+            "intervene": 0.078125,
+            "delta": -0.03125,
+            "ci_95": [
+              -0.078125,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.28125,
+            "intervene": 0.265625,
+            "delta": -0.015625,
+            "ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.265625,
+            "intervene": 0.3125,
+            "delta": 0.046875,
+            "ci_95": [
+              0.0,
+              0.109375
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.203125,
+            "intervene": 0.203125,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 5.083309084832242,
+            "intervene": 3.0691926447709275,
+            "delta": -2.0141164400613154,
+            "ci_95": [
+              -6.588545689203668,
+              0.5714517548838244
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 9.436261098614956,
+            "intervene": 7.729369463444868,
+            "delta": -1.7068916351700896,
+            "ci_95": [
+              -6.205485783705577,
+              0.879178586797176
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.18875,
+            "intervene": 0.19625,
+            "delta": 0.0075,
+            "ci_95": [
+              -0.005625,
+              0.020625
+            ]
+          }
+        }
+      },
+      "1.35": {
+        "pairs": 64,
+        "seeds": 64,
+        "alarm_phases": {
+          "pre": 0,
+          "at": 0,
+          "post": 64
+        },
+        "no_alarm": 0,
+        "drop_outcomes": {
+          "both_survive": 60,
+          "both_drop": 3,
+          "avoided": 1,
+          "new": 0
+        },
+        "joint_outcomes": {
+          "both_fail": 51,
+          "both_succeed": 13,
+          "new_success": 0,
+          "lost_success": 0
+        },
+        "metrics": {
+          "dropped": {
+            "n": 64,
+            "continue": 0.0625,
+            "intervene": 0.046875,
+            "delta": -0.015625,
+            "ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "n": 64,
+            "continue": 0.28125,
+            "intervene": 0.25,
+            "delta": -0.03125,
+            "ci_95": [
+              -0.078125,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "n": 64,
+            "continue": 0.28125,
+            "intervene": 0.28125,
+            "delta": 0.0,
+            "ci_95": [
+              -0.046875,
+              0.046875
+            ]
+          },
+          "recovery_and_goal": {
+            "n": 64,
+            "continue": 0.203125,
+            "intervene": 0.203125,
+            "delta": 0.0,
+            "ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_deg": {
+            "n": 64,
+            "continue": 3.8582551473890447,
+            "intervene": 3.2591424112034297,
+            "delta": -0.5991127361856152,
+            "ci_95": [
+              -1.990559198942819,
+              1.0024254980965417
+            ]
+          },
+          "final_yaw_error_deg": {
+            "n": 64,
+            "continue": 8.200377057681209,
+            "intervene": 7.8072983342025815,
+            "delta": -0.3930787234786264,
+            "ci_95": [
+              -1.5356411408909727,
+              0.6417560998081894
+            ]
+          },
+          "low_support_after_alarm_s": {
+            "n": 64,
+            "continue": 0.1925,
+            "intervene": 0.17625000000000002,
+            "delta": -0.016250000000000004,
+            "ci_95": [
+              -0.036250000000000004,
+              0.0012499999999999976
+            ]
+          }
+        }
+      }
+    }
+  },
+  "alarmed_by_condition": {
+    "control": {
+      "pairs": 11,
+      "seeds": 8,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 10
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 11,
+        "both_drop": 0,
+        "avoided": 0,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 5,
+        "both_succeed": 6,
+        "new_success": 0,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 11,
+          "continue": 0.0,
+          "intervene": 0.0,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 11,
+          "continue": 0.8181818181818182,
+          "intervene": 0.8181818181818182,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "n": 11,
+          "continue": 0.5454545454545454,
+          "intervene": 0.5454545454545454,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 11,
+          "continue": 0.5454545454545454,
+          "intervene": 0.5454545454545454,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 11,
+          "continue": 6.542221380560224,
+          "intervene": 6.605396174030388,
+          "delta": 0.06317479347016261,
+          "ci_95": [
+            -0.01877030749953443,
+            0.17211666584701396
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 11,
+          "continue": 1.731301391535771,
+          "intervene": 1.8058771231743653,
+          "delta": 0.07457573163859427,
+          "ci_95": [
+            -0.004958093018946859,
+            0.17792186930692463
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 11,
+          "continue": 0.007272727272727273,
+          "intervene": 0.007272727272727273,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "abrupt": {
+      "pairs": 192,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 191
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 125,
+        "both_drop": 57,
+        "avoided": 10,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 147,
+        "both_succeed": 37,
+        "new_success": 7,
+        "lost_success": 1
+      },
+      "metrics": {
+        "dropped": {
+          "n": 192,
+          "continue": 0.3489583333333333,
+          "intervene": 0.296875,
+          "delta": -0.052083333333333336,
+          "ci_95": [
+            -0.08854166666666667,
+            -0.020833333333333332
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 192,
+          "continue": 0.3125,
+          "intervene": 0.3541666666666667,
+          "delta": 0.041666666666666664,
+          "ci_95": [
+            0.0,
+            0.08854166666666667
+          ]
+        },
+        "goal_reached": {
+          "n": 192,
+          "continue": 0.2552083333333333,
+          "intervene": 0.2552083333333333,
+          "delta": 0.0,
+          "ci_95": [
+            -0.036458333333333336,
+            0.036458333333333336
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 192,
+          "continue": 0.19791666666666666,
+          "intervene": 0.22916666666666666,
+          "delta": 0.03125,
+          "ci_95": [
+            0.005208333333333333,
+            0.0625
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 192,
+          "continue": 7.8051319146713,
+          "intervene": 8.975490741005125,
+          "delta": 1.1703588263338254,
+          "ci_95": [
+            -1.6042816209345925,
+            4.506395343652644
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 192,
+          "continue": 10.748571326421006,
+          "intervene": 10.442206675375385,
+          "delta": -0.30636465104562055,
+          "ci_95": [
+            -2.9066562928883646,
+            2.3500215458047222
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 192,
+          "continue": 0.281875,
+          "intervene": 0.25958333333333333,
+          "delta": -0.022291666666666664,
+          "ci_95": [
+            -0.03333333333333333,
+            -0.01249479166666674
+          ]
+        }
+      }
+    },
+    "ramp": {
+      "pairs": 192,
+      "seeds": 64,
+      "alarm_phases": {
+        "pre": 1,
+        "at": 0,
+        "post": 191
+      },
+      "no_alarm": 0,
+      "drop_outcomes": {
+        "both_survive": 166,
+        "both_drop": 21,
+        "avoided": 5,
+        "new": 0
+      },
+      "joint_outcomes": {
+        "both_fail": 154,
+        "both_succeed": 38,
+        "new_success": 0,
+        "lost_success": 0
+      },
+      "metrics": {
+        "dropped": {
+          "n": 192,
+          "continue": 0.13541666666666666,
+          "intervene": 0.109375,
+          "delta": -0.026041666666666668,
+          "ci_95": [
+            -0.052083333333333336,
+            -0.005208333333333333
+          ]
+        },
+        "recovered_by_deadline": {
+          "n": 192,
+          "continue": 0.2604166666666667,
+          "intervene": 0.24479166666666666,
+          "delta": -0.015625,
+          "ci_95": [
+            -0.041666666666666664,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "n": 192,
+          "continue": 0.2760416666666667,
+          "intervene": 0.296875,
+          "delta": 0.020833333333333332,
+          "ci_95": [
+            -0.005208333333333333,
+            0.052083333333333336
+          ]
+        },
+        "recovery_and_goal": {
+          "n": 192,
+          "continue": 0.19791666666666666,
+          "intervene": 0.19791666666666666,
+          "delta": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_yaw_deg": {
+          "n": 192,
+          "continue": 5.096983929594661,
+          "intervene": 3.1501643347789376,
+          "delta": -1.9468195948157223,
+          "ci_95": [
+            -4.4276324316027,
+            -0.21355856481665084
+          ]
+        },
+        "final_yaw_error_deg": {
+          "n": 192,
+          "continue": 8.81654084511055,
+          "intervene": 7.672260619181842,
+          "delta": -1.1442802259287086,
+          "ci_95": [
+            -3.3473983305413935,
+            0.44448038091745257
+          ]
+        },
+        "low_support_after_alarm_s": {
+          "n": 192,
+          "continue": 0.20500000000000004,
+          "intervene": 0.20395833333333332,
+          "delta": -0.0010416666666666682,
+          "ci_95": [
+            -0.011666666666666664,
+            0.00895833333333333
+          ]
+        }
+      }
+    }
+  },
+  "alarmed_perturbed": {
+    "pairs": 384,
+    "seeds": 64,
+    "alarm_phases": {
+      "pre": 2,
+      "at": 0,
+      "post": 382
+    },
+    "no_alarm": 0,
+    "drop_outcomes": {
+      "both_survive": 291,
+      "both_drop": 78,
+      "avoided": 15,
+      "new": 0
+    },
+    "joint_outcomes": {
+      "both_fail": 301,
+      "both_succeed": 75,
+      "new_success": 7,
+      "lost_success": 1
+    },
+    "metrics": {
+      "dropped": {
+        "n": 384,
+        "continue": 0.2421875,
+        "intervene": 0.203125,
+        "delta": -0.0390625,
+        "ci_95": [
+          -0.059895833333333336,
+          -0.020833333333333332
+        ]
+      },
+      "recovered_by_deadline": {
+        "n": 384,
+        "continue": 0.2864583333333333,
+        "intervene": 0.2994791666666667,
+        "delta": 0.013020833333333334,
+        "ci_95": [
+          -0.013020833333333334,
+          0.0390625
+        ]
+      },
+      "goal_reached": {
+        "n": 384,
+        "continue": 0.265625,
+        "intervene": 0.2760416666666667,
+        "delta": 0.010416666666666666,
+        "ci_95": [
+          -0.013020833333333334,
+          0.033854166666666664
+        ]
+      },
+      "recovery_and_goal": {
+        "n": 384,
+        "continue": 0.19791666666666666,
+        "intervene": 0.21354166666666666,
+        "delta": 0.015625,
+        "ci_95": [
+          0.0026041666666666665,
+          0.03125
+        ]
+      },
+      "final_yaw_deg": {
+        "n": 384,
+        "continue": 6.451057922132979,
+        "intervene": 6.062827537892031,
+        "delta": -0.3882303842409485,
+        "ci_95": [
+          -2.01833782423468,
+          1.3352584863120591
+        ]
+      },
+      "final_yaw_error_deg": {
+        "n": 384,
+        "continue": 9.782556085765778,
+        "intervene": 9.057233647278613,
+        "delta": -0.7253224384871646,
+        "ci_95": [
+          -2.122028395835725,
+          0.6933177463419221
+        ]
+      },
+      "low_support_after_alarm_s": {
+        "n": 384,
+        "continue": 0.24343749999999997,
+        "intervene": 0.23177083333333334,
+        "delta": -0.011666666666666667,
+        "ci_95": [
+          -0.019270833333333334,
+          -0.004583333333333334
+        ]
+      }
+    }
+  },
+  "alarm_features": {
+    "perturbed": {
+      "estimated_supports_lt_2": {
+        "yes": {
+          "pairs": 190,
+          "seeds": 52,
+          "both_survive": 126,
+          "both_drop": 57,
+          "drops_avoided": 7,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        },
+        "no": {
+          "pairs": 194,
+          "seeds": 51,
+          "both_survive": 165,
+          "both_drop": 21,
+          "drops_avoided": 8,
+          "new_drops": 0,
+          "joint_success_gained": 7,
+          "joint_success_lost": 1
+        }
+      },
+      "unloading_ge_0_25": {
+        "yes": {
+          "pairs": 281,
+          "seeds": 61,
+          "both_survive": 208,
+          "both_drop": 58,
+          "drops_avoided": 15,
+          "new_drops": 0,
+          "joint_success_gained": 5,
+          "joint_success_lost": 0
+        },
+        "no": {
+          "pairs": 103,
+          "seeds": 34,
+          "both_survive": 83,
+          "both_drop": 20,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 2,
+          "joint_success_lost": 1
+        }
+      },
+      "delta_v_ge_2x": {
+        "yes": {
+          "pairs": 293,
+          "seeds": 63,
+          "both_survive": 210,
+          "both_drop": 69,
+          "drops_avoided": 14,
+          "new_drops": 0,
+          "joint_success_gained": 7,
+          "joint_success_lost": 1
+        },
+        "no": {
+          "pairs": 91,
+          "seeds": 42,
+          "both_survive": 81,
+          "both_drop": 9,
+          "drops_avoided": 1,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        }
+      }
+    },
+    "control": {
+      "estimated_supports_lt_2": {
+        "yes": {
+          "pairs": 0,
+          "seeds": 0,
+          "both_survive": 0,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        },
+        "no": {
+          "pairs": 11,
+          "seeds": 8,
+          "both_survive": 11,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        }
+      },
+      "unloading_ge_0_25": {
+        "yes": {
+          "pairs": 2,
+          "seeds": 2,
+          "both_survive": 2,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        },
+        "no": {
+          "pairs": 9,
+          "seeds": 7,
+          "both_survive": 9,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        }
+      },
+      "delta_v_ge_2x": {
+        "yes": {
+          "pairs": 1,
+          "seeds": 1,
+          "both_survive": 1,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        },
+        "no": {
+          "pairs": 10,
+          "seeds": 7,
+          "both_survive": 10,
+          "both_drop": 0,
+          "drops_avoided": 0,
+          "new_drops": 0,
+          "joint_success_gained": 0,
+          "joint_success_lost": 0
+        }
+      }
+    }
+  }
+}

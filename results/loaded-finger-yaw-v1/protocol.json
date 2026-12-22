@@ -1,0 +1,182 @@
+{
+  "previous": "runs/geometry-support-v1",
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "detector_threshold_m_s": 0.011155927847358594,
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  },
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "filter": {
+    "approximation": "center",
+    "margin_mm": 8,
+    "true_positives": 19,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "true_negatives": 2673,
+    "precision": 0.76,
+    "recall": 1.0,
+    "f0_5": 0.7983193277310925
+  },
+  "development_seeds": [
+    3700,
+    3702,
+    3704,
+    3706,
+    3708,
+    3710,
+    3712,
+    3714,
+    3716,
+    3718,
+    3720,
+    3722,
+    3724,
+    3726,
+    3728,
+    3730,
+    3732,
+    3734,
+    3736,
+    3738,
+    3740,
+    3742,
+    3744,
+    3746
+  ],
+  "test_seeds": [
+    3900,
+    3901,
+    3902,
+    3903,
+    3904,
+    3905,
+    3906,
+    3907,
+    3908,
+    3909,
+    3910,
+    3911,
+    3912,
+    3913,
+    3914,
+    3915,
+    3916,
+    3917,
+    3918,
+    3919,
+    3920,
+    3921,
+    3922,
+    3923,
+    3924,
+    3925,
+    3926,
+    3927,
+    3928,
+    3929,
+    3930,
+    3931,
+    3932,
+    3933,
+    3934,
+    3935,
+    3936,
+    3937,
+    3938,
+    3939,
+    3940,
+    3941,
+    3942,
+    3943,
+    3944,
+    3945,
+    3946,
+    3947,
+    3948,
+    3949,
+    3950,
+    3951,
+    3952,
+    3953,
+    3954,
+    3955,
+    3956,
+    3957,
+    3958,
+    3959,
+    3960,
+    3961,
+    3962,
+    3963
+  ],
+  "fingers": [
+    "ff",
+    "mf",
+    "th"
+  ],
+  "burst_normalized": 0.12,
+  "burst_frames": 4,
+  "response_frames": 6,
+  "opportunity_separation_frames": 12,
+  "minimum_distinct_pairs": 8,
+  "minimum_gain_deg": 0.1,
+  "maximum_low_support_increase": 0.12
+}

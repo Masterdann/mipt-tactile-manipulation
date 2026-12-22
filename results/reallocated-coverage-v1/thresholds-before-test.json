@@ -1,0 +1,126 @@
+{
+  "selected": {
+    "recalibrated_dv": {
+      "parameters": {
+        "velocity": 0.011379046404305766,
+        "model": null
+      },
+      "coverage": 0,
+      "feasible_pairs": 1,
+      "pairs_with_new_coverage": 0,
+      "calibration": {
+        "budgets": {
+          "false_1_5": {
+            "reference": 309,
+            "rule": 306
+          },
+          "control_alarm": {
+            "reference": 23,
+            "rule": 22
+          }
+        },
+        "budget_passed": true,
+        "late_losses": 212,
+        "opportunity_windows": 188,
+        "late_covered": 0,
+        "late_coverage_rate": 0.0,
+        "late_coverage_seeds": 0,
+        "baseline_useful": 8,
+        "rule_useful": 8,
+        "useful_retained": 8,
+        "retention": 1.0,
+        "useful_gained": 0,
+        "useful_lost": 0,
+        "net_gain_pp": 0.0,
+        "net_gain_ci_95_pp": [
+          0.0,
+          0.0
+        ],
+        "decisions_changed": 14,
+        "alarms_added": 0,
+        "alarms_removed": 2,
+        "control_alarms_added": 0,
+        "control_alarms_removed": 1,
+        "alarms_moved_earlier": 0,
+        "alarms_moved_later": 12,
+        "gained_by_lead": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "lost_by_lead": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "advance_to_control": false
+      }
+    },
+    "joint": {
+      "parameters": {
+        "velocity": 0.011379046404305766,
+        "model": 0.9907817244529724
+      },
+      "coverage": 5,
+      "feasible_pairs": 48,
+      "pairs_with_new_coverage": 16,
+      "calibration": {
+        "budgets": {
+          "false_1_5": {
+            "reference": 309,
+            "rule": 302
+          },
+          "control_alarm": {
+            "reference": 23,
+            "rule": 23
+          }
+        },
+        "budget_passed": true,
+        "late_losses": 212,
+        "opportunity_windows": 188,
+        "late_covered": 5,
+        "late_coverage_rate": 0.02358490566037736,
+        "late_coverage_seeds": 4,
+        "baseline_useful": 8,
+        "rule_useful": 13,
+        "useful_retained": 8,
+        "retention": 1.0,
+        "useful_gained": 5,
+        "useful_lost": 0,
+        "net_gain_pp": 1.3020833333333335,
+        "net_gain_ci_95_pp": [
+          0.26041666666666663,
+          2.864583333333333
+        ],
+        "decisions_changed": 20,
+        "alarms_added": 1,
+        "alarms_removed": 2,
+        "control_alarms_added": 1,
+        "control_alarms_removed": 1,
+        "alarms_moved_earlier": 5,
+        "alarms_moved_later": 12,
+        "gained_by_lead": {
+          "2": 2,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "lost_by_lead": {
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "advance_to_control": false
+      }
+    }
+  },
+  "budgets": {
+    "false_1_5": 309,
+    "control_alarm": 23
+  },
+  "model_thresholds_examined": 5046,
+  "velocity_thresholds_examined": 14
+}

@@ -1,0 +1,2442 @@
+{
+  "development": {
+    "audit": {
+      "validated_force_and_nominal": 144,
+      "matched_prefixes": 96,
+      "deterministic_replays": 9,
+      "initial_states_matched_across_friction": 32
+    },
+    "overall": {
+      "episodes": 144,
+      "controls": 48,
+      "target_events": 47,
+      "target_eligible_events": 47,
+      "first_postpulse_loss_through_p_plus_16": 47,
+      "opportunity_episodes": {
+        "postpulse_eligible_2_5": 35,
+        "tactile_distinct_2_5": 35,
+        "earlier_than_fixed": 3,
+        "coverage_when_fixed_no_pre_loss_alarm": 0
+      },
+      "methods": {
+        "velocity_change": {
+          "alarm": 100,
+          "false_alarm": 78,
+          "control_alarm": 4,
+          "hit_1_5": 22,
+          "hit_2_5": 17,
+          "hit_postpulse_2_5": 17,
+          "hit_pre_or_at_pulse_2_5": 0,
+          "perturbed_pre_pulse_alarm": 2,
+          "perturbed_at_pulse_alarm": 0,
+          "perturbed_postpulse_alarm": 94,
+          "tactile_distinct_postpulse_hit_2_5": 17,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0,
+          "postpulse_warning_2_5_rate_of_target_events": 0.3617021276595745,
+          "paired_lead_hit_1_5": {
+            "n": 22,
+            "median_frames": 0.0,
+            "earlier": 0,
+            "same": 22,
+            "later": 0
+          },
+          "paired_lead_hit_postpulse_2_5": {
+            "n": 17,
+            "median_frames": 0.0,
+            "earlier": 0,
+            "same": 17,
+            "later": 0
+          }
+        },
+        "unloading": {
+          "alarm": 0,
+          "false_alarm": 0,
+          "control_alarm": 0,
+          "hit_1_5": 0,
+          "hit_2_5": 0,
+          "hit_postpulse_2_5": 0,
+          "hit_pre_or_at_pulse_2_5": 0,
+          "perturbed_pre_pulse_alarm": 0,
+          "perturbed_at_pulse_alarm": 0,
+          "perturbed_postpulse_alarm": 0,
+          "tactile_distinct_postpulse_hit_2_5": 0,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0,
+          "postpulse_warning_2_5_rate_of_target_events": 0.0,
+          "paired_lead_hit_1_5": {
+            "n": 0,
+            "median_frames": null,
+            "earlier": 0,
+            "same": 0,
+            "later": 0
+          },
+          "paired_lead_hit_postpulse_2_5": {
+            "n": 0,
+            "median_frames": null,
+            "earlier": 0,
+            "same": 0,
+            "later": 0
+          }
+        }
+      }
+    },
+    "by_condition": {
+      "control": {
+        "episodes": 48,
+        "controls": 48,
+        "target_events": 0,
+        "target_eligible_events": 0,
+        "first_postpulse_loss_through_p_plus_16": 0,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 0,
+          "tactile_distinct_2_5": 0,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 4,
+            "false_alarm": 4,
+            "control_alarm": 4,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": null,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": null,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "abrupt": {
+        "episodes": 48,
+        "controls": 0,
+        "target_events": 25,
+        "target_eligible_events": 25,
+        "first_postpulse_loss_through_p_plus_16": 25,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 18,
+          "tactile_distinct_2_5": 18,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 48,
+            "false_alarm": 30,
+            "control_alarm": 0,
+            "hit_1_5": 18,
+            "hit_2_5": 14,
+            "hit_postpulse_2_5": 14,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 1,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 47,
+            "tactile_distinct_postpulse_hit_2_5": 14,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.56,
+            "paired_lead_hit_1_5": {
+              "n": 18,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 18,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 14,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 14,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "ramp": {
+        "episodes": 48,
+        "controls": 0,
+        "target_events": 22,
+        "target_eligible_events": 22,
+        "first_postpulse_loss_through_p_plus_16": 22,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 17,
+          "tactile_distinct_2_5": 17,
+          "earlier_than_fixed": 3,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 48,
+            "false_alarm": 44,
+            "control_alarm": 0,
+            "hit_1_5": 4,
+            "hit_2_5": 3,
+            "hit_postpulse_2_5": 3,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 1,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 47,
+            "tactile_distinct_postpulse_hit_2_5": 3,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.13636363636363635,
+            "paired_lead_hit_1_5": {
+              "n": 4,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 4,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 3,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 3,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 15,
+        "target_eligible_events": 15,
+        "first_postpulse_loss_through_p_plus_16": 15,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 10,
+          "tactile_distinct_2_5": 10,
+          "earlier_than_fixed": 1,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 34,
+            "false_alarm": 27,
+            "control_alarm": 2,
+            "hit_1_5": 7,
+            "hit_2_5": 7,
+            "hit_postpulse_2_5": 7,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 2,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 30,
+            "tactile_distinct_postpulse_hit_2_5": 7,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.4666666666666667,
+            "paired_lead_hit_1_5": {
+              "n": 7,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 7,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 7,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 7,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "1.00": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 16,
+        "target_eligible_events": 16,
+        "first_postpulse_loss_through_p_plus_16": 16,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 11,
+          "tactile_distinct_2_5": 11,
+          "earlier_than_fixed": 1,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 33,
+            "false_alarm": 25,
+            "control_alarm": 1,
+            "hit_1_5": 8,
+            "hit_2_5": 4,
+            "hit_postpulse_2_5": 4,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 32,
+            "tactile_distinct_postpulse_hit_2_5": 4,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.25,
+            "paired_lead_hit_1_5": {
+              "n": 8,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 8,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 4,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 4,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "1.35": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 16,
+        "target_eligible_events": 16,
+        "first_postpulse_loss_through_p_plus_16": 16,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 14,
+          "tactile_distinct_2_5": 14,
+          "earlier_than_fixed": 1,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 33,
+            "false_alarm": 26,
+            "control_alarm": 1,
+            "hit_1_5": 7,
+            "hit_2_5": 6,
+            "hit_postpulse_2_5": 6,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 32,
+            "tactile_distinct_postpulse_hit_2_5": 6,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.375,
+            "paired_lead_hit_1_5": {
+              "n": 7,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 7,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 6,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 6,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      }
+    },
+    "by_condition_friction": {
+      "control": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 0,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 2,
+              "false_alarm": 2,
+              "control_alarm": 2,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 0,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 1,
+              "false_alarm": 1,
+              "control_alarm": 1,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 0,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 1,
+              "false_alarm": 1,
+              "control_alarm": 1,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      },
+      "abrupt": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 9,
+          "target_eligible_events": 9,
+          "first_postpulse_loss_through_p_plus_16": 9,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 10,
+              "control_alarm": 0,
+              "hit_1_5": 6,
+              "hit_2_5": 6,
+              "hit_postpulse_2_5": 6,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 1,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 15,
+              "tactile_distinct_postpulse_hit_2_5": 6,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.6666666666666666,
+              "paired_lead_hit_1_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 8,
+          "target_eligible_events": 8,
+          "first_postpulse_loss_through_p_plus_16": 8,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 5,
+            "tactile_distinct_2_5": 5,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 10,
+              "control_alarm": 0,
+              "hit_1_5": 6,
+              "hit_2_5": 3,
+              "hit_postpulse_2_5": 3,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 3,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.375,
+              "paired_lead_hit_1_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 3,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 3,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 8,
+          "target_eligible_events": 8,
+          "first_postpulse_loss_through_p_plus_16": 8,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 7,
+            "tactile_distinct_2_5": 7,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 10,
+              "control_alarm": 0,
+              "hit_1_5": 6,
+              "hit_2_5": 5,
+              "hit_postpulse_2_5": 5,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 5,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.625,
+              "paired_lead_hit_1_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 5,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 5,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      },
+      "ramp": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 6,
+          "target_eligible_events": 6,
+          "first_postpulse_loss_through_p_plus_16": 6,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 4,
+            "tactile_distinct_2_5": 4,
+            "earlier_than_fixed": 1,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 15,
+              "control_alarm": 0,
+              "hit_1_5": 1,
+              "hit_2_5": 1,
+              "hit_postpulse_2_5": 1,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 1,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 15,
+              "tactile_distinct_postpulse_hit_2_5": 1,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.16666666666666666,
+              "paired_lead_hit_1_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 8,
+          "target_eligible_events": 8,
+          "first_postpulse_loss_through_p_plus_16": 8,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 1,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 14,
+              "control_alarm": 0,
+              "hit_1_5": 2,
+              "hit_2_5": 1,
+              "hit_postpulse_2_5": 1,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 1,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.125,
+              "paired_lead_hit_1_5": {
+                "n": 2,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 2,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 8,
+          "target_eligible_events": 8,
+          "first_postpulse_loss_through_p_plus_16": 8,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 7,
+            "tactile_distinct_2_5": 7,
+            "earlier_than_fixed": 1,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 15,
+              "control_alarm": 0,
+              "hit_1_5": 1,
+              "hit_2_5": 1,
+              "hit_postpulse_2_5": 1,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 1,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.125,
+              "paired_lead_hit_1_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "audit": {
+      "validated_force_and_nominal": 144,
+      "matched_prefixes": 96,
+      "deterministic_replays": 9,
+      "initial_states_matched_across_friction": 32
+    },
+    "overall": {
+      "episodes": 144,
+      "controls": 48,
+      "target_events": 55,
+      "target_eligible_events": 55,
+      "first_postpulse_loss_through_p_plus_16": 69,
+      "opportunity_episodes": {
+        "postpulse_eligible_2_5": 31,
+        "tactile_distinct_2_5": 31,
+        "earlier_than_fixed": 2,
+        "coverage_when_fixed_no_pre_loss_alarm": 1
+      },
+      "methods": {
+        "velocity_change": {
+          "alarm": 102,
+          "false_alarm": 80,
+          "control_alarm": 6,
+          "hit_1_5": 22,
+          "hit_2_5": 17,
+          "hit_postpulse_2_5": 16,
+          "hit_pre_or_at_pulse_2_5": 1,
+          "perturbed_pre_pulse_alarm": 2,
+          "perturbed_at_pulse_alarm": 0,
+          "perturbed_postpulse_alarm": 94,
+          "tactile_distinct_postpulse_hit_2_5": 16,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0,
+          "postpulse_warning_2_5_rate_of_target_events": 0.2909090909090909,
+          "paired_lead_hit_1_5": {
+            "n": 22,
+            "median_frames": 0.0,
+            "earlier": 0,
+            "same": 22,
+            "later": 0
+          },
+          "paired_lead_hit_postpulse_2_5": {
+            "n": 16,
+            "median_frames": 0.0,
+            "earlier": 0,
+            "same": 16,
+            "later": 0
+          }
+        },
+        "unloading": {
+          "alarm": 0,
+          "false_alarm": 0,
+          "control_alarm": 0,
+          "hit_1_5": 0,
+          "hit_2_5": 0,
+          "hit_postpulse_2_5": 0,
+          "hit_pre_or_at_pulse_2_5": 0,
+          "perturbed_pre_pulse_alarm": 0,
+          "perturbed_at_pulse_alarm": 0,
+          "perturbed_postpulse_alarm": 0,
+          "tactile_distinct_postpulse_hit_2_5": 0,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0,
+          "postpulse_warning_2_5_rate_of_target_events": 0.0,
+          "paired_lead_hit_1_5": {
+            "n": 0,
+            "median_frames": null,
+            "earlier": 0,
+            "same": 0,
+            "later": 0
+          },
+          "paired_lead_hit_postpulse_2_5": {
+            "n": 0,
+            "median_frames": null,
+            "earlier": 0,
+            "same": 0,
+            "later": 0
+          }
+        }
+      }
+    },
+    "by_condition": {
+      "control": {
+        "episodes": 48,
+        "controls": 48,
+        "target_events": 0,
+        "target_eligible_events": 0,
+        "first_postpulse_loss_through_p_plus_16": 9,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 0,
+          "tactile_distinct_2_5": 0,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 6,
+            "false_alarm": 6,
+            "control_alarm": 6,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": null,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": null,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "abrupt": {
+        "episodes": 48,
+        "controls": 0,
+        "target_events": 27,
+        "target_eligible_events": 27,
+        "first_postpulse_loss_through_p_plus_16": 30,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 16,
+          "tactile_distinct_2_5": 16,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 48,
+            "false_alarm": 30,
+            "control_alarm": 0,
+            "hit_1_5": 18,
+            "hit_2_5": 15,
+            "hit_postpulse_2_5": 14,
+            "hit_pre_or_at_pulse_2_5": 1,
+            "perturbed_pre_pulse_alarm": 1,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 47,
+            "tactile_distinct_postpulse_hit_2_5": 14,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.5185185185185185,
+            "paired_lead_hit_1_5": {
+              "n": 18,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 18,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 14,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 14,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "ramp": {
+        "episodes": 48,
+        "controls": 0,
+        "target_events": 28,
+        "target_eligible_events": 28,
+        "first_postpulse_loss_through_p_plus_16": 30,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 15,
+          "tactile_distinct_2_5": 15,
+          "earlier_than_fixed": 2,
+          "coverage_when_fixed_no_pre_loss_alarm": 1
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 48,
+            "false_alarm": 44,
+            "control_alarm": 0,
+            "hit_1_5": 4,
+            "hit_2_5": 2,
+            "hit_postpulse_2_5": 2,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 1,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 47,
+            "tactile_distinct_postpulse_hit_2_5": 2,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.07142857142857142,
+            "paired_lead_hit_1_5": {
+              "n": 4,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 4,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 2,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 2,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 21,
+        "target_eligible_events": 21,
+        "first_postpulse_loss_through_p_plus_16": 27,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 9,
+          "tactile_distinct_2_5": 9,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 36,
+            "false_alarm": 30,
+            "control_alarm": 4,
+            "hit_1_5": 6,
+            "hit_2_5": 5,
+            "hit_postpulse_2_5": 4,
+            "hit_pre_or_at_pulse_2_5": 1,
+            "perturbed_pre_pulse_alarm": 2,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 30,
+            "tactile_distinct_postpulse_hit_2_5": 4,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.19047619047619047,
+            "paired_lead_hit_1_5": {
+              "n": 6,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 6,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 4,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 4,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "1.00": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 17,
+        "target_eligible_events": 17,
+        "first_postpulse_loss_through_p_plus_16": 21,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 10,
+          "tactile_distinct_2_5": 10,
+          "earlier_than_fixed": 0,
+          "coverage_when_fixed_no_pre_loss_alarm": 1
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 34,
+            "false_alarm": 28,
+            "control_alarm": 2,
+            "hit_1_5": 6,
+            "hit_2_5": 5,
+            "hit_postpulse_2_5": 5,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 32,
+            "tactile_distinct_postpulse_hit_2_5": 5,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.29411764705882354,
+            "paired_lead_hit_1_5": {
+              "n": 6,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 6,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 5,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 5,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      },
+      "1.35": {
+        "episodes": 48,
+        "controls": 16,
+        "target_events": 17,
+        "target_eligible_events": 17,
+        "first_postpulse_loss_through_p_plus_16": 21,
+        "opportunity_episodes": {
+          "postpulse_eligible_2_5": 12,
+          "tactile_distinct_2_5": 12,
+          "earlier_than_fixed": 2,
+          "coverage_when_fixed_no_pre_loss_alarm": 0
+        },
+        "methods": {
+          "velocity_change": {
+            "alarm": 32,
+            "false_alarm": 22,
+            "control_alarm": 0,
+            "hit_1_5": 10,
+            "hit_2_5": 7,
+            "hit_postpulse_2_5": 7,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 32,
+            "tactile_distinct_postpulse_hit_2_5": 7,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.4117647058823529,
+            "paired_lead_hit_1_5": {
+              "n": 10,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 10,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 7,
+              "median_frames": 0.0,
+              "earlier": 0,
+              "same": 7,
+              "later": 0
+            }
+          },
+          "unloading": {
+            "alarm": 0,
+            "false_alarm": 0,
+            "control_alarm": 0,
+            "hit_1_5": 0,
+            "hit_2_5": 0,
+            "hit_postpulse_2_5": 0,
+            "hit_pre_or_at_pulse_2_5": 0,
+            "perturbed_pre_pulse_alarm": 0,
+            "perturbed_at_pulse_alarm": 0,
+            "perturbed_postpulse_alarm": 0,
+            "tactile_distinct_postpulse_hit_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0,
+            "postpulse_warning_2_5_rate_of_target_events": 0.0,
+            "paired_lead_hit_1_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            },
+            "paired_lead_hit_postpulse_2_5": {
+              "n": 0,
+              "median_frames": null,
+              "earlier": 0,
+              "same": 0,
+              "later": 0
+            }
+          }
+        }
+      }
+    },
+    "by_condition_friction": {
+      "control": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 3,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 4,
+              "false_alarm": 4,
+              "control_alarm": 4,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 3,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 2,
+              "false_alarm": 2,
+              "control_alarm": 2,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 16,
+          "target_events": 0,
+          "target_eligible_events": 0,
+          "first_postpulse_loss_through_p_plus_16": 3,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 0,
+            "tactile_distinct_2_5": 0,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": null,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      },
+      "abrupt": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 12,
+          "target_eligible_events": 12,
+          "first_postpulse_loss_through_p_plus_16": 13,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 10,
+              "control_alarm": 0,
+              "hit_1_5": 6,
+              "hit_2_5": 5,
+              "hit_postpulse_2_5": 4,
+              "hit_pre_or_at_pulse_2_5": 1,
+              "perturbed_pre_pulse_alarm": 1,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 15,
+              "tactile_distinct_postpulse_hit_2_5": 4,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.3333333333333333,
+              "paired_lead_hit_1_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 4,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 4,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 7,
+          "target_eligible_events": 7,
+          "first_postpulse_loss_through_p_plus_16": 8,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 4,
+            "tactile_distinct_2_5": 4,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 11,
+              "control_alarm": 0,
+              "hit_1_5": 5,
+              "hit_2_5": 4,
+              "hit_postpulse_2_5": 4,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 4,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.5714285714285714,
+              "paired_lead_hit_1_5": {
+                "n": 5,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 5,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 4,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 4,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 8,
+          "target_eligible_events": 8,
+          "first_postpulse_loss_through_p_plus_16": 9,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 9,
+              "control_alarm": 0,
+              "hit_1_5": 7,
+              "hit_2_5": 6,
+              "hit_postpulse_2_5": 6,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 6,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.75,
+              "paired_lead_hit_1_5": {
+                "n": 7,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 7,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 6,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 6,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      },
+      "ramp": {
+        "0.65": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 9,
+          "target_eligible_events": 9,
+          "first_postpulse_loss_through_p_plus_16": 11,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 3,
+            "tactile_distinct_2_5": 3,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 16,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 1,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 15,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.00": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 10,
+          "target_eligible_events": 10,
+          "first_postpulse_loss_through_p_plus_16": 10,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 0,
+            "coverage_when_fixed_no_pre_loss_alarm": 1
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 15,
+              "control_alarm": 0,
+              "hit_1_5": 1,
+              "hit_2_5": 1,
+              "hit_postpulse_2_5": 1,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 1,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.1,
+              "paired_lead_hit_1_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        },
+        "1.35": {
+          "episodes": 16,
+          "controls": 0,
+          "target_events": 9,
+          "target_eligible_events": 9,
+          "first_postpulse_loss_through_p_plus_16": 9,
+          "opportunity_episodes": {
+            "postpulse_eligible_2_5": 6,
+            "tactile_distinct_2_5": 6,
+            "earlier_than_fixed": 2,
+            "coverage_when_fixed_no_pre_loss_alarm": 0
+          },
+          "methods": {
+            "velocity_change": {
+              "alarm": 16,
+              "false_alarm": 13,
+              "control_alarm": 0,
+              "hit_1_5": 3,
+              "hit_2_5": 1,
+              "hit_postpulse_2_5": 1,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 16,
+              "tactile_distinct_postpulse_hit_2_5": 1,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.1111111111111111,
+              "paired_lead_hit_1_5": {
+                "n": 3,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 3,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 1,
+                "median_frames": 0.0,
+                "earlier": 0,
+                "same": 1,
+                "later": 0
+              }
+            },
+            "unloading": {
+              "alarm": 0,
+              "false_alarm": 0,
+              "control_alarm": 0,
+              "hit_1_5": 0,
+              "hit_2_5": 0,
+              "hit_postpulse_2_5": 0,
+              "hit_pre_or_at_pulse_2_5": 0,
+              "perturbed_pre_pulse_alarm": 0,
+              "perturbed_at_pulse_alarm": 0,
+              "perturbed_postpulse_alarm": 0,
+              "tactile_distinct_postpulse_hit_2_5": 0,
+              "earlier_than_fixed": 0,
+              "coverage_when_fixed_no_pre_loss_alarm": 0,
+              "postpulse_warning_2_5_rate_of_target_events": 0.0,
+              "paired_lead_hit_1_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              },
+              "paired_lead_hit_postpulse_2_5": {
+                "n": 0,
+                "median_frames": null,
+                "earlier": 0,
+                "same": 0,
+                "later": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

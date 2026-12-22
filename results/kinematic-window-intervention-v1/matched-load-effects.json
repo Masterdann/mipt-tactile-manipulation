@@ -1,0 +1,627 @@
+{
+  "calipers": [
+    0.25,
+    1.0,
+    2.0
+  ],
+  "windows": {
+    "w1": {
+      "by_friction": {
+        "0.65": {
+          "all_entries": {
+            "low": {
+              "entries": 53,
+              "seeds": 53,
+              "counts": {
+                "rescue": 8,
+                "intervention_only_drop": 0,
+                "both_drop": 38,
+                "both_survive": 7
+              },
+              "net_benefit": 0.1509433962264151,
+              "rescued_fraction": 0.1509433962264151,
+              "median_state": [
+                1.172490795594023,
+                4.873944688683435,
+                26.0
+              ],
+              "median_load_n": 0.42130934884070265
+            },
+            "mid": {
+              "entries": 67,
+              "seeds": 67,
+              "counts": {
+                "rescue": 5,
+                "intervention_only_drop": 0,
+                "both_drop": 27,
+                "both_survive": 35
+              },
+              "net_benefit": 0.07462686567164178,
+              "rescued_fraction": 0.07462686567164178,
+              "median_state": [
+                1.1639884400465668,
+                5.027735731330207,
+                25.0
+              ],
+              "median_load_n": 0.6078269574059298
+            },
+            "high": {
+              "entries": 59,
+              "seeds": 59,
+              "counts": {
+                "rescue": 2,
+                "intervention_only_drop": 1,
+                "both_drop": 3,
+                "both_survive": 53
+              },
+              "net_benefit": 0.01694915254237288,
+              "rescued_fraction": 0.03389830508474576,
+              "median_state": [
+                1.2788640042542156,
+                6.766186604626129,
+                23.0
+              ],
+              "median_load_n": 1.5131897479721228
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 36,
+              "seeds": 36,
+              "counts": {
+                "rescue": 3,
+                "intervention_only_drop": 0,
+                "both_drop": 26,
+                "both_survive": 7
+              },
+              "net_benefit": 0.08333333333333333,
+              "rescued_fraction": 0.08333333333333333,
+              "median_state": [
+                1.1615511583726132,
+                5.0824050898229345,
+                24.0
+              ],
+              "median_load_n": 0.4062774472599724
+            },
+            "high": {
+              "entries": 36,
+              "seeds": 36,
+              "counts": {
+                "rescue": 2,
+                "intervention_only_drop": 1,
+                "both_drop": 1,
+                "both_survive": 32
+              },
+              "net_benefit": 0.027777777777777776,
+              "rescued_fraction": 0.05555555555555555,
+              "median_state": [
+                1.207502028202449,
+                5.796389124847534,
+                23.0
+              ],
+              "median_load_n": 1.4574111184678191
+            }
+          }
+        },
+        "1.00": {
+          "all_entries": {
+            "low": {
+              "entries": 68,
+              "seeds": 68,
+              "counts": {
+                "rescue": 13,
+                "intervention_only_drop": 0,
+                "both_drop": 25,
+                "both_survive": 30
+              },
+              "net_benefit": 0.19117647058823528,
+              "rescued_fraction": 0.19117647058823528,
+              "median_state": [
+                1.1734323140040903,
+                5.475612930690635,
+                24.0
+              ],
+              "median_load_n": 0.3977413412135231
+            },
+            "mid": {
+              "entries": 46,
+              "seeds": 46,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 4,
+                "both_survive": 42
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                1.1720362348536748,
+                5.15769178216299,
+                24.0
+              ],
+              "median_load_n": 0.6631255895949165
+            },
+            "high": {
+              "entries": 62,
+              "seeds": 62,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 61
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                1.2172660175320749,
+                5.668948271900748,
+                22.0
+              ],
+              "median_load_n": 1.446208860195601
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 53,
+              "seeds": 53,
+              "counts": {
+                "rescue": 7,
+                "intervention_only_drop": 0,
+                "both_drop": 25,
+                "both_survive": 21
+              },
+              "net_benefit": 0.1320754716981132,
+              "rescued_fraction": 0.1320754716981132,
+              "median_state": [
+                1.1623689902573502,
+                5.579764848774782,
+                23.0
+              ],
+              "median_load_n": 0.397690373609509
+            },
+            "high": {
+              "entries": 53,
+              "seeds": 53,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 52
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                1.1871209463236523,
+                5.681662897147077,
+                23.0
+              ],
+              "median_load_n": 1.2998947207505236
+            }
+          }
+        },
+        "1.35": {
+          "all_entries": {
+            "low": {
+              "entries": 71,
+              "seeds": 71,
+              "counts": {
+                "rescue": 4,
+                "intervention_only_drop": 0,
+                "both_drop": 28,
+                "both_survive": 39
+              },
+              "net_benefit": 0.056338028169014086,
+              "rescued_fraction": 0.056338028169014086,
+              "median_state": [
+                1.1815461207436764,
+                5.465826652958527,
+                24.0
+              ],
+              "median_load_n": 0.37033957915163906
+            },
+            "mid": {
+              "entries": 55,
+              "seeds": 55,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 3,
+                "both_survive": 51
+              },
+              "net_benefit": 0.01818181818181818,
+              "rescued_fraction": 0.01818181818181818,
+              "median_state": [
+                1.1283285235217162,
+                5.478127845090635,
+                23.0
+              ],
+              "median_load_n": 0.7068051087443182
+            },
+            "high": {
+              "entries": 59,
+              "seeds": 59,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 58
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                1.2553692803901164,
+                5.5963407302513755,
+                23.0
+              ],
+              "median_load_n": 1.250404858719129
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 55,
+              "seeds": 55,
+              "counts": {
+                "rescue": 3,
+                "intervention_only_drop": 0,
+                "both_drop": 27,
+                "both_survive": 25
+              },
+              "net_benefit": 0.05454545454545454,
+              "rescued_fraction": 0.05454545454545454,
+              "median_state": [
+                1.1815461207436764,
+                5.49140393706003,
+                23.0
+              ],
+              "median_load_n": 0.3773344089096432
+            },
+            "high": {
+              "entries": 55,
+              "seeds": 55,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 54
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                1.233672353545652,
+                5.5963407302513755,
+                23.0
+              ],
+              "median_load_n": 1.2190782621480654
+            }
+          }
+        }
+      },
+      "matched_pairs": 144,
+      "matched_low_minus_high": {
+        "contrast": 0.0807254939330411,
+        "ci_95": [
+          0.022520890931497613,
+          0.1410861890302679
+        ],
+        "valid_replicates": 5000
+      },
+      "all_low_minus_high": {
+        "contrast": 0.12716958081376387,
+        "ci_95": [
+          0.07466171700815968,
+          0.18001672101391294
+        ],
+        "valid_replicates": 5000
+      }
+    },
+    "w2": {
+      "by_friction": {
+        "0.65": {
+          "all_entries": {
+            "low": {
+              "entries": 28,
+              "seeds": 28,
+              "counts": {
+                "rescue": 11,
+                "intervention_only_drop": 0,
+                "both_drop": 10,
+                "both_survive": 7
+              },
+              "net_benefit": 0.39285714285714285,
+              "rescued_fraction": 0.39285714285714285,
+              "median_state": [
+                2.2330746804519404,
+                5.402393783095361,
+                30.0
+              ],
+              "median_load_n": 0.4311863369357708
+            },
+            "mid": {
+              "entries": 30,
+              "seeds": 30,
+              "counts": {
+                "rescue": 3,
+                "intervention_only_drop": 0,
+                "both_drop": 10,
+                "both_survive": 17
+              },
+              "net_benefit": 0.1,
+              "rescued_fraction": 0.1,
+              "median_state": [
+                2.1069264197228725,
+                6.167617694826092,
+                28.0
+              ],
+              "median_load_n": 0.6717196443713354
+            },
+            "high": {
+              "entries": 26,
+              "seeds": 26,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 2,
+                "both_survive": 23
+              },
+              "net_benefit": 0.038461538461538464,
+              "rescued_fraction": 0.038461538461538464,
+              "median_state": [
+                2.1355101458353927,
+                6.942071392425528,
+                30.0
+              ],
+              "median_load_n": 2.5758654060343504
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 18,
+              "seeds": 18,
+              "counts": {
+                "rescue": 8,
+                "intervention_only_drop": 0,
+                "both_drop": 6,
+                "both_survive": 4
+              },
+              "net_benefit": 0.4444444444444444,
+              "rescued_fraction": 0.4444444444444444,
+              "median_state": [
+                2.239916324964831,
+                6.049793814363069,
+                29.5
+              ],
+              "median_load_n": 0.4311863369357708
+            },
+            "high": {
+              "entries": 18,
+              "seeds": 18,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 0,
+                "both_survive": 17
+              },
+              "net_benefit": 0.05555555555555555,
+              "rescued_fraction": 0.05555555555555555,
+              "median_state": [
+                2.0838295500925907,
+                6.601507831296271,
+                30.0
+              ],
+              "median_load_n": 2.8516093654639416
+            }
+          }
+        },
+        "1.00": {
+          "all_entries": {
+            "low": {
+              "entries": 31,
+              "seeds": 31,
+              "counts": {
+                "rescue": 6,
+                "intervention_only_drop": 0,
+                "both_drop": 5,
+                "both_survive": 20
+              },
+              "net_benefit": 0.1935483870967742,
+              "rescued_fraction": 0.1935483870967742,
+              "median_state": [
+                2.1000485722979825,
+                5.284190455274451,
+                29.0
+              ],
+              "median_load_n": 0.4037214771978518
+            },
+            "mid": {
+              "entries": 32,
+              "seeds": 32,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 0,
+                "both_survive": 31
+              },
+              "net_benefit": 0.03125,
+              "rescued_fraction": 0.03125,
+              "median_state": [
+                2.174637542254292,
+                6.663831581275731,
+                28.0
+              ],
+              "median_load_n": 0.6533201119918879
+            },
+            "high": {
+              "entries": 60,
+              "seeds": 60,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 2,
+                "both_survive": 57
+              },
+              "net_benefit": 0.016666666666666666,
+              "rescued_fraction": 0.016666666666666666,
+              "median_state": [
+                2.1446104465918836,
+                6.934658495396755,
+                26.0
+              ],
+              "median_load_n": 1.9613568227103133
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 21,
+              "seeds": 21,
+              "counts": {
+                "rescue": 4,
+                "intervention_only_drop": 0,
+                "both_drop": 4,
+                "both_survive": 13
+              },
+              "net_benefit": 0.19047619047619047,
+              "rescued_fraction": 0.19047619047619047,
+              "median_state": [
+                2.1000485722979825,
+                6.4634688391819735,
+                28.0
+              ],
+              "median_load_n": 0.40699430718184126
+            },
+            "high": {
+              "entries": 21,
+              "seeds": 21,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 19
+              },
+              "net_benefit": 0.047619047619047616,
+              "rescued_fraction": 0.047619047619047616,
+              "median_state": [
+                2.1427924662343365,
+                6.473726445813932,
+                28.0
+              ],
+              "median_load_n": 2.0621678643583667
+            }
+          }
+        },
+        "1.35": {
+          "all_entries": {
+            "low": {
+              "entries": 49,
+              "seeds": 49,
+              "counts": {
+                "rescue": 6,
+                "intervention_only_drop": 0,
+                "both_drop": 3,
+                "both_survive": 40
+              },
+              "net_benefit": 0.12244897959183673,
+              "rescued_fraction": 0.12244897959183673,
+              "median_state": [
+                2.1431301382904673,
+                6.095502102271666,
+                29.0
+              ],
+              "median_load_n": 0.37060634178869634
+            },
+            "mid": {
+              "entries": 28,
+              "seeds": 28,
+              "counts": {
+                "rescue": 1,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 26
+              },
+              "net_benefit": 0.03571428571428571,
+              "rescued_fraction": 0.03571428571428571,
+              "median_state": [
+                2.136260862537142,
+                5.980283597110314,
+                28.0
+              ],
+              "median_load_n": 0.6347845283634104
+            },
+            "high": {
+              "entries": 60,
+              "seeds": 60,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 59
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                2.153700350123824,
+                6.546000946437841,
+                27.0
+              ],
+              "median_load_n": 1.7292391416296193
+            }
+          },
+          "matched": {
+            "low": {
+              "entries": 36,
+              "seeds": 36,
+              "counts": {
+                "rescue": 5,
+                "intervention_only_drop": 0,
+                "both_drop": 2,
+                "both_survive": 29
+              },
+              "net_benefit": 0.1388888888888889,
+              "rescued_fraction": 0.1388888888888889,
+              "median_state": [
+                2.1586532994653895,
+                6.439526656115598,
+                28.0
+              ],
+              "median_load_n": 0.37017102181441075
+            },
+            "high": {
+              "entries": 36,
+              "seeds": 36,
+              "counts": {
+                "rescue": 0,
+                "intervention_only_drop": 0,
+                "both_drop": 1,
+                "both_survive": 35
+              },
+              "net_benefit": 0.0,
+              "rescued_fraction": 0.0,
+              "median_state": [
+                2.157641821579025,
+                6.546000946437841,
+                27.0
+              ],
+              "median_load_n": 1.7032588582230308
+            }
+          }
+        }
+      },
+      "matched_pairs": 75,
+      "matched_low_minus_high": {
+        "contrast": 0.2235449735449735,
+        "ci_95": [
+          0.10976375622466954,
+          0.3314944161794343
+        ],
+        "valid_replicates": 5000
+      },
+      "all_low_minus_high": {
+        "contrast": 0.2179087681391829,
+        "ci_95": [
+          0.1221760394857184,
+          0.31292517875738995
+        ],
+        "valid_replicates": 5000
+      }
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "overall": {
+    "current": {
+      "all_episodes": 1728,
+      "disturbed_episodes": 1296,
+      "alarms": 528,
+      "resumptions": 385,
+      "finished_ramps": 382,
+      "resumptions_after_confirmed_drop": 27,
+      "resumptions_with_zero_cube_contacts": 27,
+      "resumptions_without_three_frames_of_support": 51,
+      "disturbed": {
+        "recovery_and_goal": 296,
+        "recovered_by_deadline": 727,
+        "dropped": 306,
+        "goal_reached": 341,
+        "mean_final_yaw_error_deg": 13.338209961265246
+      }
+    },
+    "geometry": {
+      "all_episodes": 1728,
+      "disturbed_episodes": 1296,
+      "alarms": 528,
+      "resumptions": 355,
+      "finished_ramps": 352,
+      "resumptions_after_confirmed_drop": 0,
+      "resumptions_with_zero_cube_contacts": 0,
+      "resumptions_without_three_frames_of_support": 22,
+      "disturbed": {
+        "recovery_and_goal": 297,
+        "recovered_by_deadline": 727,
+        "dropped": 306,
+        "goal_reached": 342,
+        "mean_final_yaw_error_deg": 13.396445451074912
+      }
+    },
+    "timing": {
+      "prevented_by_end": 30,
+      "delayed_then_resumed": 19,
+      "delay_steps_median": 14.0
+    }
+  },
+  "paired_joint_effect": {
+    "difference": 0.0007716049382716049,
+    "ci_95": [
+      0.0,
+      0.0023148148148148147
+    ],
+    "sampling_unit": "scenario seed with all its cases, triggers and coefficients held together"
+  },
+  "by_coefficient": {
+    "mu-0.65": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 164,
+        "resumptions": 98,
+        "finished_ramps": 98,
+        "resumptions_after_confirmed_drop": 9,
+        "resumptions_with_zero_cube_contacts": 9,
+        "resumptions_without_three_frames_of_support": 11,
+        "disturbed": {
+          "recovery_and_goal": 97,
+          "recovered_by_deadline": 216,
+          "dropped": 146,
+          "goal_reached": 112,
+          "mean_final_yaw_error_deg": 11.492257723502277
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 164,
+        "resumptions": 88,
+        "finished_ramps": 87,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 1,
+        "disturbed": {
+          "recovery_and_goal": 97,
+          "recovered_by_deadline": 216,
+          "dropped": 146,
+          "goal_reached": 112,
+          "mean_final_yaw_error_deg": 11.502479446046118
+        }
+      },
+      "timing": {
+        "prevented_by_end": 10,
+        "delayed_then_resumed": 2,
+        "delay_steps_median": 34.0
+      }
+    },
+    "mu-1.00": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 177,
+        "resumptions": 131,
+        "finished_ramps": 129,
+        "resumptions_after_confirmed_drop": 7,
+        "resumptions_with_zero_cube_contacts": 7,
+        "resumptions_without_three_frames_of_support": 16,
+        "disturbed": {
+          "recovery_and_goal": 106,
+          "recovered_by_deadline": 247,
+          "dropped": 90,
+          "goal_reached": 120,
+          "mean_final_yaw_error_deg": 13.919186248339107
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 177,
+        "resumptions": 123,
+        "finished_ramps": 122,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 9,
+        "disturbed": {
+          "recovery_and_goal": 107,
+          "recovered_by_deadline": 247,
+          "dropped": 90,
+          "goal_reached": 121,
+          "mean_final_yaw_error_deg": 13.893216925975109
+        }
+      },
+      "timing": {
+        "prevented_by_end": 8,
+        "delayed_then_resumed": 5,
+        "delay_steps_median": 16.0
+      }
+    },
+    "mu-1.35": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 187,
+        "resumptions": 156,
+        "finished_ramps": 155,
+        "resumptions_after_confirmed_drop": 11,
+        "resumptions_with_zero_cube_contacts": 11,
+        "resumptions_without_three_frames_of_support": 24,
+        "disturbed": {
+          "recovery_and_goal": 93,
+          "recovered_by_deadline": 264,
+          "dropped": 70,
+          "goal_reached": 109,
+          "mean_final_yaw_error_deg": 14.603185911954348
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 187,
+        "resumptions": 144,
+        "finished_ramps": 143,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 12,
+        "disturbed": {
+          "recovery_and_goal": 93,
+          "recovered_by_deadline": 264,
+          "dropped": 70,
+          "goal_reached": 109,
+          "mean_final_yaw_error_deg": 14.793639981203512
+        }
+      },
+      "timing": {
+        "prevented_by_end": 12,
+        "delayed_then_resumed": 12,
+        "delay_steps_median": 12.0
+      }
+    }
+  },
+  "by_trigger": {
+    "reactive": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 257,
+        "resumptions": 153,
+        "finished_ramps": 152,
+        "resumptions_after_confirmed_drop": 12,
+        "resumptions_with_zero_cube_contacts": 12,
+        "resumptions_without_three_frames_of_support": 14,
+        "disturbed": {
+          "recovery_and_goal": 102,
+          "recovered_by_deadline": 244,
+          "dropped": 111,
+          "goal_reached": 119,
+          "mean_final_yaw_error_deg": 13.40900789892571
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 257,
+        "resumptions": 139,
+        "finished_ramps": 137,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 1,
+        "disturbed": {
+          "recovery_and_goal": 102,
+          "recovered_by_deadline": 244,
+          "dropped": 111,
+          "goal_reached": 119,
+          "mean_final_yaw_error_deg": 13.674429232240728
+        }
+      },
+      "timing": {
+        "prevented_by_end": 14,
+        "delayed_then_resumed": 7,
+        "delay_steps_median": 25.0
+      }
+    },
+    "persistence": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 122,
+        "resumptions": 118,
+        "finished_ramps": 116,
+        "resumptions_after_confirmed_drop": 2,
+        "resumptions_with_zero_cube_contacts": 2,
+        "resumptions_without_three_frames_of_support": 4,
+        "disturbed": {
+          "recovery_and_goal": 93,
+          "recovered_by_deadline": 233,
+          "dropped": 104,
+          "goal_reached": 106,
+          "mean_final_yaw_error_deg": 13.234616272208696
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 122,
+        "resumptions": 116,
+        "finished_ramps": 115,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 2,
+        "disturbed": {
+          "recovery_and_goal": 93,
+          "recovered_by_deadline": 233,
+          "dropped": 104,
+          "goal_reached": 106,
+          "mean_final_yaw_error_deg": 13.241179886510313
+        }
+      },
+      "timing": {
+        "prevented_by_end": 2,
+        "delayed_then_resumed": 1,
+        "delay_steps_median": 13.0
+      }
+    },
+    "forecast": {
+      "current": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 149,
+        "resumptions": 114,
+        "finished_ramps": 114,
+        "resumptions_after_confirmed_drop": 13,
+        "resumptions_with_zero_cube_contacts": 13,
+        "resumptions_without_three_frames_of_support": 33,
+        "disturbed": {
+          "recovery_and_goal": 101,
+          "recovered_by_deadline": 250,
+          "dropped": 91,
+          "goal_reached": 116,
+          "mean_final_yaw_error_deg": 13.37100571266133
+        }
+      },
+      "geometry": {
+        "all_episodes": 576,
+        "disturbed_episodes": 432,
+        "alarms": 149,
+        "resumptions": 100,
+        "finished_ramps": 100,
+        "resumptions_after_confirmed_drop": 0,
+        "resumptions_with_zero_cube_contacts": 0,
+        "resumptions_without_three_frames_of_support": 19,
+        "disturbed": {
+          "recovery_and_goal": 102,
+          "recovered_by_deadline": 250,
+          "dropped": 91,
+          "goal_reached": 117,
+          "mean_final_yaw_error_deg": 13.273727234473704
+        }
+      },
+      "timing": {
+        "prevented_by_end": 14,
+        "delayed_then_resumed": 11,
+        "delay_steps_median": 14.0
+      }
+    }
+  }
+}

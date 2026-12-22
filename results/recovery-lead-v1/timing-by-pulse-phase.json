@@ -1,0 +1,188 @@
+{
+  "common_0_to_8": {
+    "0": {
+      "at_or_before_pulse": {
+        "trials": 0,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 99,
+        "nominal_drops": 34,
+        "avoided": 0,
+        "new": 0
+      }
+    },
+    "1": {
+      "at_or_before_pulse": {
+        "trials": 5,
+        "nominal_drops": 3,
+        "avoided": 0,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 94,
+        "nominal_drops": 31,
+        "avoided": 1,
+        "new": 0
+      }
+    },
+    "2": {
+      "at_or_before_pulse": {
+        "trials": 12,
+        "nominal_drops": 9,
+        "avoided": 0,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 87,
+        "nominal_drops": 25,
+        "avoided": 2,
+        "new": 0
+      }
+    },
+    "3": {
+      "at_or_before_pulse": {
+        "trials": 36,
+        "nominal_drops": 23,
+        "avoided": 8,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 63,
+        "nominal_drops": 11,
+        "avoided": 4,
+        "new": 0
+      }
+    },
+    "5": {
+      "at_or_before_pulse": {
+        "trials": 77,
+        "nominal_drops": 34,
+        "avoided": 24,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 22,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      }
+    },
+    "8": {
+      "at_or_before_pulse": {
+        "trials": 88,
+        "nominal_drops": 34,
+        "avoided": 32,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 11,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      }
+    }
+  },
+  "all_eligible_by_lead": {
+    "0": {
+      "at_or_before_pulse": {
+        "trials": 0,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 204,
+        "nominal_drops": 92,
+        "avoided": 1,
+        "new": 0
+      }
+    },
+    "1": {
+      "at_or_before_pulse": {
+        "trials": 29,
+        "nominal_drops": 21,
+        "avoided": 0,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 175,
+        "nominal_drops": 71,
+        "avoided": 3,
+        "new": 0
+      }
+    },
+    "2": {
+      "at_or_before_pulse": {
+        "trials": 40,
+        "nominal_drops": 30,
+        "avoided": 2,
+        "new": 0
+      },
+      "after_pulse_started": {
+        "trials": 134,
+        "nominal_drops": 46,
+        "avoided": 3,
+        "new": 0
+      }
+    },
+    "3": {
+      "at_or_before_pulse": {
+        "trials": 88,
+        "nominal_drops": 65,
+        "avoided": 22,
+        "new": 1
+      },
+      "after_pulse_started": {
+        "trials": 105,
+        "nominal_drops": 22,
+        "avoided": 8,
+        "new": 0
+      }
+    },
+    "5": {
+      "at_or_before_pulse": {
+        "trials": 139,
+        "nominal_drops": 77,
+        "avoided": 52,
+        "new": 1
+      },
+      "after_pulse_started": {
+        "trials": 34,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      }
+    },
+    "8": {
+      "at_or_before_pulse": {
+        "trials": 127,
+        "nominal_drops": 56,
+        "avoided": 47,
+        "new": 2
+      },
+      "after_pulse_started": {
+        "trials": 13,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      }
+    },
+    "12": {
+      "at_or_before_pulse": {
+        "trials": 81,
+        "nominal_drops": 21,
+        "avoided": 15,
+        "new": 2
+      },
+      "after_pulse_started": {
+        "trials": 0,
+        "nominal_drops": 0,
+        "avoided": 0,
+        "new": 0
+      }
+    }
+  }
+}

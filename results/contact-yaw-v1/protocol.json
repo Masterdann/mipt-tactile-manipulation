@@ -1,0 +1,172 @@
+{
+  "previous": "runs/yaw-authority-v1",
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "detector_threshold_m_s": 0.011155927847358594,
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  },
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "selection_seeds": [
+    3300,
+    3302,
+    3304,
+    3306,
+    3308,
+    3310,
+    3312,
+    3314,
+    3316,
+    3318,
+    3320,
+    3322,
+    3324,
+    3326,
+    3328,
+    3330,
+    3332,
+    3334,
+    3336,
+    3338,
+    3340,
+    3342,
+    3344,
+    3346
+  ],
+  "test_seeds": [
+    3500,
+    3501,
+    3502,
+    3503,
+    3504,
+    3505,
+    3506,
+    3507,
+    3508,
+    3509,
+    3510,
+    3511,
+    3512,
+    3513,
+    3514,
+    3515,
+    3516,
+    3517,
+    3518,
+    3519,
+    3520,
+    3521,
+    3522,
+    3523,
+    3524,
+    3525,
+    3526,
+    3527,
+    3528,
+    3529,
+    3530,
+    3531,
+    3532,
+    3533,
+    3534,
+    3535,
+    3536,
+    3537,
+    3538,
+    3539,
+    3540,
+    3541,
+    3542,
+    3543,
+    3544,
+    3545,
+    3546,
+    3547,
+    3548,
+    3549,
+    3550,
+    3551,
+    3552,
+    3553,
+    3554,
+    3555,
+    3556,
+    3557,
+    3558,
+    3559,
+    3560,
+    3561,
+    3562,
+    3563
+  ],
+  "finger_gain": 0.008,
+  "finger_limit": 0.2,
+  "minimum_exposures": 6,
+  "minimum_mean_gain_deg": 0.1,
+  "tactile_threshold_n": 0.05,
+  "load_cap_n": 0.5,
+  "tactile_history": 3,
+  "eligible_fingers": [
+    "ff",
+    "mf",
+    "rf"
+  ],
+  "selection_drop_cost_deg": 90.0
+}

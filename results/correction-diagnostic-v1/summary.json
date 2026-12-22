@@ -1,0 +1,107 @@
+{
+  "baseline_episodes": 30,
+  "baseline_recovered": 9,
+  "baseline_goal_successes": 15,
+  "new_recoveries_in_any_tested_combination": 5,
+  "grid": [
+    {
+      "lead_frames": 1,
+      "gain": 0.125,
+      "episodes": 30,
+      "recovered": 7,
+      "new_recoveries": 1,
+      "lost_recoveries": 3,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.05851322449222683,
+      "started_before_first_pulse_response": 9
+    },
+    {
+      "lead_frames": 1,
+      "gain": 0.25,
+      "episodes": 30,
+      "recovered": 7,
+      "new_recoveries": 2,
+      "lost_recoveries": 4,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.18793398906765238,
+      "started_before_first_pulse_response": 9
+    },
+    {
+      "lead_frames": 1,
+      "gain": 0.4,
+      "episodes": 30,
+      "recovered": 9,
+      "new_recoveries": 3,
+      "lost_recoveries": 3,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.3214395586953022,
+      "started_before_first_pulse_response": 9
+    },
+    {
+      "lead_frames": 3,
+      "gain": 0.125,
+      "episodes": 30,
+      "recovered": 8,
+      "new_recoveries": 2,
+      "lost_recoveries": 3,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.13012433109119,
+      "started_before_first_pulse_response": 14
+    },
+    {
+      "lead_frames": 3,
+      "gain": 0.25,
+      "episodes": 30,
+      "recovered": 6,
+      "new_recoveries": 1,
+      "lost_recoveries": 4,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.25725261718114134,
+      "started_before_first_pulse_response": 14
+    },
+    {
+      "lead_frames": 3,
+      "gain": 0.4,
+      "episodes": 30,
+      "recovered": 8,
+      "new_recoveries": 2,
+      "lost_recoveries": 3,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.3821655653954129,
+      "started_before_first_pulse_response": 14
+    },
+    {
+      "lead_frames": 5,
+      "gain": 0.125,
+      "episodes": 30,
+      "recovered": 8,
+      "new_recoveries": 1,
+      "lost_recoveries": 2,
+      "goal_successes": 15,
+      "mean_yaw_error_delta_deg": 0.10989345420332958,
+      "started_before_first_pulse_response": 18
+    },
+    {
+      "lead_frames": 5,
+      "gain": 0.25,
+      "episodes": 30,
+      "recovered": 9,
+      "new_recoveries": 2,
+      "lost_recoveries": 2,
+      "goal_successes": 14,
+      "mean_yaw_error_delta_deg": 0.26245025912970826,
+      "started_before_first_pulse_response": 18
+    },
+    {
+      "lead_frames": 5,
+      "gain": 0.4,
+      "episodes": 30,
+      "recovered": 11,
+      "new_recoveries": 4,
+      "lost_recoveries": 2,
+      "goal_successes": 13,
+      "mean_yaw_error_delta_deg": 0.42204938138485676,
+      "started_before_first_pulse_response": 18
+    }
+  ]
+}

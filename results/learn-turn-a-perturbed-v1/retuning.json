@@ -1,0 +1,47 @@
+{
+  "screen_winner": "screen-grasp-balanced",
+  "fixed": {
+    "error": -0.05,
+    "progress": 0.12,
+    "control_effort": -0.003,
+    "goal": 1.0,
+    "drop": -1.6,
+    "support": -0.035,
+    "motion": -0.01,
+    "smooth": -0.005,
+    "recovery": 0.35,
+    "joint": 0.6
+  },
+  "retuned": {
+    "error": -0.05,
+    "progress": 0.15,
+    "control_effort": -0.003,
+    "goal": 1.35,
+    "drop": -1.6,
+    "support": -0.035,
+    "motion": -0.01,
+    "smooth": -0.005,
+    "recovery": 0.35,
+    "joint": 0.95
+  },
+  "based_on_nominal": {
+    "episodes": 36,
+    "goals": 6,
+    "recoveries": 18,
+    "joint": 5,
+    "drops": 10,
+    "losses": 36,
+    "mean_final_yaw_error_deg": 14.302600125608453
+  },
+  "based_on_screen": {
+    "episodes": 36,
+    "goals": 9,
+    "recoveries": 21,
+    "joint": 6,
+    "drops": 9,
+    "losses": 37,
+    "mean_final_yaw_error_deg": 13.199297486178725
+  },
+  "reason": "Validation showed recoveries that rarely finished the turn; emphasize joint completion and angular progress.",
+  "confirmation_updates_per_replica": 48
+}

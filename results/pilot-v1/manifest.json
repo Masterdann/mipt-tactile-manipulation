@@ -1,0 +1,114 @@
+{
+  "purpose": "Exploratory support-label check. The seeds and maneuvers include pilot-selected examples.",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "pulse_forces_n": [
+    0.0,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "control_steps": 50,
+  "start_frame": 15,
+  "finger_maneuver": {
+    "seed": 42,
+    "actuator": "robot0:A_LFJ2",
+    "peak_scale": 0.5,
+    "steps": 20
+  },
+  "thresholds_n": [
+    0.03,
+    0.05,
+    0.08
+  ],
+  "episodes_with_any_loss_under_sensitivity_check": [
+    {
+      "episode": "seed-42-pulse-0.5N",
+      "loss_frames_by_threshold_n": {
+        "0.03": [
+          18
+        ],
+        "0.05": [
+          18
+        ],
+        "0.08": [
+          18
+        ]
+      }
+    },
+    {
+      "episode": "seed-43-control-0.0N",
+      "loss_frames_by_threshold_n": {
+        "0.03": [
+          17
+        ],
+        "0.05": [
+          6
+        ],
+        "0.08": [
+          4
+        ]
+      }
+    },
+    {
+      "episode": "seed-43-pulse-0.1N",
+      "loss_frames_by_threshold_n": {
+        "0.03": [
+          18
+        ],
+        "0.05": [
+          6
+        ],
+        "0.08": [
+          4
+        ]
+      }
+    },
+    {
+      "episode": "seed-43-pulse-0.2N",
+      "loss_frames_by_threshold_n": {
+        "0.03": [
+          19
+        ],
+        "0.05": [
+          6
+        ],
+        "0.08": [
+          4
+        ]
+      }
+    },
+    {
+      "episode": "seed-43-pulse-0.5N",
+      "loss_frames_by_threshold_n": {
+        "0.03": [
+          23
+        ],
+        "0.05": [
+          6,
+          20
+        ],
+        "0.08": [
+          4,
+          19
+        ]
+      }
+    },
+    {
+      "episode": "seed-42-finger-maneuver",
+      "loss_frames_by_threshold_n": {
+        "0.03": [],
+        "0.05": [],
+        "0.08": [
+          42
+        ]
+      }
+    }
+  ]
+}

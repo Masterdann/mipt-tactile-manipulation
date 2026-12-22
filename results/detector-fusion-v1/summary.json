@@ -1,0 +1,2281 @@
+{
+  "overall": {
+    "detection": {
+      "current": {
+        "controls": 192,
+        "false_alarms": 14,
+        "false_alarm_frames": [
+          36,
+          24,
+          81,
+          19,
+          26,
+          61,
+          28,
+          30,
+          69,
+          60,
+          36,
+          33,
+          61,
+          58
+        ],
+        "disturbed": 576,
+        "first_frame": 522,
+        "timely": 540,
+        "premature": 9,
+        "late": 2,
+        "no_alarm": 25,
+        "late_frame_histogram": {
+          "1": 522,
+          "3": 18,
+          "45": 1,
+          "54": 1
+        },
+        "median_valid_latency_frames": 1.0,
+        "activations_requiring_tactile": 0
+      },
+      "retuned_speed": {
+        "controls": 192,
+        "false_alarms": 9,
+        "false_alarm_frames": [
+          36,
+          81,
+          19,
+          61,
+          31,
+          72,
+          62,
+          33,
+          61
+        ],
+        "disturbed": 576,
+        "first_frame": 452,
+        "timely": 486,
+        "premature": 3,
+        "late": 2,
+        "no_alarm": 85,
+        "late_frame_histogram": {
+          "1": 452,
+          "3": 34,
+          "5": 1,
+          "10": 1
+        },
+        "median_valid_latency_frames": 1.0,
+        "activations_requiring_tactile": 0
+      },
+      "fusion": {
+        "controls": 192,
+        "false_alarms": 11,
+        "false_alarm_frames": [
+          36,
+          24,
+          81,
+          19,
+          26,
+          61,
+          30,
+          72,
+          60,
+          33,
+          61
+        ],
+        "disturbed": 576,
+        "first_frame": 486,
+        "timely": 501,
+        "premature": 9,
+        "late": 4,
+        "no_alarm": 62,
+        "late_frame_histogram": {
+          "1": 486,
+          "3": 15,
+          "5": 1,
+          "10": 1,
+          "36": 1,
+          "54": 1
+        },
+        "median_valid_latency_frames": 1.0,
+        "activations_requiring_tactile": 56
+      }
+    },
+    "detection_by_case": {
+      "current": {
+        "lateral": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 144,
+          "timely": 162,
+          "premature": 3,
+          "late": 2,
+          "no_alarm": 25,
+          "late_frame_histogram": {
+            "1": 144,
+            "3": 18,
+            "45": 1,
+            "54": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "upward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 189,
+          "timely": 189,
+          "premature": 3,
+          "late": 0,
+          "no_alarm": 0,
+          "late_frame_histogram": {
+            "1": 189
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "outward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 189,
+          "timely": 189,
+          "premature": 3,
+          "late": 0,
+          "no_alarm": 0,
+          "late_frame_histogram": {
+            "1": 189
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        }
+      },
+      "retuned_speed": {
+        "lateral": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 72,
+          "timely": 106,
+          "premature": 1,
+          "late": 1,
+          "no_alarm": 84,
+          "late_frame_histogram": {
+            "1": 72,
+            "3": 34,
+            "10": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "upward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 189,
+          "timely": 189,
+          "premature": 1,
+          "late": 1,
+          "no_alarm": 1,
+          "late_frame_histogram": {
+            "1": 189,
+            "5": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "outward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 191,
+          "timely": 191,
+          "premature": 1,
+          "late": 0,
+          "no_alarm": 0,
+          "late_frame_histogram": {
+            "1": 191
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        }
+      },
+      "fusion": {
+        "lateral": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 109,
+          "timely": 124,
+          "premature": 3,
+          "late": 4,
+          "no_alarm": 61,
+          "late_frame_histogram": {
+            "1": 109,
+            "3": 15,
+            "5": 1,
+            "10": 1,
+            "36": 1,
+            "54": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 47
+        },
+        "upward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 188,
+          "timely": 188,
+          "premature": 3,
+          "late": 0,
+          "no_alarm": 1,
+          "late_frame_histogram": {
+            "1": 188
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 3
+        },
+        "outward": {
+          "controls": 0,
+          "false_alarms": 0,
+          "false_alarm_frames": [],
+          "disturbed": 192,
+          "first_frame": 189,
+          "timely": 189,
+          "premature": 3,
+          "late": 0,
+          "no_alarm": 0,
+          "late_frame_histogram": {
+            "1": 189
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 2
+        }
+      }
+    },
+    "outcomes": {
+      "current": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 161,
+          "recoveries": 353,
+          "joint": 151,
+          "drops": 108,
+          "losses": 289,
+          "mean_final_yaw_error_deg": 11.749795967591869
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 105,
+            "recoveries": 173,
+            "joint": 99,
+            "drops": 0,
+            "losses": 66,
+            "mean_final_yaw_error_deg": 2.8287089126148373
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 104,
+            "recoveries": 167,
+            "joint": 100,
+            "drops": 0,
+            "losses": 86,
+            "mean_final_yaw_error_deg": 3.300694471111844
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 54,
+            "recoveries": 72,
+            "joint": 48,
+            "drops": 67,
+            "losses": 103,
+            "mean_final_yaw_error_deg": 9.238189482968307
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 3,
+            "recoveries": 114,
+            "joint": 3,
+            "drops": 41,
+            "losses": 100,
+            "mean_final_yaw_error_deg": 22.710503948695457
+          }
+        }
+      },
+      "retuned_speed": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 161,
+          "recoveries": 347,
+          "joint": 142,
+          "drops": 108,
+          "losses": 285,
+          "mean_final_yaw_error_deg": 11.73146399107892
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 105,
+            "recoveries": 173,
+            "joint": 99,
+            "drops": 0,
+            "losses": 66,
+            "mean_final_yaw_error_deg": 2.828499626502724
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 104,
+            "recoveries": 161,
+            "joint": 91,
+            "drops": 0,
+            "losses": 81,
+            "mean_final_yaw_error_deg": 3.279771041019521
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 54,
+            "recoveries": 72,
+            "joint": 48,
+            "drops": 67,
+            "losses": 104,
+            "mean_final_yaw_error_deg": 9.21635671602958
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 3,
+            "recoveries": 114,
+            "joint": 3,
+            "drops": 41,
+            "losses": 100,
+            "mean_final_yaw_error_deg": 22.698264216187663
+          }
+        }
+      },
+      "fusion": {
+        "disturbed": {
+          "episodes": 576,
+          "goals": 161,
+          "recoveries": 351,
+          "joint": 149,
+          "drops": 108,
+          "losses": 288,
+          "mean_final_yaw_error_deg": 11.75504968015555
+        },
+        "by_case": {
+          "control": {
+            "episodes": 192,
+            "goals": 105,
+            "recoveries": 173,
+            "joint": 99,
+            "drops": 0,
+            "losses": 66,
+            "mean_final_yaw_error_deg": 2.83072126177253
+          },
+          "lateral": {
+            "episodes": 192,
+            "goals": 104,
+            "recoveries": 165,
+            "joint": 98,
+            "drops": 0,
+            "losses": 85,
+            "mean_final_yaw_error_deg": 3.316792042497896
+          },
+          "upward": {
+            "episodes": 192,
+            "goals": 54,
+            "recoveries": 72,
+            "joint": 48,
+            "drops": 67,
+            "losses": 103,
+            "mean_final_yaw_error_deg": 9.237853049273296
+          },
+          "outward": {
+            "episodes": 192,
+            "goals": 3,
+            "recoveries": 114,
+            "joint": 3,
+            "drops": 41,
+            "losses": 100,
+            "mean_final_yaw_error_deg": 22.710503948695457
+          }
+        }
+      }
+    },
+    "paired": {
+      "fusion_minus_current": {
+        "false_alarm_delta": {
+          "delta": -0.015625,
+          "seed_cluster_ci_95": [
+            -0.036458333333333336,
+            0.0
+          ]
+        },
+        "first_frame": {
+          "delta": -0.0625,
+          "seed_cluster_ci_95": [
+            -0.08506944444444445,
+            -0.03993055555555555
+          ]
+        },
+        "timely": {
+          "delta": -0.06770833333333333,
+          "seed_cluster_ci_95": [
+            -0.0954861111111111,
+            -0.041666666666666664
+          ]
+        },
+        "premature": {
+          "delta": 0.0,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dropped": {
+          "delta": 0.0,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "delta": -0.003472222222222222,
+          "seed_cluster_ci_95": [
+            -0.008680555555555556,
+            0.0
+          ]
+        },
+        "recovery_and_goal": {
+          "delta": -0.003472222222222222,
+          "seed_cluster_ci_95": [
+            -0.008680555555555556,
+            0.0
+          ]
+        },
+        "final_yaw_error_deg": {
+          "delta": 0.005253712563680334,
+          "seed_cluster_ci_95": [
+            -0.0059467439888669675,
+            0.020911862245535533
+          ]
+        }
+      },
+      "retuned_speed_minus_current": {
+        "false_alarm_delta": {
+          "delta": -0.026041666666666668,
+          "seed_cluster_ci_95": [
+            -0.046875,
+            -0.005208333333333333
+          ]
+        },
+        "first_frame": {
+          "delta": -0.12152777777777778,
+          "seed_cluster_ci_95": [
+            -0.15625,
+            -0.08680555555555555
+          ]
+        },
+        "timely": {
+          "delta": -0.09375,
+          "seed_cluster_ci_95": [
+            -0.1284722222222222,
+            -0.06076388888888889
+          ]
+        },
+        "premature": {
+          "delta": -0.010416666666666666,
+          "seed_cluster_ci_95": [
+            -0.026041666666666668,
+            0.0
+          ]
+        },
+        "dropped": {
+          "delta": 0.0,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "delta": -0.010416666666666666,
+          "seed_cluster_ci_95": [
+            -0.027777777777777776,
+            0.008680555555555556
+          ]
+        },
+        "recovery_and_goal": {
+          "delta": -0.015625,
+          "seed_cluster_ci_95": [
+            -0.029513888888888888,
+            -0.003472222222222222
+          ]
+        },
+        "final_yaw_error_deg": {
+          "delta": -0.018331976512948996,
+          "seed_cluster_ci_95": [
+            -0.05083927346425739,
+            0.010879354378752698
+          ]
+        }
+      },
+      "fusion_minus_retuned_speed": {
+        "false_alarm_delta": {
+          "delta": 0.010416666666666666,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.026041666666666668
+          ]
+        },
+        "first_frame": {
+          "delta": 0.059027777777777776,
+          "seed_cluster_ci_95": [
+            0.03125,
+            0.08854166666666667
+          ]
+        },
+        "timely": {
+          "delta": 0.026041666666666668,
+          "seed_cluster_ci_95": [
+            0.003472222222222222,
+            0.050347222222222224
+          ]
+        },
+        "premature": {
+          "delta": 0.010416666666666666,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.026041666666666668
+          ]
+        },
+        "dropped": {
+          "delta": 0.0,
+          "seed_cluster_ci_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovered_by_deadline": {
+          "delta": 0.006944444444444444,
+          "seed_cluster_ci_95": [
+            -0.010416666666666666,
+            0.022569444444444444
+          ]
+        },
+        "recovery_and_goal": {
+          "delta": 0.012152777777777778,
+          "seed_cluster_ci_95": [
+            0.001736111111111111,
+            0.026041666666666668
+          ]
+        },
+        "final_yaw_error_deg": {
+          "delta": 0.023585689076629328,
+          "seed_cluster_ci_95": [
+            -4.5891397531794034e-05,
+            0.051805676762634076
+          ]
+        }
+      }
+    }
+  },
+  "by_coefficient": {
+    "0.65": {
+      "detection": {
+        "current": {
+          "controls": 64,
+          "false_alarms": 7,
+          "false_alarm_frames": [
+            36,
+            24,
+            81,
+            19,
+            26,
+            61,
+            28
+          ],
+          "disturbed": 192,
+          "first_frame": 168,
+          "timely": 173,
+          "premature": 9,
+          "late": 0,
+          "no_alarm": 10,
+          "late_frame_histogram": {
+            "1": 168,
+            "3": 5
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "retuned_speed": {
+          "controls": 64,
+          "false_alarms": 4,
+          "false_alarm_frames": [
+            36,
+            81,
+            19,
+            61
+          ],
+          "disturbed": 192,
+          "first_frame": 147,
+          "timely": 159,
+          "premature": 3,
+          "late": 2,
+          "no_alarm": 28,
+          "late_frame_histogram": {
+            "1": 147,
+            "3": 12,
+            "5": 1,
+            "10": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "fusion": {
+          "controls": 64,
+          "false_alarms": 6,
+          "false_alarm_frames": [
+            36,
+            24,
+            81,
+            19,
+            26,
+            61
+          ],
+          "disturbed": 192,
+          "first_frame": 157,
+          "timely": 162,
+          "premature": 9,
+          "late": 1,
+          "no_alarm": 20,
+          "late_frame_histogram": {
+            "1": 157,
+            "3": 5,
+            "10": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 24
+        }
+      },
+      "detection_by_case": {
+        "current": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 46,
+            "timely": 51,
+            "premature": 3,
+            "late": 0,
+            "no_alarm": 10,
+            "late_frame_histogram": {
+              "1": 46,
+              "3": 5
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 61,
+            "timely": 61,
+            "premature": 3,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 61
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 61,
+            "timely": 61,
+            "premature": 3,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 61
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "retuned_speed": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 23,
+            "timely": 35,
+            "premature": 1,
+            "late": 1,
+            "no_alarm": 27,
+            "late_frame_histogram": {
+              "1": 23,
+              "3": 12,
+              "10": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 61,
+            "timely": 61,
+            "premature": 1,
+            "late": 1,
+            "no_alarm": 1,
+            "late_frame_histogram": {
+              "1": 61,
+              "5": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 63,
+            "timely": 63,
+            "premature": 1,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 63
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "fusion": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 36,
+            "timely": 41,
+            "premature": 3,
+            "late": 1,
+            "no_alarm": 19,
+            "late_frame_histogram": {
+              "1": 36,
+              "3": 5,
+              "10": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 17
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 60,
+            "timely": 60,
+            "premature": 3,
+            "late": 0,
+            "no_alarm": 1,
+            "late_frame_histogram": {
+              "1": 60
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 3
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 61,
+            "timely": 61,
+            "premature": 3,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 61
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 2
+          }
+        }
+      },
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 50,
+            "recoveries": 102,
+            "joint": 48,
+            "drops": 51,
+            "losses": 106,
+            "mean_final_yaw_error_deg": 9.978949059583458
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 32,
+              "recoveries": 57,
+              "joint": 31,
+              "drops": 0,
+              "losses": 19,
+              "mean_final_yaw_error_deg": 2.8734377749212054
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 33,
+              "recoveries": 53,
+              "joint": 31,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.317897108597186
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 22,
+              "joint": 15,
+              "drops": 28,
+              "losses": 39,
+              "mean_final_yaw_error_deg": 5.5310555256954395
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 2,
+              "recoveries": 27,
+              "joint": 2,
+              "drops": 23,
+              "losses": 39,
+              "mean_final_yaw_error_deg": 21.08789454445775
+            }
+          }
+        },
+        "retuned_speed": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 50,
+            "recoveries": 104,
+            "joint": 48,
+            "drops": 51,
+            "losses": 104,
+            "mean_final_yaw_error_deg": 9.932058227527909
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 32,
+              "recoveries": 57,
+              "joint": 31,
+              "drops": 0,
+              "losses": 18,
+              "mean_final_yaw_error_deg": 2.8666316457559295
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 33,
+              "recoveries": 55,
+              "joint": 31,
+              "drops": 0,
+              "losses": 25,
+              "mean_final_yaw_error_deg": 3.2794421107701117
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 22,
+              "joint": 15,
+              "drops": 28,
+              "losses": 40,
+              "mean_final_yaw_error_deg": 5.465557224879256
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 2,
+              "recoveries": 27,
+              "joint": 2,
+              "drops": 23,
+              "losses": 39,
+              "mean_final_yaw_error_deg": 21.05117534693436
+            }
+          }
+        },
+        "fusion": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 50,
+            "recoveries": 102,
+            "joint": 48,
+            "drops": 51,
+            "losses": 106,
+            "mean_final_yaw_error_deg": 9.981097049764099
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 32,
+              "recoveries": 57,
+              "joint": 31,
+              "drops": 0,
+              "losses": 19,
+              "mean_final_yaw_error_deg": 2.8739232333872975
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 33,
+              "recoveries": 53,
+              "joint": 31,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.32535038022414
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 15,
+              "recoveries": 22,
+              "joint": 15,
+              "drops": 28,
+              "losses": 39,
+              "mean_final_yaw_error_deg": 5.530046224610406
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 2,
+              "recoveries": 27,
+              "joint": 2,
+              "drops": 23,
+              "losses": 39,
+              "mean_final_yaw_error_deg": 21.08789454445775
+            }
+          }
+        }
+      },
+      "paired": {
+        "fusion_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.015625,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.057291666666666664,
+            "seed_cluster_ci_95": [
+              -0.09375,
+              -0.026041666666666668
+            ]
+          },
+          "timely": {
+            "delta": -0.057291666666666664,
+            "seed_cluster_ci_95": [
+              -0.09375,
+              -0.026041666666666668
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.002147990180640491,
+            "seed_cluster_ci_95": [
+              -0.011391681504986453,
+              0.02044098076129486
+            ]
+          }
+        },
+        "retuned_speed_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.046875,
+            "seed_cluster_ci_95": [
+              -0.109375,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.109375,
+            "seed_cluster_ci_95": [
+              -0.16145833333333334,
+              -0.057291666666666664
+            ]
+          },
+          "timely": {
+            "delta": -0.07291666666666667,
+            "seed_cluster_ci_95": [
+              -0.13020833333333334,
+              -0.015625
+            ]
+          },
+          "premature": {
+            "delta": -0.03125,
+            "seed_cluster_ci_95": [
+              -0.078125,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.010416666666666666,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.026041666666666668
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.04689083205554893,
+            "seed_cluster_ci_95": [
+              -0.12355698263728193,
+              0.015436164906618326
+            ]
+          }
+        },
+        "fusion_minus_retuned_speed": {
+          "false_alarm_delta": {
+            "delta": 0.03125,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.078125
+            ]
+          },
+          "first_frame": {
+            "delta": 0.052083333333333336,
+            "seed_cluster_ci_95": [
+              0.005208333333333333,
+              0.09895833333333333
+            ]
+          },
+          "timely": {
+            "delta": 0.015625,
+            "seed_cluster_ci_95": [
+              -0.03125,
+              0.057291666666666664
+            ]
+          },
+          "premature": {
+            "delta": 0.03125,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.078125
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": -0.010416666666666666,
+            "seed_cluster_ci_95": [
+              -0.026041666666666668,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.04903882223618942,
+            "seed_cluster_ci_95": [
+              -0.009619766299995395,
+              0.12486177146572022
+            ]
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 768,
+        "same_alarm_pairs": 690,
+        "replays": 3,
+        "archived_replays": 0,
+        "trials": 768,
+        "frames": 66048
+      }
+    },
+    "1.00": {
+      "detection": {
+        "current": {
+          "controls": 64,
+          "false_alarms": 4,
+          "false_alarm_frames": [
+            30,
+            69,
+            60,
+            36
+          ],
+          "disturbed": 192,
+          "first_frame": 175,
+          "timely": 181,
+          "premature": 0,
+          "late": 2,
+          "no_alarm": 9,
+          "late_frame_histogram": {
+            "1": 175,
+            "3": 6,
+            "45": 1,
+            "54": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "retuned_speed": {
+          "controls": 64,
+          "false_alarms": 3,
+          "false_alarm_frames": [
+            31,
+            72,
+            62
+          ],
+          "disturbed": 192,
+          "first_frame": 149,
+          "timely": 160,
+          "premature": 0,
+          "late": 0,
+          "no_alarm": 32,
+          "late_frame_histogram": {
+            "1": 149,
+            "3": 11
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "fusion": {
+          "controls": 64,
+          "false_alarms": 3,
+          "false_alarm_frames": [
+            30,
+            72,
+            60
+          ],
+          "disturbed": 192,
+          "first_frame": 163,
+          "timely": 168,
+          "premature": 0,
+          "late": 2,
+          "no_alarm": 22,
+          "late_frame_histogram": {
+            "1": 163,
+            "3": 5,
+            "5": 1,
+            "54": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 21
+        }
+      },
+      "detection_by_case": {
+        "current": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 47,
+            "timely": 53,
+            "premature": 0,
+            "late": 2,
+            "no_alarm": 9,
+            "late_frame_histogram": {
+              "1": 47,
+              "3": 6,
+              "45": 1,
+              "54": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "retuned_speed": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 21,
+            "timely": 32,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 32,
+            "late_frame_histogram": {
+              "1": 21,
+              "3": 11
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "fusion": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 35,
+            "timely": 40,
+            "premature": 0,
+            "late": 2,
+            "no_alarm": 22,
+            "late_frame_histogram": {
+              "1": 35,
+              "3": 5,
+              "5": 1,
+              "54": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 19
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        }
+      },
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 56,
+            "recoveries": 129,
+            "joint": 53,
+            "drops": 29,
+            "losses": 96,
+            "mean_final_yaw_error_deg": 11.941709264921762
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 37,
+              "recoveries": 60,
+              "joint": 36,
+              "drops": 0,
+              "losses": 25,
+              "mean_final_yaw_error_deg": 2.7038497890460276
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 58,
+              "joint": 36,
+              "drops": 0,
+              "losses": 31,
+              "mean_final_yaw_error_deg": 3.2480146671792847
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 19,
+              "recoveries": 25,
+              "joint": 16,
+              "drops": 20,
+              "losses": 34,
+              "mean_final_yaw_error_deg": 8.325306929618245
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 1,
+              "recoveries": 46,
+              "joint": 1,
+              "drops": 9,
+              "losses": 31,
+              "mean_final_yaw_error_deg": 24.251806197967756
+            }
+          }
+        },
+        "retuned_speed": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 56,
+            "recoveries": 125,
+            "joint": 49,
+            "drops": 29,
+            "losses": 94,
+            "mean_final_yaw_error_deg": 11.940416471867307
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 37,
+              "recoveries": 60,
+              "joint": 36,
+              "drops": 0,
+              "losses": 26,
+              "mean_final_yaw_error_deg": 2.7054627572886893
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 54,
+              "joint": 32,
+              "drops": 0,
+              "losses": 29,
+              "mean_final_yaw_error_deg": 3.244136288015922
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 19,
+              "recoveries": 25,
+              "joint": 16,
+              "drops": 20,
+              "losses": 34,
+              "mean_final_yaw_error_deg": 8.325306929618245
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 1,
+              "recoveries": 46,
+              "joint": 1,
+              "drops": 9,
+              "losses": 31,
+              "mean_final_yaw_error_deg": 24.251806197967756
+            }
+          }
+        },
+        "fusion": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 56,
+            "recoveries": 129,
+            "joint": 53,
+            "drops": 29,
+            "losses": 93,
+            "mean_final_yaw_error_deg": 11.951464235145778
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 37,
+              "recoveries": 60,
+              "joint": 36,
+              "drops": 0,
+              "losses": 25,
+              "mean_final_yaw_error_deg": 2.704836075466742
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 58,
+              "joint": 36,
+              "drops": 0,
+              "losses": 28,
+              "mean_final_yaw_error_deg": 3.277279577851338
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 19,
+              "recoveries": 25,
+              "joint": 16,
+              "drops": 20,
+              "losses": 34,
+              "mean_final_yaw_error_deg": 8.325306929618245
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 1,
+              "recoveries": 46,
+              "joint": 1,
+              "drops": 9,
+              "losses": 31,
+              "mean_final_yaw_error_deg": 24.251806197967756
+            }
+          }
+        }
+      },
+      "paired": {
+        "fusion_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.015625,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.0625,
+            "seed_cluster_ci_95": [
+              -0.09375,
+              -0.03125
+            ]
+          },
+          "timely": {
+            "delta": -0.06770833333333333,
+            "seed_cluster_ci_95": [
+              -0.10416666666666667,
+              -0.036458333333333336
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.00975497022401776,
+            "seed_cluster_ci_95": [
+              -0.008346533055057554,
+              0.0377529574191321
+            ]
+          }
+        },
+        "retuned_speed_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.015625,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.13541666666666666,
+            "seed_cluster_ci_95": [
+              -0.17708333333333334,
+              -0.09375
+            ]
+          },
+          "timely": {
+            "delta": -0.109375,
+            "seed_cluster_ci_95": [
+              -0.14583333333333334,
+              -0.07291666666666667
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": -0.020833333333333332,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": -0.020833333333333332,
+            "seed_cluster_ci_95": [
+              -0.041666666666666664,
+              -0.005208333333333333
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.0012927930544542516,
+            "seed_cluster_ci_95": [
+              -0.031066056117893235,
+              0.03166057250242566
+            ]
+          }
+        },
+        "fusion_minus_retuned_speed": {
+          "false_alarm_delta": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": 0.07291666666666667,
+            "seed_cluster_ci_95": [
+              0.041666666666666664,
+              0.109375
+            ]
+          },
+          "timely": {
+            "delta": 0.041666666666666664,
+            "seed_cluster_ci_95": [
+              0.015625,
+              0.07291666666666667
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.020833333333333332,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.046875
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.020833333333333332,
+            "seed_cluster_ci_95": [
+              0.005208333333333333,
+              0.041666666666666664
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.011047763278472011,
+            "seed_cluster_ci_95": [
+              -0.008657393754587706,
+              0.03231237406681676
+            ]
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 768,
+        "same_alarm_pairs": 689,
+        "replays": 3,
+        "archived_replays": 1,
+        "trials": 768,
+        "frames": 66048
+      }
+    },
+    "1.35": {
+      "detection": {
+        "current": {
+          "controls": 64,
+          "false_alarms": 3,
+          "false_alarm_frames": [
+            33,
+            61,
+            58
+          ],
+          "disturbed": 192,
+          "first_frame": 179,
+          "timely": 186,
+          "premature": 0,
+          "late": 0,
+          "no_alarm": 6,
+          "late_frame_histogram": {
+            "1": 179,
+            "3": 7
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "retuned_speed": {
+          "controls": 64,
+          "false_alarms": 2,
+          "false_alarm_frames": [
+            33,
+            61
+          ],
+          "disturbed": 192,
+          "first_frame": 156,
+          "timely": 167,
+          "premature": 0,
+          "late": 0,
+          "no_alarm": 25,
+          "late_frame_histogram": {
+            "1": 156,
+            "3": 11
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 0
+        },
+        "fusion": {
+          "controls": 64,
+          "false_alarms": 2,
+          "false_alarm_frames": [
+            33,
+            61
+          ],
+          "disturbed": 192,
+          "first_frame": 166,
+          "timely": 171,
+          "premature": 0,
+          "late": 1,
+          "no_alarm": 20,
+          "late_frame_histogram": {
+            "1": 166,
+            "3": 5,
+            "36": 1
+          },
+          "median_valid_latency_frames": 1.0,
+          "activations_requiring_tactile": 11
+        }
+      },
+      "detection_by_case": {
+        "current": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 51,
+            "timely": 58,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 6,
+            "late_frame_histogram": {
+              "1": 51,
+              "3": 7
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "retuned_speed": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 28,
+            "timely": 39,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 25,
+            "late_frame_histogram": {
+              "1": 28,
+              "3": 11
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        },
+        "fusion": {
+          "lateral": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 38,
+            "timely": 43,
+            "premature": 0,
+            "late": 1,
+            "no_alarm": 20,
+            "late_frame_histogram": {
+              "1": 38,
+              "3": 5,
+              "36": 1
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 11
+          },
+          "upward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          },
+          "outward": {
+            "controls": 0,
+            "false_alarms": 0,
+            "false_alarm_frames": [],
+            "disturbed": 64,
+            "first_frame": 64,
+            "timely": 64,
+            "premature": 0,
+            "late": 0,
+            "no_alarm": 0,
+            "late_frame_histogram": {
+              "1": 64
+            },
+            "median_valid_latency_frames": 1.0,
+            "activations_requiring_tactile": 0
+          }
+        }
+      },
+      "outcomes": {
+        "current": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 55,
+            "recoveries": 122,
+            "joint": 50,
+            "drops": 28,
+            "losses": 87,
+            "mean_final_yaw_error_deg": 13.328729578270385
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 56,
+              "joint": 32,
+              "drops": 0,
+              "losses": 22,
+              "mean_final_yaw_error_deg": 2.9088391738772796
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 35,
+              "recoveries": 56,
+              "joint": 33,
+              "drops": 0,
+              "losses": 27,
+              "mean_final_yaw_error_deg": 3.3361716375590604
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 20,
+              "recoveries": 25,
+              "joint": 17,
+              "drops": 19,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 13.858205993591238
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 41,
+              "joint": 0,
+              "drops": 9,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 22.791811103660862
+            }
+          }
+        },
+        "retuned_speed": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 55,
+            "recoveries": 118,
+            "joint": 45,
+            "drops": 28,
+            "losses": 87,
+            "mean_final_yaw_error_deg": 13.321917273841544
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 56,
+              "joint": 32,
+              "drops": 0,
+              "losses": 22,
+              "mean_final_yaw_error_deg": 2.9134044764635516
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 35,
+              "recoveries": 52,
+              "joint": 28,
+              "drops": 0,
+              "losses": 27,
+              "mean_final_yaw_error_deg": 3.315734724272529
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 20,
+              "recoveries": 25,
+              "joint": 17,
+              "drops": 19,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 13.858205993591238
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 41,
+              "joint": 0,
+              "drops": 9,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 22.791811103660862
+            }
+          }
+        },
+        "fusion": {
+          "disturbed": {
+            "episodes": 192,
+            "goals": 55,
+            "recoveries": 120,
+            "joint": 48,
+            "drops": 28,
+            "losses": 89,
+            "mean_final_yaw_error_deg": 13.332587755556771
+          },
+          "by_case": {
+            "control": {
+              "episodes": 64,
+              "goals": 36,
+              "recoveries": 56,
+              "joint": 32,
+              "drops": 0,
+              "losses": 22,
+              "mean_final_yaw_error_deg": 2.9134044764635516
+            },
+            "lateral": {
+              "episodes": 64,
+              "goals": 35,
+              "recoveries": 54,
+              "joint": 31,
+              "drops": 0,
+              "losses": 29,
+              "mean_final_yaw_error_deg": 3.3477461694182087
+            },
+            "upward": {
+              "episodes": 64,
+              "goals": 20,
+              "recoveries": 25,
+              "joint": 17,
+              "drops": 19,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 13.858205993591238
+            },
+            "outward": {
+              "episodes": 64,
+              "goals": 0,
+              "recoveries": 41,
+              "joint": 0,
+              "drops": 9,
+              "losses": 30,
+              "mean_final_yaw_error_deg": 22.791811103660862
+            }
+          }
+        }
+      },
+      "paired": {
+        "fusion_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.015625,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.06770833333333333,
+            "seed_cluster_ci_95": [
+              -0.10416666666666667,
+              -0.036458333333333336
+            ]
+          },
+          "timely": {
+            "delta": -0.078125,
+            "seed_cluster_ci_95": [
+              -0.11458333333333333,
+              -0.046875
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": -0.010416666666666666,
+            "seed_cluster_ci_95": [
+              -0.026041666666666668,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": -0.010416666666666666,
+            "seed_cluster_ci_95": [
+              -0.026041666666666668,
+              0.0
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.0038581772863827504,
+            "seed_cluster_ci_95": [
+              -0.008651240126102681,
+              0.017833654144790777
+            ]
+          }
+        },
+        "retuned_speed_minus_current": {
+          "false_alarm_delta": {
+            "delta": -0.015625,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": -0.11979166666666667,
+            "seed_cluster_ci_95": [
+              -0.16145833333333334,
+              -0.078125
+            ]
+          },
+          "timely": {
+            "delta": -0.09895833333333333,
+            "seed_cluster_ci_95": [
+              -0.13541666666666666,
+              -0.0625
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": -0.020833333333333332,
+            "seed_cluster_ci_95": [
+              -0.046875,
+              0.0
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": -0.026041666666666668,
+            "seed_cluster_ci_95": [
+              -0.052083333333333336,
+              -0.005208333333333333
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": -0.006812304428843803,
+            "seed_cluster_ci_95": [
+              -0.03100866253058234,
+              0.016592573321886
+            ]
+          }
+        },
+        "fusion_minus_retuned_speed": {
+          "false_alarm_delta": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "first_frame": {
+            "delta": 0.052083333333333336,
+            "seed_cluster_ci_95": [
+              0.026041666666666668,
+              0.08333333333333333
+            ]
+          },
+          "timely": {
+            "delta": 0.020833333333333332,
+            "seed_cluster_ci_95": [
+              0.005208333333333333,
+              0.041666666666666664
+            ]
+          },
+          "premature": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped": {
+            "delta": 0.0,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovered_by_deadline": {
+            "delta": 0.010416666666666666,
+            "seed_cluster_ci_95": [
+              -0.010416666666666666,
+              0.03125
+            ]
+          },
+          "recovery_and_goal": {
+            "delta": 0.015625,
+            "seed_cluster_ci_95": [
+              0.0,
+              0.036458333333333336
+            ]
+          },
+          "final_yaw_error_deg": {
+            "delta": 0.010670481715226554,
+            "seed_cluster_ci_95": [
+              -0.007243373595456215,
+              0.030890728898627515
+            ]
+          }
+        }
+      },
+      "audit": {
+        "paired_prefixes": 768,
+        "same_alarm_pairs": 705,
+        "replays": 3,
+        "archived_replays": 0,
+        "trials": 768,
+        "frames": 66048
+      }
+    }
+  },
+  "elapsed_seconds": 164.6897430419922
+}

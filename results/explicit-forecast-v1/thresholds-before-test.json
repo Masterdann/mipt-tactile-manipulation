@@ -1,0 +1,1934 @@
+{
+  "thresholds": {
+    "persistence": null,
+    "forecast": 0.5895529973506928
+  },
+  "calibration": {
+    "persistence": {
+      "threshold": null,
+      "true_alarms": 0,
+      "false_alarms": 0,
+      "alarms": 0,
+      "episodes_with_an_eligible_target": 64,
+      "episodes": 128,
+      "alarms_at_or_before_pulse_start": 0,
+      "median_lead_frames_for_true_alarms": null,
+      "eligible_frames": 7808,
+      "positive_frames": 346,
+      "average_precision": 0.042266942632047264,
+      "threshold_search": [
+        {
+          "threshold": -3.9258693649406533,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -2.443801434238462,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -2.4123589715980462,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -2.340875577890808,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -2.1732820304338,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -2.060571180981917,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9811893953995805,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9753829051346998,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9740303745766907,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9703433670843356,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9656768560463542,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9622074496006883,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9551672302706413,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9431732156389747,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.929818984819392,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.9130509288619744,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.8695061083589042,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.8011845648803244,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.7109717504585924,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.6041356737756494,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.493047083275951,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.3899849778882558,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.2958667647592745,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.21346360402623,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.1312756754068183,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -1.0535725314226494,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.9834529345652433,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.9325039461287307,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.8828046135208851,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.8340445011484281,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.7920085488139962,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.7469359463561789,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.7202979637732085,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.6936258138094055,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.6573766971758594,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.6073146625968849,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.5636516862048094,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.5215487918686408,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.4963475964540528,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.46328143917759923,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.43259378463115283,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.4064351345099397,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.38026743452459444,
+          "true_alarms": 13,
+          "false_alarms": 115,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 124,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.35618871856959616,
+          "true_alarms": 14,
+          "false_alarms": 114,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 124,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.3398146259205114,
+          "true_alarms": 16,
+          "false_alarms": 112,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 124,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": -0.3306463604849789,
+          "true_alarms": 17,
+          "false_alarms": 111,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.31506444631503816,
+          "true_alarms": 17,
+          "false_alarms": 111,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.2980890012373987,
+          "true_alarms": 17,
+          "false_alarms": 111,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.2829498986960855,
+          "true_alarms": 18,
+          "false_alarms": 109,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.27198364975277795,
+          "true_alarms": 18,
+          "false_alarms": 109,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.263573079178,
+          "true_alarms": 18,
+          "false_alarms": 109,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 2.5
+        },
+        {
+          "threshold": -0.24868702069446597,
+          "true_alarms": 19,
+          "false_alarms": 108,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.2393625019773318,
+          "true_alarms": 25,
+          "false_alarms": 102,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.2211961640950406,
+          "true_alarms": 24,
+          "false_alarms": 103,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 112,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.20996659547434418,
+          "true_alarms": 24,
+          "false_alarms": 103,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 112,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.18941044691144499,
+          "true_alarms": 24,
+          "false_alarms": 103,
+          "alarms": 127,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 112,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.17474911461985965,
+          "true_alarms": 24,
+          "false_alarms": 101,
+          "alarms": 125,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 108,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.1621405656471214,
+          "true_alarms": 24,
+          "false_alarms": 101,
+          "alarms": 125,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 108,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.1560419221363566,
+          "true_alarms": 24,
+          "false_alarms": 100,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.14851106844618878,
+          "true_alarms": 23,
+          "false_alarms": 100,
+          "alarms": 123,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.14383362518243958,
+          "true_alarms": 24,
+          "false_alarms": 99,
+          "alarms": 123,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.13876097804478052,
+          "true_alarms": 24,
+          "false_alarms": 99,
+          "alarms": 123,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 2.5
+        },
+        {
+          "threshold": -0.1332108269250864,
+          "true_alarms": 24,
+          "false_alarms": 99,
+          "alarms": 123,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 2.5
+        },
+        {
+          "threshold": -0.1288788787841486,
+          "true_alarms": 25,
+          "false_alarms": 95,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.12375494249941675,
+          "true_alarms": 25,
+          "false_alarms": 95,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.12031360707419694,
+          "true_alarms": 21,
+          "false_alarms": 99,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.11642653454392239,
+          "true_alarms": 21,
+          "false_alarms": 98,
+          "alarms": 119,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.11192151531732504,
+          "true_alarms": 22,
+          "false_alarms": 95,
+          "alarms": 117,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 92,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.10628731263271103,
+          "true_alarms": 25,
+          "false_alarms": 91,
+          "alarms": 116,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 88,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.09966330541405867,
+          "true_alarms": 24,
+          "false_alarms": 90,
+          "alarms": 114,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 84,
+          "median_lead_frames_for_true_alarms": 2.5
+        },
+        {
+          "threshold": -0.09259695096864093,
+          "true_alarms": 16,
+          "false_alarms": 98,
+          "alarms": 114,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.0849492564820449,
+          "true_alarms": 14,
+          "false_alarms": 98,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 76,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.0752358768408557,
+          "true_alarms": 14,
+          "false_alarms": 98,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 76,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.06785781624423094,
+          "true_alarms": 17,
+          "false_alarms": 94,
+          "alarms": 111,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 72,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.05939202211115381,
+          "true_alarms": 15,
+          "false_alarms": 95,
+          "alarms": 110,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 68,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": -0.05443079361571396,
+          "true_alarms": 14,
+          "false_alarms": 96,
+          "alarms": 110,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 2.5
+        },
+        {
+          "threshold": -0.04846401629184877,
+          "true_alarms": 12,
+          "false_alarms": 98,
+          "alarms": 110,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.04187090888566276,
+          "true_alarms": 13,
+          "false_alarms": 96,
+          "alarms": 109,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.02909455331397845,
+          "true_alarms": 12,
+          "false_alarms": 93,
+          "alarms": 105,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 60,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.018292418593993182,
+          "true_alarms": 13,
+          "false_alarms": 90,
+          "alarms": 103,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 56,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.011156699816028112,
+          "true_alarms": 13,
+          "false_alarms": 90,
+          "alarms": 103,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 56,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": -0.0026400230619238125,
+          "true_alarms": 11,
+          "false_alarms": 92,
+          "alarms": 103,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 52,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": 0.005009529900431221,
+          "true_alarms": 10,
+          "false_alarms": 90,
+          "alarms": 100,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 48,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": 0.01655846746320508,
+          "true_alarms": 10,
+          "false_alarms": 90,
+          "alarms": 100,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 48,
+          "median_lead_frames_for_true_alarms": 2.0
+        },
+        {
+          "threshold": 0.03980456119720889,
+          "true_alarms": 6,
+          "false_alarms": 93,
+          "alarms": 99,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 44,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.05,
+          "true_alarms": 6,
+          "false_alarms": 93,
+          "alarms": 99,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 44,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": null,
+          "true_alarms": 0,
+          "false_alarms": 0,
+          "alarms": 0,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 0,
+          "median_lead_frames_for_true_alarms": null
+        }
+      ]
+    },
+    "forecast": {
+      "threshold": 0.5895529973506928,
+      "true_alarms": 10,
+      "false_alarms": 16,
+      "alarms": 26,
+      "episodes_with_an_eligible_target": 64,
+      "episodes": 128,
+      "alarms_at_or_before_pulse_start": 4,
+      "median_lead_frames_for_true_alarms": 3.0,
+      "eligible_frames": 7808,
+      "positive_frames": 346,
+      "average_precision": 0.12613960291651602,
+      "threshold_search": [
+        {
+          "threshold": 0.019322765991091728,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.022152824588119985,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.025440140068531035,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.030242145732045173,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.0339421121776104,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.037984204664826396,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.04132162287831306,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.044956393726170066,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.049416524022817626,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.054451161958277226,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.05955947078764439,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.06562132038176059,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.07152337759733199,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.08094294913113118,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.09089846134185792,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.09888238497078419,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.10888346284627914,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.11764889776706695,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.12429428100585938,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.12990719631314276,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.13701030015945437,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.14234954848885537,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.14739393770694734,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.15184343904256822,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.1590359216928482,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.16472310572862625,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.16888649970293046,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.17425763607025146,
+          "true_alarms": 12,
+          "false_alarms": 116,
+          "alarms": 128,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 128,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.18017685592174532,
+          "true_alarms": 12,
+          "false_alarms": 114,
+          "alarms": 126,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 124,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.18548373386263842,
+          "true_alarms": 13,
+          "false_alarms": 111,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.19175681322813032,
+          "true_alarms": 14,
+          "false_alarms": 110,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.1970177498459816,
+          "true_alarms": 13,
+          "false_alarms": 111,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.20107163906097414,
+          "true_alarms": 13,
+          "false_alarms": 111,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.20621711775660514,
+          "true_alarms": 13,
+          "false_alarms": 111,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.21047891318798065,
+          "true_alarms": 13,
+          "false_alarms": 111,
+          "alarms": 124,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 120,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.21387985497713088,
+          "true_alarms": 9,
+          "false_alarms": 112,
+          "alarms": 121,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.2183265733718872,
+          "true_alarms": 9,
+          "false_alarms": 112,
+          "alarms": 121,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.222314515709877,
+          "true_alarms": 9,
+          "false_alarms": 111,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.226317081451416,
+          "true_alarms": 9,
+          "false_alarms": 111,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.22993565693497658,
+          "true_alarms": 9,
+          "false_alarms": 111,
+          "alarms": 120,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 116,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.23333311378955846,
+          "true_alarms": 9,
+          "false_alarms": 104,
+          "alarms": 113,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.2371571196615696,
+          "true_alarms": 9,
+          "false_alarms": 104,
+          "alarms": 113,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.24060420900583268,
+          "true_alarms": 9,
+          "false_alarms": 104,
+          "alarms": 113,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.24421057373285293,
+          "true_alarms": 9,
+          "false_alarms": 104,
+          "alarms": 113,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 104,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.24689717829227448,
+          "true_alarms": 10,
+          "false_alarms": 103,
+          "alarms": 113,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2502248078584671,
+          "true_alarms": 10,
+          "false_alarms": 102,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.25371404469013215,
+          "true_alarms": 10,
+          "false_alarms": 102,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2572585788369179,
+          "true_alarms": 11,
+          "false_alarms": 101,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 100,
+          "median_lead_frames_for_true_alarms": 4.0
+        },
+        {
+          "threshold": 0.2607311332225799,
+          "true_alarms": 12,
+          "false_alarms": 100,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2643493843078613,
+          "true_alarms": 12,
+          "false_alarms": 100,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.26751768589019775,
+          "true_alarms": 12,
+          "false_alarms": 100,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.27078441083431243,
+          "true_alarms": 12,
+          "false_alarms": 100,
+          "alarms": 112,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2738255870342255,
+          "true_alarms": 12,
+          "false_alarms": 99,
+          "alarms": 111,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2762054353952408,
+          "true_alarms": 12,
+          "false_alarms": 99,
+          "alarms": 111,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2788648360967636,
+          "true_alarms": 12,
+          "false_alarms": 99,
+          "alarms": 111,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2819119095802307,
+          "true_alarms": 12,
+          "false_alarms": 97,
+          "alarms": 109,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.28485084772109986,
+          "true_alarms": 12,
+          "false_alarms": 97,
+          "alarms": 109,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2868623298406601,
+          "true_alarms": 12,
+          "false_alarms": 96,
+          "alarms": 108,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2904015111923217,
+          "true_alarms": 12,
+          "false_alarms": 96,
+          "alarms": 108,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2938431805372238,
+          "true_alarms": 12,
+          "false_alarms": 94,
+          "alarms": 106,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.2977498292922973,
+          "true_alarms": 12,
+          "false_alarms": 94,
+          "alarms": 106,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 96,
+          "median_lead_frames_for_true_alarms": 3.5
+        },
+        {
+          "threshold": 0.30132384210824964,
+          "true_alarms": 14,
+          "false_alarms": 89,
+          "alarms": 103,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 92,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3046538257598877,
+          "true_alarms": 14,
+          "false_alarms": 89,
+          "alarms": 103,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 92,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3083134815096855,
+          "true_alarms": 14,
+          "false_alarms": 85,
+          "alarms": 99,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 88,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3122153079509735,
+          "true_alarms": 14,
+          "false_alarms": 81,
+          "alarms": 95,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 84,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.31596729457378386,
+          "true_alarms": 13,
+          "false_alarms": 80,
+          "alarms": 93,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 84,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.31954966366291043,
+          "true_alarms": 13,
+          "false_alarms": 80,
+          "alarms": 93,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 84,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.32382912397384644,
+          "true_alarms": 13,
+          "false_alarms": 78,
+          "alarms": 91,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3293408048152924,
+          "true_alarms": 13,
+          "false_alarms": 78,
+          "alarms": 91,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.33211831301450734,
+          "true_alarms": 13,
+          "false_alarms": 78,
+          "alarms": 91,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3367840349674225,
+          "true_alarms": 13,
+          "false_alarms": 77,
+          "alarms": 90,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3403422892093658,
+          "true_alarms": 13,
+          "false_alarms": 77,
+          "alarms": 90,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3444877231121063,
+          "true_alarms": 13,
+          "false_alarms": 77,
+          "alarms": 90,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 80,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3499186459183693,
+          "true_alarms": 13,
+          "false_alarms": 71,
+          "alarms": 84,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 72,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3570071536302567,
+          "true_alarms": 13,
+          "false_alarms": 71,
+          "alarms": 84,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 72,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3630123436450958,
+          "true_alarms": 13,
+          "false_alarms": 68,
+          "alarms": 81,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 68,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3690231382846832,
+          "true_alarms": 13,
+          "false_alarms": 65,
+          "alarms": 78,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 68,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3763373443484307,
+          "true_alarms": 13,
+          "false_alarms": 61,
+          "alarms": 74,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3838365054130554,
+          "true_alarms": 13,
+          "false_alarms": 61,
+          "alarms": 74,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.38900016814470295,
+          "true_alarms": 13,
+          "false_alarms": 60,
+          "alarms": 73,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 64,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.3942843019962311,
+          "true_alarms": 15,
+          "false_alarms": 56,
+          "alarms": 71,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 56,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.40088075757026675,
+          "true_alarms": 15,
+          "false_alarms": 55,
+          "alarms": 70,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 56,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.40770620048046113,
+          "true_alarms": 16,
+          "false_alarms": 51,
+          "alarms": 67,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 52,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4141425707936287,
+          "true_alarms": 16,
+          "false_alarms": 48,
+          "alarms": 64,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 48,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.42009964227676394,
+          "true_alarms": 15,
+          "false_alarms": 48,
+          "alarms": 63,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 48,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4259995400905609,
+          "true_alarms": 15,
+          "false_alarms": 47,
+          "alarms": 62,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 48,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4311099946498871,
+          "true_alarms": 16,
+          "false_alarms": 44,
+          "alarms": 60,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 44,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4368979299068451,
+          "true_alarms": 16,
+          "false_alarms": 44,
+          "alarms": 60,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 44,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.44546762108802795,
+          "true_alarms": 11,
+          "false_alarms": 45,
+          "alarms": 56,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 40,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.45518550962209703,
+          "true_alarms": 11,
+          "false_alarms": 42,
+          "alarms": 53,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 36,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4655118554830551,
+          "true_alarms": 8,
+          "false_alarms": 43,
+          "alarms": 51,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 32,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.48111528337001797,
+          "true_alarms": 9,
+          "false_alarms": 40,
+          "alarms": 49,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 28,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.4954407799243927,
+          "true_alarms": 8,
+          "false_alarms": 37,
+          "alarms": 45,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 24,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5086462199687959,
+          "true_alarms": 9,
+          "false_alarms": 34,
+          "alarms": 43,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 20,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5282795000076296,
+          "true_alarms": 10,
+          "false_alarms": 30,
+          "alarms": 40,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 16,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5448148250579834,
+          "true_alarms": 10,
+          "false_alarms": 30,
+          "alarms": 40,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 16,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5583018660545349,
+          "true_alarms": 10,
+          "false_alarms": 23,
+          "alarms": 33,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 8,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5746328634023666,
+          "true_alarms": 10,
+          "false_alarms": 20,
+          "alarms": 30,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 4,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.5895529973506928,
+          "true_alarms": 10,
+          "false_alarms": 16,
+          "alarms": 26,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 4,
+          "median_lead_frames_for_true_alarms": 3.0
+        },
+        {
+          "threshold": 0.6541130471229556,
+          "true_alarms": 9,
+          "false_alarms": 9,
+          "alarms": 18,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 0,
+          "median_lead_frames_for_true_alarms": 4.0
+        },
+        {
+          "threshold": 0.8092873692512512,
+          "true_alarms": 1,
+          "false_alarms": 0,
+          "alarms": 1,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 0,
+          "median_lead_frames_for_true_alarms": 4.0
+        },
+        {
+          "threshold": null,
+          "true_alarms": 0,
+          "false_alarms": 0,
+          "alarms": 0,
+          "episodes_with_an_eligible_target": 64,
+          "episodes": 128,
+          "alarms_at_or_before_pulse_start": 0,
+          "median_lead_frames_for_true_alarms": null
+        }
+      ]
+    }
+  },
+  "audit": {
+    "exact_replays": 1,
+    "prefixes_through_first_intervention": 0,
+    "reset_state_checks": 128,
+    "recorded_frames": 11008
+  }
+}

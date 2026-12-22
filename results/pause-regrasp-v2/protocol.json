@@ -1,0 +1,135 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "evaluation_seeds": [
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687
+  ],
+  "development_seeds": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611
+  ],
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "cases": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "pulse_start_action_range": [
+    22,
+    30
+  ],
+  "steps": 85,
+  "target_palm_relative_yaw_deg": 5.0,
+  "risk_frames": 2,
+  "risk_speed_weak_m_s": 0.035,
+  "risk_speed_high_m_s": 0.09,
+  "pause_min_steps": 3,
+  "pause_timeout_steps": 10,
+  "regrasp_max_per_joint": 0.18,
+  "regrasp_increment_per_step": 0.045,
+  "resume_blend_steps": 4,
+  "methods": [
+    "baseline",
+    "feedback",
+    "pause",
+    "regrasp"
+  ],
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "gymnasium-robotics": "1.4.2"
+  }
+}

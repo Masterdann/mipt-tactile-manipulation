@@ -1,0 +1,138 @@
+{
+  "current_signals": {
+    "parameters": {
+      "velocity": 0.013387113416830312,
+      "model": 0.9871139526367188
+    },
+    "selection": {
+      "parameters": {
+        "velocity": 0.013387113416830312,
+        "model": 0.9871139526367188
+      },
+      "coverage": 41,
+      "feasible_pairs": 1313,
+      "pairs_with_new_coverage": 857
+    },
+    "calibration": {
+      "budgets": {
+        "false_1_5": {
+          "reference": 339,
+          "rule": 281
+        },
+        "control_alarm": {
+          "reference": 34,
+          "rule": 34
+        }
+      },
+      "budget_passed": true,
+      "late_losses": 211,
+      "opportunity_windows": 191,
+      "late_covered": 41,
+      "late_coverage_rate": 0.1943127962085308,
+      "late_coverage_seeds": 23,
+      "baseline_useful": 4,
+      "rule_useful": 46,
+      "useful_retained": 4,
+      "retention": 1.0,
+      "useful_gained": 42,
+      "useful_lost": 0,
+      "net_gain_pp": 10.9375,
+      "net_gain_ci_95_pp": [
+        6.770833333333333,
+        15.625
+      ],
+      "decisions_changed": 166,
+      "alarms_added": 12,
+      "alarms_removed": 20,
+      "control_alarms_added": 12,
+      "control_alarms_removed": 12,
+      "alarms_moved_earlier": 59,
+      "alarms_moved_later": 75,
+      "gained_by_lead": {
+        "2": 5,
+        "3": 12,
+        "4": 17,
+        "5": 8
+      },
+      "lost_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "advance_to_control": false
+    },
+    "model_sha256": "b25f0bb42da3602422aa8d53c5a7eeed1af182bafbd5bb58dae60429c97daf27",
+    "training_frames": 98548,
+    "training_positive_frames": 2015,
+    "input_width": 28
+  },
+  "expanded_signals": {
+    "parameters": {
+      "velocity": 0.013387113416830312,
+      "model": 0.9820127487182617
+    },
+    "selection": {
+      "parameters": {
+        "velocity": 0.013387113416830312,
+        "model": 0.9820127487182617
+      },
+      "coverage": 56,
+      "feasible_pairs": 1330,
+      "pairs_with_new_coverage": 858
+    },
+    "calibration": {
+      "budgets": {
+        "false_1_5": {
+          "reference": 339,
+          "rule": 265
+        },
+        "control_alarm": {
+          "reference": 34,
+          "rule": 34
+        }
+      },
+      "budget_passed": true,
+      "late_losses": 211,
+      "opportunity_windows": 191,
+      "late_covered": 56,
+      "late_coverage_rate": 0.26540284360189575,
+      "late_coverage_seeds": 36,
+      "baseline_useful": 4,
+      "rule_useful": 61,
+      "useful_retained": 4,
+      "retention": 1.0,
+      "useful_gained": 57,
+      "useful_lost": 0,
+      "net_gain_pp": 14.84375,
+      "net_gain_ci_95_pp": [
+        10.416666666666668,
+        19.53125
+      ],
+      "decisions_changed": 199,
+      "alarms_added": 12,
+      "alarms_removed": 20,
+      "control_alarms_added": 12,
+      "control_alarms_removed": 12,
+      "alarms_moved_earlier": 105,
+      "alarms_moved_later": 62,
+      "gained_by_lead": {
+        "2": 6,
+        "3": 15,
+        "4": 21,
+        "5": 15
+      },
+      "lost_by_lead": {
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "advance_to_control": true
+    },
+    "model_sha256": "6fdcde2e2c368a4bfd27bbbac4e727eb1abc6a19550b2cdb9917e7d0ba23d9fa",
+    "training_frames": 98548,
+    "training_positive_frames": 2015,
+    "input_width": 92
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source": "runs/detector-fusion-v1",
+  "outward_trials": 192,
+  "survived": 151,
+  "survived_and_completed_ramp": 147,
+  "goals": 3,
+  "median_ramp_completion_frame": 42.0,
+  "median_yaw_error_at_completion_deg": 23.01621318274084,
+  "median_final_error_in_same_trials_deg": 20.499956336725887
+}

@@ -1,0 +1,86 @@
+{
+  "source": "runs/stable-support-gate-v1",
+  "pairs_verified": 3456,
+  "step_s": 0.04,
+  "last_offset": 40,
+  "decisions_rebuilt_from_raw_tactile": 3456,
+  "summary_groups_verified": [
+    "perturbed",
+    "control",
+    "abrupt",
+    "ramp"
+  ],
+  "pairs": {
+    "abrupt": 1152,
+    "perturbed": 2304,
+    "control": 1152,
+    "ramp": 1152
+  },
+  "drops_confirmed_by_p40": {
+    "abrupt": {
+      "continue": 399,
+      "intervene": 339,
+      "selective": 339
+    },
+    "perturbed": {
+      "continue": 536,
+      "intervene": 467,
+      "selective": 467
+    },
+    "control": {
+      "continue": 0,
+      "intervene": 0,
+      "selective": 0
+    },
+    "ramp": {
+      "continue": 137,
+      "intervene": 128,
+      "selective": 128
+    }
+  },
+  "terminal_drops": {
+    "abrupt": {
+      "continue": 429,
+      "intervene": 371,
+      "selective": 371
+    },
+    "perturbed": {
+      "continue": 578,
+      "intervene": 508,
+      "selective": 508
+    },
+    "control": {
+      "continue": 0,
+      "intervene": 0,
+      "selective": 0
+    },
+    "ramp": {
+      "continue": 149,
+      "intervene": 137,
+      "selective": 137
+    }
+  },
+  "example": {
+    "label": "Rescate retenido",
+    "drop_confirmation_offset": {
+      "continue": 35,
+      "intervene": null,
+      "selective": null
+    },
+    "seed": "6602",
+    "friction": "1.35",
+    "condition": "abrupt",
+    "pulse_start_action": "24",
+    "first_alarm_frame": "25",
+    "selected_arm": "intervene",
+    "stable_gate_history_min_load_n": "0.3486079451584123",
+    "stable_gate_persistent_fingers": "0"
+  },
+  "omitted_recovery_loss": {
+    "seed": "6600",
+    "friction": "0.65",
+    "condition": "abrupt",
+    "pulse_start_action": "25",
+    "first_alarm_frame": "26"
+  }
+}

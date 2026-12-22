@@ -1,0 +1,60 @@
+{
+  "methods": {
+    "velocity_change": {
+      "threshold": 0.011155927847358594,
+      "development_counts": {
+        "hit_2_5": 133,
+        "hit_1_5": 147,
+        "hit_postpulse_2_5": 133,
+        "hit_pre_or_at_pulse_2_5": 0,
+        "hit_postpulse_1_5": 147,
+        "false_alarm": 420,
+        "control_alarm": 5,
+        "alarm": 567,
+        "perturbed_pre_pulse_alarm": 3,
+        "perturbed_at_pulse_alarm": 3,
+        "perturbed_postpulse_alarm": 556
+      }
+    },
+    "persistence": {
+      "threshold": null,
+      "candidates_including_no_alarm": 1430,
+      "feasible_including_no_alarm": 1,
+      "development_counts": {
+        "hit_2_5": 0,
+        "hit_1_5": 0,
+        "hit_postpulse_2_5": 0,
+        "hit_pre_or_at_pulse_2_5": 0,
+        "hit_postpulse_1_5": 0,
+        "false_alarm": 0,
+        "control_alarm": 0,
+        "alarm": 0,
+        "perturbed_pre_pulse_alarm": 0,
+        "perturbed_at_pulse_alarm": 0,
+        "perturbed_postpulse_alarm": 0
+      }
+    },
+    "mlp_1": {
+      "threshold": 0.9999655485153198,
+      "candidates_including_no_alarm": 2525,
+      "feasible_including_no_alarm": 123,
+      "development_counts": {
+        "hit_2_5": 54,
+        "hit_1_5": 55,
+        "hit_postpulse_2_5": 54,
+        "hit_pre_or_at_pulse_2_5": 0,
+        "hit_postpulse_1_5": 55,
+        "false_alarm": 134,
+        "control_alarm": 0,
+        "alarm": 189,
+        "perturbed_pre_pulse_alarm": 0,
+        "perturbed_at_pulse_alarm": 0,
+        "perturbed_postpulse_alarm": 189
+      }
+    }
+  },
+  "development_ceilings": {
+    "false_alarm": 420,
+    "control_alarm": 5
+  }
+}

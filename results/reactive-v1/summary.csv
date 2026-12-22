@@ -1,0 +1,57 @@
+seed,seed_group,task,pulse_n,policy,correction_action_steps,low_support_frames,loss_onset_frames,peak_abs_yaw_change_deg,final_yaw_change_deg,samples_path
+42,tuning,hold,0.0,baseline,,0,,2.47,-2.47,seed-42-hold-0.0N/baseline/samples.csv
+42,tuning,hold,0.0,reactive,,0,,2.47,-2.47,seed-42-hold-0.0N/reactive/samples.csv
+42,tuning,hold,0.5,baseline,,5,18,2.675,-2.675,seed-42-hold-0.5N/baseline/samples.csv
+42,tuning,hold,0.5,reactive,16 17 18,4,18,2.649,-2.649,seed-42-hold-0.5N/reactive/samples.csv
+42,tuning,turn,0.0,baseline,,0,,6.84,3.909,seed-42-turn-0.0N/baseline/samples.csv
+42,tuning,turn,0.0,reactive,,0,,6.84,3.909,seed-42-turn-0.0N/reactive/samples.csv
+42,tuning,turn,0.5,baseline,,0,,5.952,2.936,seed-42-turn-0.5N/baseline/samples.csv
+42,tuning,turn,0.5,reactive,16 17 18,0,,6.229,3.305,seed-42-turn-0.5N/reactive/samples.csv
+49,new,hold,0.0,baseline,,0,,2.865,2.865,seed-49-hold-0.0N/baseline/samples.csv
+49,new,hold,0.0,reactive,,0,,2.865,2.865,seed-49-hold-0.0N/reactive/samples.csv
+49,new,hold,0.5,baseline,,0,,3.074,3.074,seed-49-hold-0.5N/baseline/samples.csv
+49,new,hold,0.5,reactive,,0,,3.074,3.074,seed-49-hold-0.5N/reactive/samples.csv
+49,new,turn,0.0,baseline,,18,19,7.634,7.634,seed-49-turn-0.0N/baseline/samples.csv
+49,new,turn,0.0,reactive,,18,19,7.634,7.634,seed-49-turn-0.0N/reactive/samples.csv
+49,new,turn,0.5,baseline,,17,19,7.744,7.744,seed-49-turn-0.5N/baseline/samples.csv
+49,new,turn,0.5,reactive,,17,19,7.744,7.744,seed-49-turn-0.5N/reactive/samples.csv
+51,new,hold,0.0,baseline,,0,,1.892,1.892,seed-51-hold-0.0N/baseline/samples.csv
+51,new,hold,0.0,reactive,,0,,1.892,1.892,seed-51-hold-0.0N/reactive/samples.csv
+51,new,hold,0.5,baseline,,0,,1.924,1.924,seed-51-hold-0.5N/baseline/samples.csv
+51,new,hold,0.5,reactive,,0,,1.924,1.924,seed-51-hold-0.5N/reactive/samples.csv
+51,new,turn,0.0,baseline,,24,17 31,3.495,3.495,seed-51-turn-0.0N/baseline/samples.csv
+51,new,turn,0.0,reactive,,24,17 31,3.495,3.495,seed-51-turn-0.0N/reactive/samples.csv
+51,new,turn,0.5,baseline,,20,22 32,3.573,3.573,seed-51-turn-0.5N/baseline/samples.csv
+51,new,turn,0.5,reactive,,20,22 32,3.573,3.573,seed-51-turn-0.5N/reactive/samples.csv
+52,new,hold,0.0,baseline,,0,,0.453,-0.453,seed-52-hold-0.0N/baseline/samples.csv
+52,new,hold,0.0,reactive,,0,,0.453,-0.453,seed-52-hold-0.0N/reactive/samples.csv
+52,new,hold,0.5,baseline,,0,,0.703,-0.703,seed-52-hold-0.5N/baseline/samples.csv
+52,new,hold,0.5,reactive,,0,,0.703,-0.703,seed-52-hold-0.5N/reactive/samples.csv
+52,new,turn,0.0,baseline,,0,,2.01,1.617,seed-52-turn-0.0N/baseline/samples.csv
+52,new,turn,0.0,reactive,,0,,2.01,1.617,seed-52-turn-0.0N/reactive/samples.csv
+52,new,turn,0.5,baseline,,0,,1.609,1.234,seed-52-turn-0.5N/baseline/samples.csv
+52,new,turn,0.5,reactive,,0,,1.609,1.234,seed-52-turn-0.5N/reactive/samples.csv
+53,new,hold,0.0,baseline,,0,,0.323,-0.323,seed-53-hold-0.0N/baseline/samples.csv
+53,new,hold,0.0,reactive,,0,,0.323,-0.323,seed-53-hold-0.0N/reactive/samples.csv
+53,new,hold,0.5,baseline,,0,,0.439,-0.381,seed-53-hold-0.5N/baseline/samples.csv
+53,new,hold,0.5,reactive,16 17 18,0,,0.443,-0.382,seed-53-hold-0.5N/reactive/samples.csv
+53,new,turn,0.0,baseline,,0,,6.672,3.424,seed-53-turn-0.0N/baseline/samples.csv
+53,new,turn,0.0,reactive,,0,,6.672,3.424,seed-53-turn-0.0N/reactive/samples.csv
+53,new,turn,0.5,baseline,,3,,5.813,2.413,seed-53-turn-0.5N/baseline/samples.csv
+53,new,turn,0.5,reactive,16 17 18,0,,6.227,2.929,seed-53-turn-0.5N/reactive/samples.csv
+54,new,hold,0.0,baseline,,0,,0.392,-0.392,seed-54-hold-0.0N/baseline/samples.csv
+54,new,hold,0.0,reactive,,0,,0.392,-0.392,seed-54-hold-0.0N/reactive/samples.csv
+54,new,hold,0.5,baseline,,0,,1.043,-1.043,seed-54-hold-0.5N/baseline/samples.csv
+54,new,hold,0.5,reactive,,0,,1.043,-1.043,seed-54-hold-0.5N/reactive/samples.csv
+54,new,turn,0.0,baseline,,0,,0.557,-0.384,seed-54-turn-0.0N/baseline/samples.csv
+54,new,turn,0.0,reactive,,0,,0.557,-0.384,seed-54-turn-0.0N/reactive/samples.csv
+54,new,turn,0.5,baseline,,1,,1.138,-0.952,seed-54-turn-0.5N/baseline/samples.csv
+54,new,turn,0.5,reactive,,1,,1.138,-0.952,seed-54-turn-0.5N/reactive/samples.csv
+55,new,hold,0.0,baseline,,0,,2.028,-2.028,seed-55-hold-0.0N/baseline/samples.csv
+55,new,hold,0.0,reactive,,0,,2.028,-2.028,seed-55-hold-0.0N/reactive/samples.csv
+55,new,hold,0.5,baseline,,6,16,2.889,-2.818,seed-55-hold-0.5N/baseline/samples.csv
+55,new,hold,0.5,reactive,16 17 18,6,16,2.889,-2.818,seed-55-hold-0.5N/reactive/samples.csv
+55,new,turn,0.0,baseline,,0,,4.199,2.404,seed-55-turn-0.0N/baseline/samples.csv
+55,new,turn,0.0,reactive,,0,,4.199,2.404,seed-55-turn-0.0N/reactive/samples.csv
+55,new,turn,0.5,baseline,,22,16 31,4.82,3.106,seed-55-turn-0.5N/baseline/samples.csv
+55,new,turn,0.5,reactive,16 17 18,19,16 31,4.824,3.107,seed-55-turn-0.5N/reactive/samples.csv

@@ -1,0 +1,201 @@
+{
+  "previous": "runs/grip-comparison-v1",
+  "development_sources": [
+    "runs/recovery-lead-v1",
+    "runs/grip-comparison-v1"
+  ],
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "seeds": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120,
+    3121,
+    3122,
+    3123,
+    3124,
+    3125,
+    3126,
+    3127,
+    3128,
+    3129,
+    3130,
+    3131,
+    3132,
+    3133,
+    3134,
+    3135,
+    3136,
+    3137,
+    3138,
+    3139,
+    3140,
+    3141,
+    3142,
+    3143,
+    3144,
+    3145,
+    3146,
+    3147,
+    3148,
+    3149,
+    3150,
+    3151,
+    3152,
+    3153,
+    3154,
+    3155,
+    3156,
+    3157,
+    3158,
+    3159,
+    3160,
+    3161,
+    3162,
+    3163
+  ],
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "detectors": {
+    "current": {
+      "threshold": 0.011155927847358594,
+      "control": {
+        "grip-comparison-v1": {
+          "alarms": 18,
+          "trials": 192
+        },
+        "recovery-lead-v1": {
+          "alarms": 5,
+          "trials": 192
+        }
+      },
+      "false_alarms": 23,
+      "first_frame": 1051,
+      "timely": 1086,
+      "premature": 18,
+      "late": 3,
+      "no_alarm_disturbed": 45
+    },
+    "retuned_speed": {
+      "threshold": 0.018,
+      "control": {
+        "grip-comparison-v1": {
+          "alarms": 9,
+          "trials": 192
+        },
+        "recovery-lead-v1": {
+          "alarms": 1,
+          "trials": 192
+        }
+      },
+      "false_alarms": 10,
+      "first_frame": 899,
+      "timely": 944,
+      "premature": 3,
+      "late": 8,
+      "no_alarm_disturbed": 197
+    },
+    "fusion": {
+      "velocity_high": 0.018,
+      "velocity_low": 0.011155927847358594,
+      "unloading": 0.6,
+      "control": {
+        "grip-comparison-v1": {
+          "alarms": 9,
+          "trials": 192
+        },
+        "recovery-lead-v1": {
+          "alarms": 1,
+          "trials": 192
+        }
+      },
+      "false_alarms": 10,
+      "first_frame": 987,
+      "timely": 1022,
+      "premature": 3,
+      "late": 5,
+      "no_alarm_disturbed": 122
+    }
+  },
+  "tactile_history_frames": 3,
+  "tactile_support_floor_n": 0.05,
+  "development_false_alarm_budget_per_block": 0.05,
+  "timely_detection_frames": 3,
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  }
+}

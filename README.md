@@ -2,7 +2,22 @@
 
 Can advance warning of contact loss help a dexterous hand recover a cube during an in-hand turn? This research project uses MuJoCo, Gymnasium Robotics, Shadow Hand, and the 92-channel tactile variant of the block rotation environment. It evaluates offline contact-loss prediction separately from simulated closed-loop recovery.
 
-## Start here
+## Final result
+
+Regrasping at the reactive change-in-velocity alarm (Δv) reduced falls from **543 to 469** in 2,304 paired perturbed episodes per arm. The absolute reduction was **3.21 percentage points** (95% seed-clustered CI, 2.34 to 4.12).
+
+In the final offline comparison, adding signed cube motion and per-finger load redistribution covered **175 of 619 late losses (28.27%)**. The rule exceeded the no-pulse alarm cap (**113 versus 96**) and retained **13 of 24** useful Δv alerts. The experiments establish the benefit of the reactive regrasp in the tested simulation. The effect of those earlier alerts on closed-loop recovery and rotation remains open.
+
+| Resource | Contents |
+| --- | --- |
+| [Final scientific report](INFORME_CIENTIFICO.md) | Methods, final results, conclusions and limitations in Spanish |
+| [Research summary](RESEARCH.md) | English overview and links to the main evidence |
+| [Reproduction guide](REPRODUCE.md) | Environment and experiment commands |
+| [Results index](results/README.md) | Protocols, metrics, plots and frame-level results |
+| [Experiment log](BITACORA.md) and [roadmap](ROADMAP.md) | Chronology and status of the research |
+| [Full experiment archive](ARTIFACTS.md) | Download and restore the generated `runs/` tree |
+
+## Run a seeded example
 
 Use Python 3.12. The tested physics stack is MuJoCo 3.3.7 and Gymnasium Robotics 1.4.2.
 
@@ -24,17 +39,5 @@ python analyze_reaction_window.py --data runs/offline-data-repro --offline runs/
 ```
 
 The data collector keeps all variants of a seed in the same split. The benchmark predicts contact loss within five 40 ms steps and compares persistence, a linear trend, a thumb rule, and short PyTorch MLPs. Thresholds are set on validation data. Check the [recorded offline metrics](results/offline/metrics.json) and the [missed-event record](results/offline/missed-event.json).
-
-## What the simulation showed
-
-In the latest preregistered replication, 256 new seeds were crossed with two perturbation directions and three friction settings. All three controllers shared the detector and verified resumption rule. The directed reinforcement led to 457 falls versus 467 with the existing controller, out of 1,536 trials per controller. It prevented 21 falls and introduced 11. The paired difference was −0.65 percentage points, with a 95% seed-clustered interval from −1.37 to +0.07. The existing regrasp remains the reference. These are simulation results.
-
-- [Research log and roadmap](RESEARCH.md)
-- [Step-by-step reproduction of the closed-loop experiments](REPRODUCE.md)
-- [Frozen replication protocol](results/pause-boost-replication/protocol.json)
-- [Replication metrics by direction and friction](results/pause-boost-replication/summary.json)
-- [Frame-level aggregate series aligned to the shared alarm](results/pause-boost-replication/alarm-aligned-frames.csv)
-
-The repository includes source, instructions, and selected research outputs. Full simulation traces, generated checkpoints, and rendered rollouts are generated locally under `runs/`.
 
 [Environment documentation](https://robotics.farama.org/envs/shadow_dexterous_hand/manipulate_block_touch_sensors/)

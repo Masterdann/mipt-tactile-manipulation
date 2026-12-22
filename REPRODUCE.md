@@ -1,6 +1,28 @@
 # Reproduce the experiments
 
-Follow the environment setup in the README first. Run the commands from the repository root in order. Each output directory must be new. This sequence creates the intermediate protocols and trajectories needed by the latest replication. It includes policy training and multiple simulation batches.
+Follow the [environment setup](README.md#run-a-seeded-example). Run commands from the repository root. Each output directory must be new.
+
+## Reproduce the final offline comparison
+
+Restore the archived `runs/yaw-dose-v1/` reference from the [full experiment archive](ARTIFACTS.md), or regenerate that reference with the historical pipeline below. Collect training and calibration trajectories first, freeze the trained models and thresholds, and then evaluate the separately collected test cohort.
+
+```bash
+python collect_directional_coverage.py train --output runs/directional-data-repro
+python collect_directional_coverage.py calibration --output runs/directional-data-repro
+python run_directional_coverage.py calibrate --data runs/directional-data-repro --output runs/directional-repro
+python collect_directional_coverage.py test --output runs/directional-data-repro
+python run_directional_coverage.py test --data runs/directional-data-repro --output runs/directional-repro
+```
+
+The outputs include the protocol, frozen thresholds, paired summary, changed alarms, a compressed frame-level log and a plot. [Recorded final comparison](results/directional-coverage-v1/summary.json)
+
+## Reproduce the reactive regrasp comparison
+
+With the same archived `runs/yaw-dose-v1/` reference, run `python run_support_gap_gate.py --output runs/support-gap-repro`. The output contains continue, regrasp-at-Δv and selective arms with matched perturbations. [Recorded paired comparison](results/support-gap-gate-v1/summary.json)
+
+## Historical pipeline
+
+This sequence creates the intermediate protocols and trajectories for the earlier controller experiments and the directed-reinforcement replication. It includes policy training and multiple simulation batches. If using the regenerated reference for the final offline and paired comparisons, pass `--source runs/yaw-dose-repro` to the collectors and controller runner.
 
 ```bash
 # Seeded pairs, pilot, and static plots

@@ -1,0 +1,160 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "detector_threshold_m_s": 0.011155927847358594,
+  "shared_correction": {
+    "light_grip": 0.045,
+    "brief_grip": 0.135,
+    "brief_steps": 3,
+    "zone": {
+      "frame_anchor": 15,
+      "radius_m": 0.05,
+      "coordinate_frame": "palm local",
+      "stable_frames_inside": 3
+    },
+    "pause_min_steps": 5,
+    "ramp_steps": 8,
+    "retain_grip_steps": 4
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "filter": {
+    "approximation": "center",
+    "margin_mm": 8,
+    "true_positives": 19,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "true_negatives": 2673,
+    "precision": 0.76,
+    "recall": 1.0,
+    "f0_5": 0.7983193277310925
+  },
+  "routes": {
+    "ff": {
+      "sign": 1,
+      "gain": 0.23103673825027984
+    },
+    "th": {
+      "sign": 1,
+      "gain": 0.808106143419001
+    }
+  },
+  "previous": "runs/yaw-dose-v1",
+  "reference_arm": "companion",
+  "test_seeds": [
+    4400,
+    4401,
+    4402,
+    4403,
+    4404,
+    4405,
+    4406,
+    4407,
+    4408,
+    4409,
+    4410,
+    4411,
+    4412,
+    4413,
+    4414,
+    4415,
+    4416,
+    4417,
+    4418,
+    4419,
+    4420,
+    4421,
+    4422,
+    4423,
+    4424,
+    4425,
+    4426,
+    4427,
+    4428,
+    4429,
+    4430,
+    4431,
+    4432,
+    4433,
+    4434,
+    4435,
+    4436,
+    4437,
+    4438,
+    4439,
+    4440,
+    4441,
+    4442,
+    4443,
+    4444,
+    4445,
+    4446,
+    4447
+  ],
+  "arms": [
+    "current_regrasp",
+    "fixed_boost",
+    "directed_boost"
+  ],
+  "boost_normalized": 0.045,
+  "boost_frames_from_alarm": 3,
+  "lookback_frames": 3,
+  "min_frames_with_verified_prior_contact": 2,
+  "min_unload_n": 0.05,
+  "min_unload_fraction": 0.25,
+  "weak_grip_window_after_alarm_frames": 12,
+  "target_tiebreak_order": [
+    "th",
+    "ff",
+    "mf",
+    "rf",
+    "lf"
+  ],
+  "post_ramp_burst_frames": 4,
+  "target_fallback": "nearest eligible tactile site within filter margin, then opposing finger"
+}

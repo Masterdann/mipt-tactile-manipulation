@@ -1,0 +1,73 @@
+{
+  "choices": {
+    "rf": {
+      "sign": 1,
+      "gain": 1.1687114970226729
+    }
+  },
+  "reference_cohort": 55,
+  "candidate_responses": {
+    "ff": {
+      "-1": {
+        "exposed_pairs": 54,
+        "mean_angular_gain_deg": -1.813179817378801,
+        "new_drops": 0
+      },
+      "1": {
+        "exposed_pairs": 54,
+        "mean_angular_gain_deg": -2.7391953219915224,
+        "new_drops": 0
+      }
+    },
+    "mf": {
+      "-1": {
+        "exposed_pairs": 38,
+        "mean_angular_gain_deg": -3.0955681070560357,
+        "new_drops": 0
+      },
+      "1": {
+        "exposed_pairs": 38,
+        "mean_angular_gain_deg": -3.893206457564822,
+        "new_drops": 0
+      }
+    },
+    "rf": {
+      "-1": {
+        "exposed_pairs": 54,
+        "mean_angular_gain_deg": -1.1647515219085378,
+        "new_drops": 0
+      },
+      "1": {
+        "exposed_pairs": 54,
+        "mean_angular_gain_deg": 1.1687114970226729,
+        "new_drops": 0
+      }
+    }
+  },
+  "audit": {
+    "0.65": {
+      "trials": 168,
+      "frames": 14448,
+      "verified_prefixes": 144,
+      "identical_action_pairs": 72,
+      "replays": 0,
+      "archived_replays": 0
+    },
+    "1.00": {
+      "trials": 168,
+      "frames": 14448,
+      "verified_prefixes": 144,
+      "identical_action_pairs": 44,
+      "replays": 0,
+      "archived_replays": 0
+    },
+    "1.35": {
+      "trials": 168,
+      "frames": 14448,
+      "verified_prefixes": 144,
+      "identical_action_pairs": 24,
+      "replays": 0,
+      "archived_replays": 0
+    }
+  }
+}

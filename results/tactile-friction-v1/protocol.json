@@ -1,0 +1,46 @@
+{
+  "source": "runs/tactile-abc-v1",
+  "scenario_seeds": [
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    2113,
+    2114,
+    2115,
+    2116,
+    2117,
+    2118,
+    2119,
+    2120,
+    2121,
+    2122,
+    2123
+  ],
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "actual_contacts_checked": {
+    "0.65": 35,
+    "1.0": 36,
+    "1.35": 36
+  },
+  "unit_traces_checked": 8,
+  "frozen_training_seeds": [
+    26021,
+    26022,
+    26023
+  ],
+  "checkpoint_rule": "last update for every replica"
+}

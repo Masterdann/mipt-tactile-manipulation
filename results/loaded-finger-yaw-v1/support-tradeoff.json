@@ -1,0 +1,34 @@
+{
+  "disturbed": {
+    "losses_after_pulse": {
+      "delta": 0.050347222222222224,
+      "seed_cluster_ci_95": [
+        0.03125,
+        0.07118055555555555
+      ]
+    },
+    "low_support_frames": {
+      "delta": 0.6579861111111112,
+      "seed_cluster_ci_95": [
+        0.4288194444444444,
+        0.9131944444444444
+      ]
+    }
+  },
+  "outward": {
+    "losses_after_pulse": {
+      "delta": 0.14583333333333334,
+      "seed_cluster_ci_95": [
+        0.08854166666666667,
+        0.20833333333333334
+      ]
+    },
+    "low_support_frames": {
+      "delta": 1.8854166666666667,
+      "seed_cluster_ci_95": [
+        1.21875,
+        2.5989583333333335
+      ]
+    }
+  }
+}

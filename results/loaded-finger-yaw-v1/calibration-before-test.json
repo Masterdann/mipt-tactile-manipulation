@@ -1,0 +1,100 @@
+{
+  "routes": {
+    "ff": {
+      "sign": 1,
+      "gain": 0.23103673825027984
+    },
+    "th": {
+      "sign": 1,
+      "gain": 0.808106143419001
+    }
+  },
+  "candidates": {
+    "ff": {
+      "-1": {
+        "probe_trials": 72,
+        "true_support_at_start": 72,
+        "distinct_pairs": 40,
+        "gain_deg": -0.2879046701715953,
+        "mean_low_support_increase": 0.0462962962962963,
+        "new_drops": 0,
+        "aborted": 53,
+        "qualified": false
+      },
+      "1": {
+        "probe_trials": 72,
+        "true_support_at_start": 72,
+        "distinct_pairs": 40,
+        "gain_deg": 0.23103673825027984,
+        "mean_low_support_increase": 0.06018518518518518,
+        "new_drops": 0,
+        "aborted": 6,
+        "qualified": true
+      }
+    },
+    "mf": {
+      "-1": {
+        "probe_trials": 50,
+        "true_support_at_start": 50,
+        "distinct_pairs": 27,
+        "gain_deg": -0.0753838714236042,
+        "mean_low_support_increase": 0.026666666666666665,
+        "new_drops": 0,
+        "aborted": 35,
+        "qualified": false
+      },
+      "1": {
+        "probe_trials": 50,
+        "true_support_at_start": 50,
+        "distinct_pairs": 27,
+        "gain_deg": -0.5855241948420291,
+        "mean_low_support_increase": 0.019999999999999997,
+        "new_drops": 0,
+        "aborted": 3,
+        "qualified": false
+      }
+    },
+    "th": {
+      "-1": {
+        "probe_trials": 53,
+        "true_support_at_start": 53,
+        "distinct_pairs": 34,
+        "gain_deg": -0.2940423181801866,
+        "mean_low_support_increase": 0.025157232704402514,
+        "new_drops": 0,
+        "aborted": 26,
+        "qualified": false
+      },
+      "1": {
+        "probe_trials": 53,
+        "true_support_at_start": 53,
+        "distinct_pairs": 34,
+        "gain_deg": 0.808106143419001,
+        "mean_low_support_increase": 0.0220125786163522,
+        "new_drops": 0,
+        "aborted": 8,
+        "qualified": true
+      }
+    }
+  },
+  "audit": {
+    "mu-0.65": {
+      "trials": 120,
+      "probe_pairs": 96,
+      "frames": 10320,
+      "archived_replays": 1
+    },
+    "mu-1.00": {
+      "trials": 148,
+      "probe_pairs": 124,
+      "frames": 12728,
+      "archived_replays": 1
+    },
+    "mu-1.35": {
+      "trials": 154,
+      "probe_pairs": 130,
+      "frames": 13244,
+      "archived_replays": 1
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "episodes": 3456,
+  "eligible_losses": 1364,
+  "reactive": {
+    "alarm": 2376,
+    "false_1_5": 1819,
+    "control_alarm": 72,
+    "post_pulse_hit_2_5": 446,
+    "strict_win": 0,
+    "extra_coverage": 0,
+    "before_or_at_pulse": 16
+  },
+  "tactile": {
+    "alarm": 1637,
+    "false_1_5": 746,
+    "control_alarm": 164,
+    "post_pulse_hit_2_5": 536,
+    "strict_win": 6,
+    "extra_coverage": 0,
+    "before_or_at_pulse": 298
+  },
+  "opportunities": {
+    "post_pulse_2_5": 883,
+    "strict_window": 62,
+    "extra_coverage_window": 15
+  },
+  "advance_rate": 0.004398826979472141,
+  "advance_seeds": 5,
+  "advance_ci_95": [
+    0.0007535370075527931,
+    0.008862629246676515
+  ],
+  "strict_window_ci_95": [
+    0.03195312270480308,
+    0.05986037190887257
+  ],
+  "budget_passed": false,
+  "advance_to_control": false,
+  "by_profile": {
+    "control": {
+      "episodes": 1152,
+      "eligible_losses": 0,
+      "reactive": {
+        "alarm": 72,
+        "false_1_5": 69,
+        "control_alarm": 72,
+        "post_pulse_hit_2_5": 0,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 0
+      },
+      "tactile": {
+        "alarm": 164,
+        "false_1_5": 108,
+        "control_alarm": 164,
+        "post_pulse_hit_2_5": 0,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 0
+      },
+      "opportunities": {
+        "post_pulse_2_5": 0,
+        "strict_window": 0,
+        "extra_coverage_window": 0
+      },
+      "advance_rate": null,
+      "advance_seeds": 0
+    },
+    "abrupt": {
+      "episodes": 1152,
+      "eligible_losses": 668,
+      "reactive": {
+        "alarm": 1152,
+        "false_1_5": 704,
+        "control_alarm": 0,
+        "post_pulse_hit_2_5": 363,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 8
+      },
+      "tactile": {
+        "alarm": 803,
+        "false_1_5": 362,
+        "control_alarm": 0,
+        "post_pulse_hit_2_5": 294,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 149
+      },
+      "opportunities": {
+        "post_pulse_2_5": 435,
+        "strict_window": 0,
+        "extra_coverage_window": 0
+      },
+      "advance_rate": 0.0,
+      "advance_seeds": 0
+    },
+    "ramp": {
+      "episodes": 1152,
+      "eligible_losses": 696,
+      "reactive": {
+        "alarm": 1152,
+        "false_1_5": 1046,
+        "control_alarm": 0,
+        "post_pulse_hit_2_5": 83,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 8
+      },
+      "tactile": {
+        "alarm": 670,
+        "false_1_5": 276,
+        "control_alarm": 0,
+        "post_pulse_hit_2_5": 242,
+        "strict_win": 6,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 149
+      },
+      "opportunities": {
+        "post_pulse_2_5": 448,
+        "strict_window": 62,
+        "extra_coverage_window": 15
+      },
+      "advance_rate": 0.008620689655172414,
+      "advance_seeds": 5
+    }
+  },
+  "by_friction": {
+    "0.65": {
+      "episodes": 1152,
+      "eligible_losses": 475,
+      "reactive": {
+        "alarm": 801,
+        "false_1_5": 603,
+        "control_alarm": 33,
+        "post_pulse_hit_2_5": 156,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 14
+      },
+      "tactile": {
+        "alarm": 546,
+        "false_1_5": 274,
+        "control_alarm": 66,
+        "post_pulse_hit_2_5": 173,
+        "strict_win": 2,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 108
+      },
+      "opportunities": {
+        "post_pulse_2_5": 279,
+        "strict_window": 24,
+        "extra_coverage_window": 6
+      },
+      "advance_rate": 0.004210526315789474,
+      "advance_seeds": 2
+    },
+    "1.0": {
+      "episodes": 1152,
+      "eligible_losses": 453,
+      "reactive": {
+        "alarm": 790,
+        "false_1_5": 605,
+        "control_alarm": 22,
+        "post_pulse_hit_2_5": 150,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 2
+      },
+      "tactile": {
+        "alarm": 538,
+        "false_1_5": 220,
+        "control_alarm": 53,
+        "post_pulse_hit_2_5": 185,
+        "strict_win": 3,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 100
+      },
+      "opportunities": {
+        "post_pulse_2_5": 310,
+        "strict_window": 19,
+        "extra_coverage_window": 5
+      },
+      "advance_rate": 0.006622516556291391,
+      "advance_seeds": 3
+    },
+    "1.35": {
+      "episodes": 1152,
+      "eligible_losses": 436,
+      "reactive": {
+        "alarm": 785,
+        "false_1_5": 611,
+        "control_alarm": 17,
+        "post_pulse_hit_2_5": 140,
+        "strict_win": 0,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 0
+      },
+      "tactile": {
+        "alarm": 553,
+        "false_1_5": 252,
+        "control_alarm": 45,
+        "post_pulse_hit_2_5": 178,
+        "strict_win": 1,
+        "extra_coverage": 0,
+        "before_or_at_pulse": 90
+      },
+      "opportunities": {
+        "post_pulse_2_5": 294,
+        "strict_window": 19,
+        "extra_coverage_window": 4
+      },
+      "advance_rate": 0.0022935779816513763,
+      "advance_seeds": 1
+    }
+  },
+  "winning_advance_frames": {
+    "1": 3,
+    "2": 2,
+    "3": 1
+  },
+  "winning_lead_frames": {
+    "3": 1,
+    "4": 2,
+    "5": 3
+  },
+  "example": {
+    "seed": 7450,
+    "friction": 0.65,
+    "profile": "ramp",
+    "pulse": 22,
+    "loss": 31,
+    "reactive": 28,
+    "tactile": 27
+  },
+  "retrospective_same_budget_ceiling_for_this_score": {
+    "interpretation": "Best possible first threshold crossing on these test scores under both observed budgets. Retrospective sensitivity only; the frozen threshold stays unchanged.",
+    "strict_win": 4,
+    "post_pulse_hit_2_5": 499,
+    "false_1_5": 524,
+    "control_alarm": 71
+  }
+}

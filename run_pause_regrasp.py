@@ -119,6 +119,9 @@ class TurnController:
     def alarm_decision(self, gate, speed, tactile, peaks, yaw, position):
         return speed, bool(gate and self.risk_streak >= RISK_FRAMES)
 
+    def should_start_pause(self, frame, alarm):
+        return alarm and self.method in ("pause", "regrasp")
+
     def resume_is_settled(self, settled, position):
         return settled
 
@@ -158,7 +161,7 @@ class TurnController:
         self.alerted = self.alerted or alarm
 
         mode = "warmup" if self.ref is None else "turn"
-        if alarm and self.method in ("pause", "regrasp"):
+        if self.should_start_pause(frame, alarm):
             self.pause_frame = frame
             if self.method == "regrasp":
                 self.regrasp_joints = self.select_regrasp_joints()
@@ -209,11 +212,11 @@ class TurnController:
 
 
 def run_episode(env, seed, actions, method, drive, groups, actuators, start, pulse, *, controller=TurnController,
-                reset_scene=None):
+                reset_scene=None, pulse_profile_n=None):
     agent = controller(env.unwrapped, method, drive, groups, actuators)
     run = collect(env, seed, actions, pulse_force_n=pulse.strength, pulse_start_step=start,
                   pulse_direction=pulse.direction, pulse_steps=pulse.duration, policy=agent, measure_motion=True,
-                  reset_scene=reset_scene)
+                  reset_scene=reset_scene, pulse_profile_n=pulse_profile_n)
     orient = run.motion
     ref = PalmYaw(orient.palm_quat[PULSE_START_STEP], orient.cube_quat[PULSE_START_STEP])
     yaw = np.array([ref(palm, cube) for palm, cube in zip(orient.palm_quat, orient.cube_quat)])

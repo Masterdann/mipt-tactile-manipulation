@@ -1,0 +1,228 @@
+{
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "frictions": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "scenarios": [
+    "control",
+    "lateral",
+    "upward",
+    "outward"
+  ],
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "sources": {
+    "development": {
+      "archive": "recovery-lead-v1",
+      "seeds": [
+        2700,
+        2701,
+        2702,
+        2703,
+        2704,
+        2705,
+        2706,
+        2707,
+        2708,
+        2709,
+        2710,
+        2711,
+        2712,
+        2713,
+        2714,
+        2715,
+        2716,
+        2717,
+        2718,
+        2719,
+        2720,
+        2721,
+        2722,
+        2723,
+        2724,
+        2725,
+        2726,
+        2727,
+        2728,
+        2729,
+        2730,
+        2731,
+        2732,
+        2733,
+        2734,
+        2735,
+        2736,
+        2737,
+        2738,
+        2739,
+        2740,
+        2741,
+        2742,
+        2743,
+        2744,
+        2745,
+        2746,
+        2747,
+        2748,
+        2749,
+        2750,
+        2751,
+        2752,
+        2753,
+        2754,
+        2755,
+        2756,
+        2757,
+        2758,
+        2759,
+        2760,
+        2761,
+        2762,
+        2763
+      ]
+    },
+    "test": {
+      "archive": "grip-comparison-v1",
+      "seeds": [
+        2900,
+        2901,
+        2902,
+        2903,
+        2904,
+        2905,
+        2906,
+        2907,
+        2908,
+        2909,
+        2910,
+        2911,
+        2912,
+        2913,
+        2914,
+        2915,
+        2916,
+        2917,
+        2918,
+        2919,
+        2920,
+        2921,
+        2922,
+        2923,
+        2924,
+        2925,
+        2926,
+        2927,
+        2928,
+        2929,
+        2930,
+        2931,
+        2932,
+        2933,
+        2934,
+        2935,
+        2936,
+        2937,
+        2938,
+        2939,
+        2940,
+        2941,
+        2942,
+        2943,
+        2944,
+        2945,
+        2946,
+        2947,
+        2948,
+        2949,
+        2950,
+        2951,
+        2952,
+        2953,
+        2954,
+        2955,
+        2956,
+        2957,
+        2958,
+        2959,
+        2960,
+        2961,
+        2962,
+        2963
+      ]
+    }
+  },
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "pulse_start": "tune_turning_a.evaluation_start(seed)",
+  "nominal_validation": "Check logged pulse vectors against protocol; exact unchanged actions, no archived alarms or closure; archived force-derived labels recomputed; observable pre-pulse histories match same-seed, same-friction controls to REPLAY_ATOL, including frame p. Test archived \u0394v verified.",
+  "methods": {
+    "velocity_change": {
+      "nominal_threshold_m_s": 0.011155927847358594,
+      "score": "norm of difference of successive backward palm-local cube velocities; uses pose"
+    },
+    "persistence": {
+      "score": "0.05 N minus second-highest per-finger tactile sensor maximum"
+    },
+    "mlp_1": {
+      "score": "sigmoid frozen Linear(92,48)-ReLU-Linear(48,1), log1p then saved center/scale",
+      "checkpoint": "offline-v1/mlp_1.pt",
+      "checkpoint_sha256": "255057d71b27e9baa34a9ab9e3307053d8f1f536011461898096f4603a0d2b3a"
+    }
+  },
+  "first_alarm": "One per episode, first score >= threshold with saved causal eligible_gate and complete label horizon. The alarm rule has no pulse timing or access to future signals.",
+  "terminal_frame": 85,
+  "last_alarm_frame": 78,
+  "prediction_horizon_frames": 5,
+  "loss_confirmation_frames": 3,
+  "target": "First force-derived support loss strictly after pulse start, through p+12 inclusive, only in perturbed episodes and with a common eligible frame 1\u20135 before onset. Any earlier alarm still consumes the one-shot alarm.",
+  "primary": "First alarm 2\u20135 frames before the same target, including pre/at-pulse alerts. Report strictly post-pulse 2\u20135 as a separate outcome with the same denominator.",
+  "false_alarm": "First alarm with no nominal support-loss onset 1\u20135 frames later, across all episodes.",
+  "calibration": "Development only. Two absolute ceilings equal to fixed \u0394v counts (all false alarms and any control alarm). Among feasible thresholds maximize target hits 2\u20135, then hits 1\u20135, then minimize false alarms, then choose the highest threshold. Candidates are unique eligible per-episode running maxima and no alarm (null).",
+  "bootstrap": {
+    "seed": 7243,
+    "draws": 5000,
+    "unit": "seed, with all frictions/scenarios retained per draw",
+    "interval": "95% percentile bootstrap; paired draws for deltas vs fixed \u0394v"
+  }
+}

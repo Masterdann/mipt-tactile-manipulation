@@ -1,0 +1,129 @@
+{
+  "history_frames": 8,
+  "horizon_frames": 5,
+  "step_s": 0.040000000000000036,
+  "validation_false_alarms_budget_per_evaluated_minute": 12.0,
+  "splits": {
+    "train": {
+      "episodes": 292,
+      "seeds": 86,
+      "windows": 11285,
+      "positive_windows": 606,
+      "all_labeled_events": 158,
+      "eligible_events": 147
+    },
+    "validation": {
+      "episodes": 58,
+      "seeds": 18,
+      "windows": 2358,
+      "positive_windows": 104,
+      "all_labeled_events": 28,
+      "eligible_events": 22
+    },
+    "test": {
+      "episodes": 70,
+      "seeds": 20,
+      "windows": 2393,
+      "positive_windows": 167,
+      "all_labeled_events": 46,
+      "eligible_events": 42
+    }
+  },
+  "results": [
+    {
+      "model": "persistencia",
+      "threshold": -0.0830205239770429,
+      "test_ap": 0.30551163373782514,
+      "test": {
+        "hits": 18,
+        "events": 42,
+        "false_alarms": 21,
+        "false_alarms_per_min": 13.163393230254899,
+        "median_lead_ms": 80.00000000000007
+      },
+      "validation": {
+        "hits": 8,
+        "events": 22,
+        "false_alarms": 13,
+        "false_alarms_per_min": 8.269720101781164,
+        "median_lead_ms": 80.00000000000007
+      }
+    },
+    {
+      "model": "tendencia",
+      "threshold": null,
+      "test_ap": 0.2505627374710464,
+      "test": {
+        "hits": 0,
+        "events": 42,
+        "false_alarms": 0,
+        "false_alarms_per_min": 0.0,
+        "median_lead_ms": null
+      },
+      "validation": {
+        "hits": 0,
+        "events": 22,
+        "false_alarms": 0,
+        "false_alarms_per_min": 0.0,
+        "median_lead_ms": null
+      }
+    },
+    {
+      "model": "pulgar",
+      "threshold": 1.0,
+      "test_ap": 0.08092715530076496,
+      "test": {
+        "hits": 2,
+        "events": 42,
+        "false_alarms": 0,
+        "false_alarms_per_min": 0.0,
+        "median_lead_ms": 160.00000000000014
+      },
+      "validation": {
+        "hits": 2,
+        "events": 22,
+        "false_alarms": 5,
+        "false_alarms_per_min": 3.1806615776081397,
+        "median_lead_ms": 60.00000000000006
+      }
+    },
+    {
+      "model": "mlp_1",
+      "threshold": 0.9229039959609509,
+      "test_ap": 0.3302640010317148,
+      "test": {
+        "hits": 11,
+        "events": 42,
+        "false_alarms": 8,
+        "false_alarms_per_min": 5.014625992478057,
+        "median_lead_ms": 120.00000000000011
+      },
+      "validation": {
+        "hits": 12,
+        "events": 22,
+        "false_alarms": 13,
+        "false_alarms_per_min": 8.269720101781164,
+        "median_lead_ms": 80.00000000000007
+      }
+    },
+    {
+      "model": "mlp_8",
+      "threshold": 0.9170806087553502,
+      "test_ap": 0.17490293435944004,
+      "test": {
+        "hits": 14,
+        "events": 42,
+        "false_alarms": 46,
+        "false_alarms_per_min": 28.834099456748824,
+        "median_lead_ms": 140.0000000000001
+      },
+      "validation": {
+        "hits": 11,
+        "events": 22,
+        "false_alarms": 16,
+        "false_alarms_per_min": 10.178117048346047,
+        "median_lead_ms": 80.00000000000007
+      }
+    }
+  ]
+}

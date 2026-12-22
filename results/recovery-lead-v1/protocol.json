@@ -1,0 +1,149 @@
+{
+  "previous": "runs/grasp-verification-v1",
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "seeds": [
+    2700,
+    2701,
+    2702,
+    2703,
+    2704,
+    2705,
+    2706,
+    2707,
+    2708,
+    2709,
+    2710,
+    2711,
+    2712,
+    2713,
+    2714,
+    2715,
+    2716,
+    2717,
+    2718,
+    2719,
+    2720,
+    2721,
+    2722,
+    2723,
+    2724,
+    2725,
+    2726,
+    2727,
+    2728,
+    2729,
+    2730,
+    2731,
+    2732,
+    2733,
+    2734,
+    2735,
+    2736,
+    2737,
+    2738,
+    2739,
+    2740,
+    2741,
+    2742,
+    2743,
+    2744,
+    2745,
+    2746,
+    2747,
+    2748,
+    2749,
+    2750,
+    2751,
+    2752,
+    2753,
+    2754,
+    2755,
+    2756,
+    2757,
+    2758,
+    2759,
+    2760,
+    2761,
+    2762,
+    2763
+  ],
+  "coefficients": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "pulse_config": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  },
+  "drive": {
+    "digit": "lf",
+    "sign": 1,
+    "gain": 0.014
+  },
+  "nominal_acute_loss_window_frames_after_pulse": 12,
+  "loss_confirmation_frames": 3,
+  "leads_frames": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    12
+  ],
+  "common_cohort_primary_leads": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "require_nominal_support_at_positive_lead": 2,
+  "zone": {
+    "frame_anchor": 15,
+    "radius_m": 0.05,
+    "coordinate_frame": "palm local",
+    "stable_frames_inside": 3
+  },
+  "pause_min_steps": 5,
+  "ramp_steps": 8,
+  "retain_grip_steps": 4,
+  "trigger": "schedule relative to the completed nominal trajectory",
+  "primary_metric": "paired changes in the number of drops, with avoided and new drops separated"
+}

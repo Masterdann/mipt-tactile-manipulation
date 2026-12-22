@@ -1,0 +1,48 @@
+{
+  "sources": {
+    "archived_rescues": "runs/support-gap-gate-v1",
+    "controller": "runs/yaw-dose-v1"
+  },
+  "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
+  "step_s": 0.04,
+  "terminal_frame": 85,
+  "cases": [
+    {
+      "seed": "7181",
+      "friction": "0.65",
+      "condition": "abrupt",
+      "pulse_start_action": "30",
+      "first_alarm_frame": "31"
+    },
+    {
+      "seed": "7231",
+      "friction": "0.65",
+      "condition": "abrupt",
+      "pulse_start_action": "30",
+      "first_alarm_frame": "31"
+    },
+    {
+      "seed": "7243",
+      "friction": "1.0",
+      "condition": "ramp",
+      "pulse_start_action": "28",
+      "first_alarm_frame": "33"
+    },
+    {
+      "seed": "7261",
+      "friction": "1.0",
+      "condition": "abrupt",
+      "pulse_start_action": "28",
+      "first_alarm_frame": "29"
+    }
+  ],
+  "delays": {
+    "continue": null,
+    "immediate": 0,
+    "delay_1": 1,
+    "delay_2": 2
+  },
+  "rule": "Keep the original detector event and continue normally until the chosen pause frame. Start the same regrasp and verified ramp there.",
+  "primary": "Terminal confirmed drop in the four fixed paired cases, without extrapolating.",
+  "stability_deadline_frames_from_pulse": 12
+}

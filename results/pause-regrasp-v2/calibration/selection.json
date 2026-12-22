@@ -1,0 +1,403 @@
+{
+  "development_seeds": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611
+  ],
+  "angle_candidates": [
+    {
+      "candidate": "feedback-00",
+      "drive": {
+        "digit": "th",
+        "sign": -1,
+        "gain": 0.006
+      },
+      "goal": 2,
+      "mean_error": 4.324191829182015
+    },
+    {
+      "candidate": "feedback-01",
+      "drive": {
+        "digit": "th",
+        "sign": -1,
+        "gain": 0.014
+      },
+      "goal": 2,
+      "mean_error": 4.324186359073408
+    },
+    {
+      "candidate": "feedback-02",
+      "drive": {
+        "digit": "th",
+        "sign": 1,
+        "gain": 0.006
+      },
+      "goal": 2,
+      "mean_error": 4.398126155632002
+    },
+    {
+      "candidate": "feedback-03",
+      "drive": {
+        "digit": "th",
+        "sign": 1,
+        "gain": 0.014
+      },
+      "goal": 2,
+      "mean_error": 4.399144596369659
+    },
+    {
+      "candidate": "feedback-04",
+      "drive": {
+        "digit": "ff",
+        "sign": -1,
+        "gain": 0.006
+      },
+      "goal": 4,
+      "mean_error": 4.430206152284195
+    },
+    {
+      "candidate": "feedback-05",
+      "drive": {
+        "digit": "ff",
+        "sign": -1,
+        "gain": 0.014
+      },
+      "goal": 4,
+      "mean_error": 4.4115121494405285
+    },
+    {
+      "candidate": "feedback-06",
+      "drive": {
+        "digit": "ff",
+        "sign": 1,
+        "gain": 0.006
+      },
+      "goal": 0,
+      "mean_error": 11.375786272732926
+    },
+    {
+      "candidate": "feedback-07",
+      "drive": {
+        "digit": "ff",
+        "sign": 1,
+        "gain": 0.014
+      },
+      "goal": 0,
+      "mean_error": 11.434071857851663
+    },
+    {
+      "candidate": "feedback-08",
+      "drive": {
+        "digit": "mf",
+        "sign": -1,
+        "gain": 0.006
+      },
+      "goal": 3,
+      "mean_error": 5.73390641018118
+    },
+    {
+      "candidate": "feedback-09",
+      "drive": {
+        "digit": "mf",
+        "sign": -1,
+        "gain": 0.014
+      },
+      "goal": 3,
+      "mean_error": 5.664059112512336
+    },
+    {
+      "candidate": "feedback-10",
+      "drive": {
+        "digit": "mf",
+        "sign": 1,
+        "gain": 0.006
+      },
+      "goal": 5,
+      "mean_error": 3.4717622643573947
+    },
+    {
+      "candidate": "feedback-11",
+      "drive": {
+        "digit": "mf",
+        "sign": 1,
+        "gain": 0.014
+      },
+      "goal": 5,
+      "mean_error": 3.431396748730433
+    },
+    {
+      "candidate": "feedback-12",
+      "drive": {
+        "digit": "rf",
+        "sign": -1,
+        "gain": 0.006
+      },
+      "goal": 7,
+      "mean_error": 4.347782584939544
+    },
+    {
+      "candidate": "feedback-13",
+      "drive": {
+        "digit": "rf",
+        "sign": -1,
+        "gain": 0.014
+      },
+      "goal": 7,
+      "mean_error": 4.348644185234439
+    },
+    {
+      "candidate": "feedback-14",
+      "drive": {
+        "digit": "rf",
+        "sign": 1,
+        "gain": 0.006
+      },
+      "goal": 8,
+      "mean_error": 2.6949861970153535
+    },
+    {
+      "candidate": "feedback-15",
+      "drive": {
+        "digit": "rf",
+        "sign": 1,
+        "gain": 0.014
+      },
+      "goal": 8,
+      "mean_error": 2.65761465088026
+    },
+    {
+      "candidate": "feedback-16",
+      "drive": {
+        "digit": "lf",
+        "sign": -1,
+        "gain": 0.006
+      },
+      "goal": 1,
+      "mean_error": 4.923322440072835
+    },
+    {
+      "candidate": "feedback-17",
+      "drive": {
+        "digit": "lf",
+        "sign": -1,
+        "gain": 0.014
+      },
+      "goal": 1,
+      "mean_error": 4.939218179459476
+    },
+    {
+      "candidate": "feedback-18",
+      "drive": {
+        "digit": "lf",
+        "sign": 1,
+        "gain": 0.006
+      },
+      "goal": 8,
+      "mean_error": 2.124907788322934
+    },
+    {
+      "candidate": "feedback-19",
+      "drive": {
+        "digit": "lf",
+        "sign": 1,
+        "gain": 0.014
+      },
+      "goal": 8,
+      "mean_error": 1.9285549143044893
+    }
+  ],
+  "selected_drive": {
+    "candidate": "feedback-19",
+    "drive": {
+      "digit": "lf",
+      "sign": 1,
+      "gain": 0.014
+    },
+    "goal": 8,
+    "mean_error": 1.9285549143044893
+  },
+  "scripted_goal_successes": 4,
+  "pulse_candidates": {
+    "upward": [
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "strength": 1.5,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 5
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "strength": 2.5,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 5
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "strength": 4.0,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 5
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "strength": 4.0,
+          "duration": 4
+        },
+        "drops": 2,
+        "losses": 5
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "strength": 6.0,
+          "duration": 4
+        },
+        "drops": 4,
+        "losses": 5
+      }
+    ],
+    "outward": [
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            -0.8,
+            0.6
+          ],
+          "strength": 1.5,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 1
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            -0.8,
+            0.6
+          ],
+          "strength": 2.5,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 3
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            -0.8,
+            0.6
+          ],
+          "strength": 4.0,
+          "duration": 2
+        },
+        "drops": 0,
+        "losses": 5
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            -0.8,
+            0.6
+          ],
+          "strength": 4.0,
+          "duration": 4
+        },
+        "drops": 0,
+        "losses": 2
+      },
+      {
+        "pulse": {
+          "direction": [
+            0.0,
+            -0.8,
+            0.6
+          ],
+          "strength": 6.0,
+          "duration": 4
+        },
+        "drops": 3,
+        "losses": 5
+      }
+    ]
+  },
+  "selected_pulses": {
+    "control": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 0.0,
+      "duration": 2
+    },
+    "lateral": {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "strength": 1.15,
+      "duration": 2
+    },
+    "upward": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "strength": 4.0,
+      "duration": 4
+    },
+    "outward": {
+      "direction": [
+        0.0,
+        -0.8,
+        0.6
+      ],
+      "strength": 6.0,
+      "duration": 4
+    }
+  }
+}

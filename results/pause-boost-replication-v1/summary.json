@@ -1,0 +1,3247 @@
+{
+  "overall": {
+    "disturbed": {
+      "outcomes": {
+        "current_regrasp": {
+          "episodes": 1536,
+          "alarms": 1536,
+          "complete_alarm_windows": 1536,
+          "dropped": 467,
+          "recovered_by_deadline": 704,
+          "recovery_and_goal": 181,
+          "mean_final_yaw_error_deg": 15.802142486243788,
+          "ramp_completed": 981,
+          "dropped_without_completing_ramp": 467,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 997,
+          "low_support_frames_after_alarm": 8373,
+          "boosts": 0,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 0,
+            "lf": 0
+          },
+          "tactile_targets": 59,
+          "geometry_targets": 1202
+        },
+        "fixed_boost": {
+          "episodes": 1536,
+          "alarms": 1536,
+          "complete_alarm_windows": 1536,
+          "dropped": 470,
+          "recovered_by_deadline": 697,
+          "recovery_and_goal": 179,
+          "mean_final_yaw_error_deg": 15.948381135021831,
+          "ramp_completed": 983,
+          "dropped_without_completing_ramp": 470,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 1000,
+          "low_support_frames_after_alarm": 8411,
+          "boosts": 1536,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 1536,
+            "lf": 0
+          },
+          "tactile_targets": 59,
+          "geometry_targets": 1202
+        },
+        "directed_boost": {
+          "episodes": 1536,
+          "alarms": 1536,
+          "complete_alarm_windows": 1536,
+          "dropped": 457,
+          "recovered_by_deadline": 695,
+          "recovery_and_goal": 177,
+          "mean_final_yaw_error_deg": 15.66343757269035,
+          "ramp_completed": 990,
+          "dropped_without_completing_ramp": 457,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 1005,
+          "low_support_frames_after_alarm": 8349,
+          "boosts": 1536,
+          "boost_digit_counts": {
+            "th": 550,
+            "ff": 489,
+            "mf": 207,
+            "rf": 290,
+            "lf": 0
+          },
+          "tactile_targets": 59,
+          "geometry_targets": 1202
+        }
+      },
+      "contrasts": {
+        "directed_boost_minus_current_regrasp": {
+          "drops_avoided": 21,
+          "new_drops": 11,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": -0.006510416666666667,
+              "seed_cluster_ci_95": [
+                -0.013671875,
+                0.0006510416666666666
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": -0.015625,
+              "seed_cluster_ci_95": [
+                -0.08138020833333333,
+                0.046875
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.018229166666666668,
+              "seed_cluster_ci_95": [
+                0.005859375,
+                0.030598958333333332
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.005208333333333333,
+              "seed_cluster_ci_95": [
+                -0.017578125,
+                0.028645833333333332
+              ]
+            },
+            "low_support_frames": {
+              "delta": -0.09440104166666667,
+              "seed_cluster_ci_95": [
+                -0.5078125,
+                0.321012369791666
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.005859375,
+              "seed_cluster_ci_95": [
+                -0.01953125,
+                0.0078125
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.0026041666666666665,
+              "seed_cluster_ci_95": [
+                -0.007161458333333333,
+                0.001953125
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.13870491355343703,
+              "seed_cluster_ci_95": [
+                -0.5762909980109745,
+                0.2829152868851552
+              ]
+            }
+          }
+        },
+        "fixed_boost_minus_current_regrasp": {
+          "drops_avoided": 1,
+          "new_drops": 4,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": 0.001953125,
+              "seed_cluster_ci_95": [
+                -0.0006510416666666666,
+                0.005208333333333333
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": 0.024739583333333332,
+              "seed_cluster_ci_95": [
+                -0.008463541666666666,
+                0.059244791666666664
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.010416666666666666,
+              "seed_cluster_ci_95": [
+                0.0006510416666666666,
+                0.020833333333333332
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.001953125,
+              "seed_cluster_ci_95": [
+                -0.015625,
+                0.01953125
+              ]
+            },
+            "low_support_frames": {
+              "delta": 0.11458333333333333,
+              "seed_cluster_ci_95": [
+                -0.077490234375,
+                0.3151204427083331
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.004557291666666667,
+              "seed_cluster_ci_95": [
+                -0.012369791666666666,
+                0.0032552083333333335
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.005208333333333333,
+                0.001953125
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.14623864877804313,
+              "seed_cluster_ci_95": [
+                -0.054580238057855696,
+                0.3537717555723499
+              ]
+            }
+          }
+        },
+        "directed_boost_minus_fixed_boost": {
+          "drops_avoided": 22,
+          "new_drops": 9,
+          "changed_boost_digit_when_both_boost": 1246,
+          "effects": {
+            "dropped": {
+              "delta": -0.008463541666666666,
+              "seed_cluster_ci_95": [
+                -0.015625,
+                -0.001953125
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": -0.040364583333333336,
+              "seed_cluster_ci_95": [
+                -0.10286458333333333,
+                0.020182291666666668
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.0078125,
+              "seed_cluster_ci_95": [
+                -0.00390625,
+                0.01953125
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.0032552083333333335,
+              "seed_cluster_ci_95": [
+                -0.018229166666666668,
+                0.024739583333333332
+              ]
+            },
+            "low_support_frames": {
+              "delta": -0.208984375,
+              "seed_cluster_ci_95": [
+                -0.6100748697916666,
+                0.18881835937499977
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.014322916666666666,
+                0.01171875
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.005859375,
+                0.0032552083333333335
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.28494356233148016,
+              "seed_cluster_ci_95": [
+                -0.6747276156564052,
+                0.1170844062150553
+              ]
+            }
+          }
+        }
+      }
+    },
+    "upward": {
+      "outcomes": {
+        "current_regrasp": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 279,
+          "recovered_by_deadline": 270,
+          "recovery_and_goal": 169,
+          "mean_final_yaw_error_deg": 9.942342901619002,
+          "ramp_completed": 421,
+          "dropped_without_completing_ramp": 279,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 505,
+          "low_support_frames_after_alarm": 5204,
+          "boosts": 0,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 0,
+            "lf": 0
+          },
+          "tactile_targets": 28,
+          "geometry_targets": 526
+        },
+        "fixed_boost": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 281,
+          "recovered_by_deadline": 267,
+          "recovery_and_goal": 169,
+          "mean_final_yaw_error_deg": 10.151906538176574,
+          "ramp_completed": 425,
+          "dropped_without_completing_ramp": 281,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 501,
+          "low_support_frames_after_alarm": 5207,
+          "boosts": 768,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 768,
+            "lf": 0
+          },
+          "tactile_targets": 28,
+          "geometry_targets": 526
+        },
+        "directed_boost": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 269,
+          "recovered_by_deadline": 269,
+          "recovery_and_goal": 164,
+          "mean_final_yaw_error_deg": 9.965319703613684,
+          "ramp_completed": 436,
+          "dropped_without_completing_ramp": 269,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 497,
+          "low_support_frames_after_alarm": 5094,
+          "boosts": 768,
+          "boost_digit_counts": {
+            "th": 534,
+            "ff": 20,
+            "mf": 0,
+            "rf": 214,
+            "lf": 0
+          },
+          "tactile_targets": 28,
+          "geometry_targets": 526
+        }
+      },
+      "contrasts": {
+        "directed_boost_minus_current_regrasp": {
+          "drops_avoided": 14,
+          "new_drops": 4,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": -0.013020833333333334,
+              "seed_cluster_ci_95": [
+                -0.024739583333333332,
+                -0.0026041666666666665
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": -0.14322916666666666,
+              "seed_cluster_ci_95": [
+                -0.2265625,
+                -0.0625
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.006510416666666667,
+              "seed_cluster_ci_95": [
+                -0.006510416666666667,
+                0.01953125
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": -0.010416666666666666,
+              "seed_cluster_ci_95": [
+                -0.037760416666666664,
+                0.016927083333333332
+              ]
+            },
+            "low_support_frames": {
+              "delta": -0.8997395833333334,
+              "seed_cluster_ci_95": [
+                -1.44921875,
+                -0.3775716145833338
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.014322916666666666,
+                0.01171875
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.006510416666666667,
+              "seed_cluster_ci_95": [
+                -0.013020833333333334,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.02297680199468255,
+              "seed_cluster_ci_95": [
+                -0.6346481108116668,
+                0.7038158210649804
+              ]
+            }
+          }
+        },
+        "fixed_boost_minus_current_regrasp": {
+          "drops_avoided": 1,
+          "new_drops": 3,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": 0.0026041666666666665,
+              "seed_cluster_ci_95": [
+                -0.0026041666666666665,
+                0.0078125
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": 0.00390625,
+              "seed_cluster_ci_95": [
+                -0.044270833333333336,
+                0.052115885416666195
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.006510416666666667,
+              "seed_cluster_ci_95": [
+                -0.00390625,
+                0.018229166666666668
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": -0.005208333333333333,
+              "seed_cluster_ci_95": [
+                -0.024739583333333332,
+                0.014322916666666666
+              ]
+            },
+            "low_support_frames": {
+              "delta": 0.00390625,
+              "seed_cluster_ci_95": [
+                -0.265625,
+                0.2825520833333333
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.00390625,
+              "seed_cluster_ci_95": [
+                -0.014322916666666666,
+                0.006510416666666667
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                -0.006510416666666667,
+                0.006510416666666667
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.2095636365575718,
+              "seed_cluster_ci_95": [
+                -0.16938893733511412,
+                0.5892988856695183
+              ]
+            }
+          }
+        },
+        "directed_boost_minus_fixed_boost": {
+          "drops_avoided": 15,
+          "new_drops": 3,
+          "changed_boost_digit_when_both_boost": 554,
+          "effects": {
+            "dropped": {
+              "delta": -0.015625,
+              "seed_cluster_ci_95": [
+                -0.02734375,
+                -0.005208333333333333
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": -0.14713541666666666,
+              "seed_cluster_ci_95": [
+                -0.23046875,
+                -0.06770833333333333
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                -0.01171875,
+                0.010416666666666666
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": -0.005208333333333333,
+              "seed_cluster_ci_95": [
+                -0.026041666666666668,
+                0.015625
+              ]
+            },
+            "low_support_frames": {
+              "delta": -0.9036458333333334,
+              "seed_cluster_ci_95": [
+                -1.4427083333333333,
+                -0.3841145833333333
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": 0.0026041666666666665,
+              "seed_cluster_ci_95": [
+                -0.009114583333333334,
+                0.014322916666666666
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.006510416666666667,
+              "seed_cluster_ci_95": [
+                -0.014322916666666666,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.18658683456288924,
+              "seed_cluster_ci_95": [
+                -0.7807326219446841,
+                0.44379201287991166
+              ]
+            }
+          }
+        }
+      }
+    },
+    "outward": {
+      "outcomes": {
+        "current_regrasp": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 188,
+          "recovered_by_deadline": 434,
+          "recovery_and_goal": 12,
+          "mean_final_yaw_error_deg": 21.661942070868577,
+          "ramp_completed": 560,
+          "dropped_without_completing_ramp": 188,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 492,
+          "low_support_frames_after_alarm": 3169,
+          "boosts": 0,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 0,
+            "lf": 0
+          },
+          "tactile_targets": 31,
+          "geometry_targets": 676
+        },
+        "fixed_boost": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 189,
+          "recovered_by_deadline": 430,
+          "recovery_and_goal": 10,
+          "mean_final_yaw_error_deg": 21.744855731867087,
+          "ramp_completed": 558,
+          "dropped_without_completing_ramp": 189,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 499,
+          "low_support_frames_after_alarm": 3204,
+          "boosts": 768,
+          "boost_digit_counts": {
+            "th": 0,
+            "ff": 0,
+            "mf": 0,
+            "rf": 768,
+            "lf": 0
+          },
+          "tactile_targets": 31,
+          "geometry_targets": 676
+        },
+        "directed_boost": {
+          "episodes": 768,
+          "alarms": 768,
+          "complete_alarm_windows": 768,
+          "dropped": 188,
+          "recovered_by_deadline": 426,
+          "recovery_and_goal": 13,
+          "mean_final_yaw_error_deg": 21.361555441767013,
+          "ramp_completed": 554,
+          "dropped_without_completing_ramp": 188,
+          "resumed_after_confirmed_drop": 0,
+          "losses_after_pulse": 508,
+          "low_support_frames_after_alarm": 3255,
+          "boosts": 768,
+          "boost_digit_counts": {
+            "th": 16,
+            "ff": 469,
+            "mf": 207,
+            "rf": 76,
+            "lf": 0
+          },
+          "tactile_targets": 31,
+          "geometry_targets": 676
+        }
+      },
+      "contrasts": {
+        "directed_boost_minus_current_regrasp": {
+          "drops_avoided": 7,
+          "new_drops": 7,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": 0.0,
+              "seed_cluster_ci_95": [
+                -0.009114583333333334,
+                0.009114583333333334
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": 0.11197916666666667,
+              "seed_cluster_ci_95": [
+                0.024739583333333332,
+                0.20182291666666666
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.029947916666666668,
+              "seed_cluster_ci_95": [
+                0.009114583333333334,
+                0.052083333333333336
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.020833333333333332,
+              "seed_cluster_ci_95": [
+                -0.014322916666666666,
+                0.055989583333333336
+              ]
+            },
+            "low_support_frames": {
+              "delta": 0.7109375,
+              "seed_cluster_ci_95": [
+                0.15621744791666667,
+                1.2838867187499996
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.010416666666666666,
+              "seed_cluster_ci_95": [
+                -0.033854166666666664,
+                0.013020833333333334
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.00390625,
+                0.006510416666666667
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.3003866291015566,
+              "seed_cluster_ci_95": [
+                -0.787185306575756,
+                0.17972282656146
+              ]
+            }
+          }
+        },
+        "fixed_boost_minus_current_regrasp": {
+          "drops_avoided": 0,
+          "new_drops": 1,
+          "changed_boost_digit_when_both_boost": 0,
+          "effects": {
+            "dropped": {
+              "delta": 0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.00390625
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": 0.045572916666666664,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.09765625
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.014322916666666666,
+              "seed_cluster_ci_95": [
+                0.0,
+                0.028645833333333332
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.009114583333333334,
+              "seed_cluster_ci_95": [
+                -0.016927083333333332,
+                0.03515625
+              ]
+            },
+            "low_support_frames": {
+              "delta": 0.22526041666666666,
+              "seed_cluster_ci_95": [
+                -0.03388671874999999,
+                0.49873046874999954
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.005208333333333333,
+              "seed_cluster_ci_95": [
+                -0.016927083333333332,
+                0.006510416666666667
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": -0.0026041666666666665,
+              "seed_cluster_ci_95": [
+                -0.006510416666666667,
+                0.0
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": 0.0829136609985145,
+              "seed_cluster_ci_95": [
+                -0.14634216534425107,
+                0.30670087465790363
+              ]
+            }
+          }
+        },
+        "directed_boost_minus_fixed_boost": {
+          "drops_avoided": 7,
+          "new_drops": 6,
+          "changed_boost_digit_when_both_boost": 692,
+          "effects": {
+            "dropped": {
+              "delta": -0.0013020833333333333,
+              "seed_cluster_ci_95": [
+                -0.010416666666666666,
+                0.0078125
+              ]
+            },
+            "low_support_frames_after_alarm": {
+              "delta": 0.06640625,
+              "seed_cluster_ci_95": [
+                -0.01953125,
+                0.15237630208333286
+              ]
+            },
+            "lost_after_alarm_window": {
+              "delta": 0.015625,
+              "seed_cluster_ci_95": [
+                -0.00390625,
+                0.036458333333333336
+              ]
+            },
+            "losses_after_pulse": {
+              "delta": 0.01171875,
+              "seed_cluster_ci_95": [
+                -0.020833333333333332,
+                0.045572916666666664
+              ]
+            },
+            "low_support_frames": {
+              "delta": 0.4856770833333333,
+              "seed_cluster_ci_95": [
+                -0.055989583333333336,
+                1.0312825520833329
+              ]
+            },
+            "recovered_by_deadline": {
+              "delta": -0.005208333333333333,
+              "seed_cluster_ci_95": [
+                -0.028645833333333332,
+                0.016959635416666192
+              ]
+            },
+            "recovery_and_goal": {
+              "delta": 0.00390625,
+              "seed_cluster_ci_95": [
+                -0.0013020833333333333,
+                0.010416666666666666
+              ]
+            },
+            "final_yaw_error_deg": {
+              "delta": -0.3833002901000711,
+              "seed_cluster_ci_95": [
+                -0.8459512092439969,
+                0.07972501194476
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "by_coefficient": {
+    "0.65": {
+      "results": {
+        "disturbed": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 213,
+              "recovered_by_deadline": 187,
+              "recovery_and_goal": 56,
+              "mean_final_yaw_error_deg": 13.141224516068204,
+              "ramp_completed": 264,
+              "dropped_without_completing_ramp": 213,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 377,
+              "low_support_frames_after_alarm": 3367,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 16,
+              "geometry_targets": 419
+            },
+            "fixed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 216,
+              "recovered_by_deadline": 182,
+              "recovery_and_goal": 54,
+              "mean_final_yaw_error_deg": 13.393216082559263,
+              "ramp_completed": 267,
+              "dropped_without_completing_ramp": 216,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 372,
+              "low_support_frames_after_alarm": 3383,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 512,
+                "lf": 0
+              },
+              "tactile_targets": 16,
+              "geometry_targets": 419
+            },
+            "directed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 211,
+              "recovered_by_deadline": 187,
+              "recovery_and_goal": 54,
+              "mean_final_yaw_error_deg": 13.363087763857447,
+              "ramp_completed": 270,
+              "dropped_without_completing_ramp": 211,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 389,
+              "low_support_frames_after_alarm": 3381,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 192,
+                "ff": 172,
+                "mf": 67,
+                "rf": 81,
+                "lf": 0
+              },
+              "tactile_targets": 16,
+              "geometry_targets": 419
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 8,
+              "new_drops": 6,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.009765625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.02734375,
+                  "seed_cluster_ci_95": [
+                    -0.08984375,
+                    0.14453125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.03125,
+                  "seed_cluster_ci_95": [
+                    0.009765625,
+                    0.0546875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.0234375,
+                  "seed_cluster_ci_95": [
+                    -0.023486328124999983,
+                    0.0703125
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.23046875,
+                  "seed_cluster_ci_95": [
+                    -0.95703125,
+                    0.51171875
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.025390625,
+                    0.025390625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.013671875,
+                    0.005859375
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.2218632477892415,
+                  "seed_cluster_ci_95": [
+                    -0.2348080870362192,
+                    0.6967774142005092
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 3,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.005859375,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.013671875
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.03125,
+                  "seed_cluster_ci_95": [
+                    -0.048828125,
+                    0.11328125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.03125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.044921875,
+                    0.0234375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.06640625,
+                  "seed_cluster_ci_95": [
+                    -0.33793945312499996,
+                    0.490234375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.02734375,
+                    0.0078125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.2519915664910577,
+                  "seed_cluster_ci_95": [
+                    -0.012073543984637215,
+                    0.5521544169910007
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 10,
+              "new_drops": 5,
+              "changed_boost_digit_when_both_boost": 431,
+              "effects": {
+                "dropped": {
+                  "delta": -0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.025390625,
+                    0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.123046875,
+                    0.1171875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.021484375,
+                  "seed_cluster_ci_95": [
+                    0.001953125,
+                    0.04296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.033203125,
+                  "seed_cluster_ci_95": [
+                    -0.005859375,
+                    0.072265625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.296875,
+                  "seed_cluster_ci_95": [
+                    -0.957080078125,
+                    0.353515625
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.03515625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.0078125
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.030128318701816204,
+                  "seed_cluster_ci_95": [
+                    -0.49959373756201475,
+                    0.45022135778353534
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "upward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 115,
+              "recovered_by_deadline": 77,
+              "recovery_and_goal": 49,
+              "mean_final_yaw_error_deg": 5.875802831857494,
+              "ramp_completed": 107,
+              "dropped_without_completing_ramp": 115,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 182,
+              "low_support_frames_after_alarm": 1952,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 7,
+              "geometry_targets": 183
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 117,
+              "recovered_by_deadline": 75,
+              "recovery_and_goal": 48,
+              "mean_final_yaw_error_deg": 6.1425606303150655,
+              "ramp_completed": 110,
+              "dropped_without_completing_ramp": 117,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 181,
+              "low_support_frames_after_alarm": 1962,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 7,
+              "geometry_targets": 183
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 112,
+              "recovered_by_deadline": 77,
+              "recovery_and_goal": 47,
+              "mean_final_yaw_error_deg": 6.399280735544874,
+              "ramp_completed": 116,
+              "dropped_without_completing_ramp": 112,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 183,
+              "low_support_frames_after_alarm": 1926,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 186,
+                "ff": 4,
+                "mf": 0,
+                "rf": 66,
+                "lf": 0
+              },
+              "tactile_targets": 7,
+              "geometry_targets": 183
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 5,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.03125,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.1015625,
+                  "seed_cluster_ci_95": [
+                    -0.2265625,
+                    0.015625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.03515625
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.05078125,
+                    0.0546875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -1.125,
+                  "seed_cluster_ci_95": [
+                    -2.05078125,
+                    -0.2577148437500014
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.01953125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.523477903687379,
+                  "seed_cluster_ci_95": [
+                    -0.014237573027776935,
+                    1.162365008072713
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.01953125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.0390625,
+                  "seed_cluster_ci_95": [
+                    -0.078125,
+                    0.15234375
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.03125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.03515625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.0625,
+                  "seed_cluster_ci_95": [
+                    -0.6602539062499999,
+                    0.5196289062499986
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.02734375,
+                    0.01171875
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.26675779845757097,
+                  "seed_cluster_ci_95": [
+                    0.08744074087709157,
+                    0.48967973974755796
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 7,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 190,
+              "effects": {
+                "dropped": {
+                  "delta": -0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.140625,
+                  "seed_cluster_ci_95": [
+                    -0.28515625,
+                    -0.00390625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.0234375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.02734375,
+                    0.04296875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -1.0625,
+                  "seed_cluster_ci_95": [
+                    -1.90244140625,
+                    -0.26171875
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.03125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.25672010522980804,
+                  "seed_cluster_ci_95": [
+                    -0.24000729797242257,
+                    0.8461399411608931
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "outward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 98,
+              "recovered_by_deadline": 110,
+              "recovery_and_goal": 7,
+              "mean_final_yaw_error_deg": 20.406646200278914,
+              "ramp_completed": 157,
+              "dropped_without_completing_ramp": 98,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 195,
+              "low_support_frames_after_alarm": 1415,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 9,
+              "geometry_targets": 236
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 99,
+              "recovered_by_deadline": 107,
+              "recovery_and_goal": 6,
+              "mean_final_yaw_error_deg": 20.64387153480346,
+              "ramp_completed": 157,
+              "dropped_without_completing_ramp": 99,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 191,
+              "low_support_frames_after_alarm": 1421,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 9,
+              "geometry_targets": 236
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 99,
+              "recovered_by_deadline": 110,
+              "recovery_and_goal": 7,
+              "mean_final_yaw_error_deg": 20.326894792170016,
+              "ramp_completed": 154,
+              "dropped_without_completing_ramp": 99,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 206,
+              "low_support_frames_after_alarm": 1455,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 6,
+                "ff": 168,
+                "mf": 67,
+                "rf": 15,
+                "lf": 0
+              },
+              "tactile_targets": 9,
+              "geometry_targets": 236
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 3,
+              "new_drops": 4,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.0234375
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.15625,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.35546875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.05078125,
+                  "seed_cluster_ci_95": [
+                    0.01171875,
+                    0.08984375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.04296875,
+                  "seed_cluster_ci_95": [
+                    -0.03134765624999997,
+                    0.12109375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.6640625,
+                  "seed_cluster_ci_95": [
+                    -0.43759765624999997,
+                    1.7696289062499986
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.046875,
+                    0.046875
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.015625
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.07975140810889603,
+                  "seed_cluster_ci_95": [
+                    -0.7541194125964262,
+                    0.6034969625273293
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.01171875
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.0234375,
+                  "seed_cluster_ci_95": [
+                    -0.08984375,
+                    0.14453125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.04296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.078125,
+                    0.0390625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.1953125,
+                  "seed_cluster_ci_95": [
+                    -0.3203125,
+                    0.80859375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.01572265624999858
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.23722533452454442,
+                  "seed_cluster_ci_95": [
+                    -0.2402737006757259,
+                    0.7912208092079211
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 3,
+              "new_drops": 3,
+              "changed_boost_digit_when_both_boost": 241,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.01953125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.1328125,
+                  "seed_cluster_ci_95": [
+                    -0.046875,
+                    0.3165039062499986
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0390625,
+                  "seed_cluster_ci_95": [
+                    0.00390625,
+                    0.07421875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.05859375,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.12890625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.46875,
+                  "seed_cluster_ci_95": [
+                    -0.5625976562499999,
+                    1.5118164062499986
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.05859375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.01953125
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.31697674263344044,
+                  "seed_cluster_ci_95": [
+                    -1.085961506093577,
+                    0.4047483128282662
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "audit": {
+        "trials": 1536,
+        "frames": 132096,
+        "verified_prefixes": 1024,
+        "identical_doses_and_digits": 81,
+        "replays": 6,
+        "archived_replays": 4
+      }
+    },
+    "1.00": {
+      "results": {
+        "disturbed": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 143,
+              "recovered_by_deadline": 235,
+              "recovery_and_goal": 62,
+              "mean_final_yaw_error_deg": 15.142353249450597,
+              "ramp_completed": 336,
+              "dropped_without_completing_ramp": 143,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 312,
+              "low_support_frames_after_alarm": 2710,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 21,
+              "geometry_targets": 398
+            },
+            "fixed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 143,
+              "recovered_by_deadline": 236,
+              "recovery_and_goal": 62,
+              "mean_final_yaw_error_deg": 15.321807239099083,
+              "ramp_completed": 337,
+              "dropped_without_completing_ramp": 143,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 318,
+              "low_support_frames_after_alarm": 2712,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 512,
+                "lf": 0
+              },
+              "tactile_targets": 21,
+              "geometry_targets": 398
+            },
+            "directed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 142,
+              "recovered_by_deadline": 236,
+              "recovery_and_goal": 61,
+              "mean_final_yaw_error_deg": 15.253323096246854,
+              "ramp_completed": 335,
+              "dropped_without_completing_ramp": 142,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 307,
+              "low_support_frames_after_alarm": 2688,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 180,
+                "ff": 165,
+                "mf": 69,
+                "rf": 98,
+                "lf": 0
+              },
+              "tactile_targets": 21,
+              "geometry_targets": 398
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 5,
+              "new_drops": 4,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.013671875,
+                    0.009765625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.04296875,
+                  "seed_cluster_ci_95": [
+                    -0.16015625,
+                    0.072265625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.017578125,
+                    0.021484375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.009765625,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.0234375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.123046875,
+                  "seed_cluster_ci_95": [
+                    -0.564501953125,
+                    0.8359375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.0234375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.005859375,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.1109698467962556,
+                  "seed_cluster_ci_95": [
+                    -0.8529064941135082,
+                    1.1044710916179985
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 1,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.005859375,
+                    0.005859375
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.048828125,
+                    0.052734375
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.005859375,
+                    0.021484375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.03515625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.130859375,
+                  "seed_cluster_ci_95": [
+                    -0.146484375,
+                    0.427734375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.015625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.0078125
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.1794539896484862,
+                  "seed_cluster_ci_95": [
+                    -0.4286550447363247,
+                    0.7987849237363989
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 4,
+              "new_drops": 3,
+              "changed_boost_digit_when_both_boost": 414,
+              "effects": {
+                "dropped": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.046875,
+                  "seed_cluster_ci_95": [
+                    -0.15625,
+                    0.0625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": -0.005859375,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.00981445312499929
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.021484375,
+                  "seed_cluster_ci_95": [
+                    -0.05078125,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.699267578125,
+                    0.6797363281249993
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.021484375,
+                    0.021484375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.00390625
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.06848414285223059,
+                  "seed_cluster_ci_95": [
+                    -0.9060512085852563,
+                    0.8234412752515591
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "upward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 88,
+              "recovered_by_deadline": 87,
+              "recovery_and_goal": 57,
+              "mean_final_yaw_error_deg": 8.54827639175308,
+              "ramp_completed": 144,
+              "dropped_without_completing_ramp": 88,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 163,
+              "low_support_frames_after_alarm": 1709,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 11,
+              "geometry_targets": 174
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 88,
+              "recovered_by_deadline": 88,
+              "recovery_and_goal": 58,
+              "mean_final_yaw_error_deg": 9.00387097851868,
+              "ramp_completed": 146,
+              "dropped_without_completing_ramp": 88,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 162,
+              "low_support_frames_after_alarm": 1699,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 11,
+              "geometry_targets": 174
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 86,
+              "recovered_by_deadline": 88,
+              "recovery_and_goal": 56,
+              "mean_final_yaw_error_deg": 9.393230961071868,
+              "ramp_completed": 147,
+              "dropped_without_completing_ramp": 86,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 155,
+              "low_support_frames_after_alarm": 1656,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 177,
+                "ff": 8,
+                "mf": 0,
+                "rf": 71,
+                "lf": 0
+              },
+              "tactile_targets": 11,
+              "geometry_targets": 174
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 4,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.02734375,
+                    0.01171875
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.20703125,
+                  "seed_cluster_ci_95": [
+                    -0.375,
+                    -0.046875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": -0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.0078125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.03125,
+                  "seed_cluster_ci_95": [
+                    -0.078125,
+                    0.015625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -1.23828125,
+                  "seed_cluster_ci_95": [
+                    -2.28125,
+                    -0.3045898437500014
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.03125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.8449545693187888,
+                  "seed_cluster_ci_95": [
+                    -0.735456567744324,
+                    2.5832916674229423
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 1,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.01171875
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.0390625,
+                  "seed_cluster_ci_95": [
+                    -0.125,
+                    0.03125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.01953125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.03125
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.07421875,
+                  "seed_cluster_ci_95": [
+                    -0.48828125,
+                    0.30859375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.0234375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.015625
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.4555945867655995,
+                  "seed_cluster_ci_95": [
+                    -0.6662704108064063,
+                    1.6533533063270585
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 3,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 185,
+              "effects": {
+                "dropped": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.16796875,
+                  "seed_cluster_ci_95": [
+                    -0.328125,
+                    -0.02333984375000142
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": -0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.00390625
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.02734375,
+                  "seed_cluster_ci_95": [
+                    -0.0703125,
+                    0.01171875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -1.1640625,
+                  "seed_cluster_ci_95": [
+                    -2.23046875,
+                    -0.22255859375000142
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0234375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.38935998255318927,
+                  "seed_cluster_ci_95": [
+                    -1.0232576996496934,
+                    1.9654157727207333
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "outward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 55,
+              "recovered_by_deadline": 148,
+              "recovery_and_goal": 5,
+              "mean_final_yaw_error_deg": 21.736430107148117,
+              "ramp_completed": 192,
+              "dropped_without_completing_ramp": 55,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 149,
+              "low_support_frames_after_alarm": 1001,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 224
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 55,
+              "recovered_by_deadline": 148,
+              "recovery_and_goal": 4,
+              "mean_final_yaw_error_deg": 21.63974349967949,
+              "ramp_completed": 191,
+              "dropped_without_completing_ramp": 55,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 156,
+              "low_support_frames_after_alarm": 1013,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 224
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 56,
+              "recovered_by_deadline": 148,
+              "recovery_and_goal": 5,
+              "mean_final_yaw_error_deg": 21.11341523142184,
+              "ramp_completed": 188,
+              "dropped_without_completing_ramp": 56,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 152,
+              "low_support_frames_after_alarm": 1032,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 3,
+                "ff": 157,
+                "mf": 69,
+                "rf": 27,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 224
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 1,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.01953125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.12109375,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.26953125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.05078125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.03125,
+                    0.0546875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 1.484375,
+                  "seed_cluster_ci_95": [
+                    0.51953125,
+                    2.50390625
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.03515625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.6230148757262776,
+                  "seed_cluster_ci_95": [
+                    -1.5362608634019626,
+                    0.2327301642605828
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.046875,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.11328125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.015625,
+                  "seed_cluster_ci_95": [
+                    0.00390625,
+                    0.03125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.02734375,
+                  "seed_cluster_ci_95": [
+                    -0.00390625,
+                    0.0625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.3359375,
+                  "seed_cluster_ci_95": [
+                    -0.09375,
+                    0.81640625
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.015625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.09668660746862712,
+                  "seed_cluster_ci_95": [
+                    -0.5902079258497562,
+                    0.24550252486119434
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 1,
+              "new_drops": 2,
+              "changed_boost_digit_when_both_boost": 229,
+              "effects": {
+                "dropped": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.0078125,
+                    0.01953125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.07421875,
+                  "seed_cluster_ci_95": [
+                    -0.06640625,
+                    0.21875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.02744140624999858
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.05859375,
+                    0.0234375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 1.1484375,
+                  "seed_cluster_ci_95": [
+                    0.27333984375000003,
+                    2.0625976562499986
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.03515625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.01171875
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.5263282682576504,
+                  "seed_cluster_ci_95": [
+                    -1.2493045563003435,
+                    0.24563000900411355
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "audit": {
+        "trials": 1536,
+        "frames": 132096,
+        "verified_prefixes": 1024,
+        "identical_doses_and_digits": 98,
+        "replays": 6,
+        "archived_replays": 0
+      }
+    },
+    "1.35": {
+      "results": {
+        "disturbed": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 111,
+              "recovered_by_deadline": 282,
+              "recovery_and_goal": 63,
+              "mean_final_yaw_error_deg": 19.12284969321256,
+              "ramp_completed": 381,
+              "dropped_without_completing_ramp": 111,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 308,
+              "low_support_frames_after_alarm": 2296,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 22,
+              "geometry_targets": 385
+            },
+            "fixed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 111,
+              "recovered_by_deadline": 279,
+              "recovery_and_goal": 63,
+              "mean_final_yaw_error_deg": 19.130120083407146,
+              "ramp_completed": 379,
+              "dropped_without_completing_ramp": 111,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 310,
+              "low_support_frames_after_alarm": 2316,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 512,
+                "lf": 0
+              },
+              "tactile_targets": 22,
+              "geometry_targets": 385
+            },
+            "directed_boost": {
+              "episodes": 512,
+              "alarms": 512,
+              "complete_alarm_windows": 512,
+              "dropped": 104,
+              "recovered_by_deadline": 272,
+              "recovery_and_goal": 62,
+              "mean_final_yaw_error_deg": 18.37390185796675,
+              "ramp_completed": 385,
+              "dropped_without_completing_ramp": 104,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 309,
+              "low_support_frames_after_alarm": 2280,
+              "boosts": 512,
+              "boost_digit_counts": {
+                "th": 178,
+                "ff": 152,
+                "mf": 71,
+                "rf": 111,
+                "lf": 0
+              },
+              "tactile_targets": 22,
+              "geometry_targets": 385
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 8,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.013671875,
+                  "seed_cluster_ci_95": [
+                    -0.025390625,
+                    -0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.03125,
+                  "seed_cluster_ci_95": [
+                    -0.123046875,
+                    0.052734375
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.021484375,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.04296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.029296875,
+                    0.03125
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.17578125,
+                  "seed_cluster_ci_95": [
+                    -0.710986328125,
+                    0.3242675781249993
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.001953125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.005859375
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.7489478352458082,
+                  "seed_cluster_ci_95": [
+                    -1.547204184468142,
+                    0.03405387066286646
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.0390625,
+                  "seed_cluster_ci_95": [
+                    0.001953125,
+                    0.078125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.013671875,
+                  "seed_cluster_ci_95": [
+                    -0.001953125,
+                    0.03125
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.02734375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.146484375,
+                  "seed_cluster_ci_95": [
+                    -0.0703125,
+                    0.365234375
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.005859375,
+                  "seed_cluster_ci_95": [
+                    -0.013671875,
+                    0.0
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.005859375,
+                    0.005859375
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.00727039019458553,
+                  "seed_cluster_ci_95": [
+                    -0.1338082033460183,
+                    0.13308674290246317
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 8,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 401,
+              "effects": {
+                "dropped": {
+                  "delta": -0.013671875,
+                  "seed_cluster_ci_95": [
+                    -0.025390625,
+                    -0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.0703125,
+                  "seed_cluster_ci_95": [
+                    -0.15434570312499998,
+                    0.0078125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.013671875,
+                    0.029296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.03125
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.322265625,
+                  "seed_cluster_ci_95": [
+                    -0.830078125,
+                    0.16796875
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.013671875,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.005859375
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.001953125,
+                  "seed_cluster_ci_95": [
+                    -0.009765625,
+                    0.005859375
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.7562182254403937,
+                  "seed_cluster_ci_95": [
+                    -1.53542424783379,
+                    0.014397512247876993
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "upward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 76,
+              "recovered_by_deadline": 106,
+              "recovery_and_goal": 63,
+              "mean_final_yaw_error_deg": 15.40294948124643,
+              "ramp_completed": 170,
+              "dropped_without_completing_ramp": 76,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 160,
+              "low_support_frames_after_alarm": 1543,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 169
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 76,
+              "recovered_by_deadline": 104,
+              "recovery_and_goal": 63,
+              "mean_final_yaw_error_deg": 15.309288005695976,
+              "ramp_completed": 169,
+              "dropped_without_completing_ramp": 76,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 158,
+              "low_support_frames_after_alarm": 1546,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 169
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 71,
+              "recovered_by_deadline": 104,
+              "recovery_and_goal": 61,
+              "mean_final_yaw_error_deg": 14.103447414224311,
+              "ramp_completed": 173,
+              "dropped_without_completing_ramp": 71,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 159,
+              "low_support_frames_after_alarm": 1512,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 171,
+                "ff": 8,
+                "mf": 0,
+                "rf": 77,
+                "lf": 0
+              },
+              "tactile_targets": 10,
+              "geometry_targets": 169
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 5,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    -0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.12109375,
+                  "seed_cluster_ci_95": [
+                    -0.26953125,
+                    0.0
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.0234375,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.046875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.04296875,
+                    0.03515625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.3359375,
+                  "seed_cluster_ci_95": [
+                    -1.00390625,
+                    0.3203125
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.03125,
+                    0.015625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0078125
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -1.2995020670221202,
+                  "seed_cluster_ci_95": [
+                    -2.5526696322791316,
+                    -0.08992518780899317
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.0625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.00390625,
+                    0.02734375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.0234375
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.1484375,
+                  "seed_cluster_ci_95": [
+                    -0.23046875,
+                    0.5390625
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.0
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.01171875
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.09366147555045512,
+                  "seed_cluster_ci_95": [
+                    -0.3542071805196885,
+                    0.12183914547093444
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 5,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 179,
+              "effects": {
+                "dropped": {
+                  "delta": -0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    -0.00390625
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.1328125,
+                  "seed_cluster_ci_95": [
+                    -0.27734375,
+                    -0.01171875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01171875,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.03515625
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.03515625,
+                    0.04296875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.484375,
+                  "seed_cluster_ci_95": [
+                    -1.11328125,
+                    0.10546875
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    -0.01953125,
+                    0.01953125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0078125
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -1.205840591471665,
+                  "seed_cluster_ci_95": [
+                    -2.3944275669005317,
+                    -0.024211823083980642
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "outward": {
+          "outcomes": {
+            "current_regrasp": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 35,
+              "recovered_by_deadline": 176,
+              "recovery_and_goal": 0,
+              "mean_final_yaw_error_deg": 22.84274990517869,
+              "ramp_completed": 211,
+              "dropped_without_completing_ramp": 35,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 148,
+              "low_support_frames_after_alarm": 753,
+              "boosts": 0,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 0,
+                "lf": 0
+              },
+              "tactile_targets": 12,
+              "geometry_targets": 216
+            },
+            "fixed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 35,
+              "recovered_by_deadline": 175,
+              "recovery_and_goal": 0,
+              "mean_final_yaw_error_deg": 22.950952161118316,
+              "ramp_completed": 210,
+              "dropped_without_completing_ramp": 35,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 152,
+              "low_support_frames_after_alarm": 770,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 0,
+                "ff": 0,
+                "mf": 0,
+                "rf": 256,
+                "lf": 0
+              },
+              "tactile_targets": 12,
+              "geometry_targets": 216
+            },
+            "directed_boost": {
+              "episodes": 256,
+              "alarms": 256,
+              "complete_alarm_windows": 256,
+              "dropped": 33,
+              "recovered_by_deadline": 168,
+              "recovery_and_goal": 1,
+              "mean_final_yaw_error_deg": 22.644356301709195,
+              "ramp_completed": 212,
+              "dropped_without_completing_ramp": 33,
+              "resumed_after_confirmed_drop": 0,
+              "losses_after_pulse": 150,
+              "low_support_frames_after_alarm": 768,
+              "boosts": 256,
+              "boost_digit_counts": {
+                "th": 7,
+                "ff": 144,
+                "mf": 71,
+                "rf": 34,
+                "lf": 0
+              },
+              "tactile_targets": 12,
+              "geometry_targets": 216
+            }
+          },
+          "contrasts": {
+            "directed_boost_minus_current_regrasp": {
+              "drops_avoided": 3,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.05859375,
+                  "seed_cluster_ci_95": [
+                    -0.05859375,
+                    0.1796875
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.01953125,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.05859375
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.03125,
+                    0.046875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.85546875,
+                    0.796875
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.03125,
+                  "seed_cluster_ci_95": [
+                    -0.0703125,
+                    0.00390625
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.01171875
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.1983936034694963,
+                  "seed_cluster_ci_95": [
+                    -1.2477596984336345,
+                    0.7573301391054308
+                  ]
+                }
+              }
+            },
+            "fixed_boost_minus_current_regrasp": {
+              "drops_avoided": 0,
+              "new_drops": 0,
+              "changed_boost_digit_when_both_boost": 0,
+              "effects": {
+                "dropped": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": 0.06640625,
+                  "seed_cluster_ci_95": [
+                    0.01171875,
+                    0.125
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.04296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": 0.015625,
+                  "seed_cluster_ci_95": [
+                    -0.015625,
+                    0.046875
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": 0.14453125,
+                  "seed_cluster_ci_95": [
+                    -0.0390625,
+                    0.33203125
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.01171875,
+                    0.0
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.0,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": 0.10820225593962618,
+                  "seed_cluster_ci_95": [
+                    -0.010142526120136493,
+                    0.22072445306259922
+                  ]
+                }
+              }
+            },
+            "directed_boost_minus_fixed_boost": {
+              "drops_avoided": 3,
+              "new_drops": 1,
+              "changed_boost_digit_when_both_boost": 222,
+              "effects": {
+                "dropped": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.0234375,
+                    0.0078125
+                  ]
+                },
+                "low_support_frames_after_alarm": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.1171875,
+                    0.1015625
+                  ]
+                },
+                "lost_after_alarm_window": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    -0.03134765624999997,
+                    0.04296875
+                  ]
+                },
+                "losses_after_pulse": {
+                  "delta": -0.0078125,
+                  "seed_cluster_ci_95": [
+                    -0.05859375,
+                    0.0390625
+                  ]
+                },
+                "low_support_frames": {
+                  "delta": -0.16015625,
+                  "seed_cluster_ci_95": [
+                    -1.00390625,
+                    0.64453125
+                  ]
+                },
+                "recovered_by_deadline": {
+                  "delta": -0.02734375,
+                  "seed_cluster_ci_95": [
+                    -0.06640625,
+                    0.0078125
+                  ]
+                },
+                "recovery_and_goal": {
+                  "delta": 0.00390625,
+                  "seed_cluster_ci_95": [
+                    0.0,
+                    0.01171875
+                  ]
+                },
+                "final_yaw_error_deg": {
+                  "delta": -0.3065958594091225,
+                  "seed_cluster_ci_95": [
+                    -1.3741371765352166,
+                    0.6558099780762676
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "audit": {
+        "trials": 1536,
+        "frames": 132096,
+        "verified_prefixes": 1024,
+        "identical_doses_and_digits": 111,
+        "replays": 6,
+        "archived_replays": 0
+      }
+    }
+  },
+  "elapsed_seconds": 495.09809266697266
+}

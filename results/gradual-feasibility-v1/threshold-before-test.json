@@ -1,0 +1,257 @@
+{
+  "threshold": 0.9282246232032776,
+  "budget": {
+    "false_1_5": 1032,
+    "control_alarm": 40
+  },
+  "thresholds_examined": 3738,
+  "feasible_thresholds": 407,
+  "calibration": {
+    "episodes": 1536,
+    "eligible_losses": 690,
+    "reactive": {
+      "alarm": 1112,
+      "false_1_5": 1032,
+      "control_alarm": 40,
+      "post_pulse_hit_2_5": 50,
+      "strict_win": 0,
+      "extra_coverage": 0,
+      "before_or_at_pulse": 24
+    },
+    "tactile": {
+      "alarm": 378,
+      "false_1_5": 180,
+      "control_alarm": 39,
+      "post_pulse_hit_2_5": 84,
+      "strict_win": 0,
+      "extra_coverage": 1,
+      "before_or_at_pulse": 108
+    },
+    "opportunities": {
+      "post_pulse_2_5": 499,
+      "strict_window": 46,
+      "extra_coverage_window": 241
+    },
+    "advance_rate": 0.0,
+    "advance_seeds": 0,
+    "advance_ci_95": [
+      0.0,
+      0.0
+    ],
+    "strict_window_ci_95": [
+      0.037887350326216686,
+      0.10277777777777777
+    ],
+    "budget_passed": true,
+    "advance_to_control": false,
+    "by_profile": {
+      "control": {
+        "episodes": 384,
+        "eligible_losses": 0,
+        "reactive": {
+          "alarm": 40,
+          "false_1_5": 36,
+          "control_alarm": 40,
+          "post_pulse_hit_2_5": 0,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 0
+        },
+        "tactile": {
+          "alarm": 39,
+          "false_1_5": 27,
+          "control_alarm": 39,
+          "post_pulse_hit_2_5": 0,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 0
+        },
+        "opportunities": {
+          "post_pulse_2_5": 0,
+          "strict_window": 0,
+          "extra_coverage_window": 0
+        },
+        "advance_rate": null,
+        "advance_seeds": 0
+      },
+      "ramp": {
+        "episodes": 384,
+        "eligible_losses": 220,
+        "reactive": {
+          "alarm": 384,
+          "false_1_5": 346,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 28,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 8
+        },
+        "tactile": {
+          "alarm": 189,
+          "false_1_5": 77,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 70,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 36
+        },
+        "opportunities": {
+          "post_pulse_2_5": 133,
+          "strict_window": 21,
+          "extra_coverage_window": 5
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      },
+      "ramp12": {
+        "episodes": 384,
+        "eligible_losses": 231,
+        "reactive": {
+          "alarm": 378,
+          "false_1_5": 357,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 12,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 8
+        },
+        "tactile": {
+          "alarm": 101,
+          "false_1_5": 43,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 14,
+          "strict_win": 0,
+          "extra_coverage": 1,
+          "before_or_at_pulse": 36
+        },
+        "opportunities": {
+          "post_pulse_2_5": 145,
+          "strict_window": 15,
+          "extra_coverage_window": 65
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      },
+      "ramp20": {
+        "episodes": 384,
+        "eligible_losses": 239,
+        "reactive": {
+          "alarm": 310,
+          "false_1_5": 293,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 10,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 8
+        },
+        "tactile": {
+          "alarm": 49,
+          "false_1_5": 33,
+          "control_alarm": 0,
+          "post_pulse_hit_2_5": 0,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 36
+        },
+        "opportunities": {
+          "post_pulse_2_5": 221,
+          "strict_window": 10,
+          "extra_coverage_window": 171
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "episodes": 512,
+        "eligible_losses": 226,
+        "reactive": {
+          "alarm": 383,
+          "false_1_5": 353,
+          "control_alarm": 21,
+          "post_pulse_hit_2_5": 20,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 18
+        },
+        "tactile": {
+          "alarm": 132,
+          "false_1_5": 78,
+          "control_alarm": 16,
+          "post_pulse_hit_2_5": 26,
+          "strict_win": 0,
+          "extra_coverage": 1,
+          "before_or_at_pulse": 42
+        },
+        "opportunities": {
+          "post_pulse_2_5": 166,
+          "strict_window": 19,
+          "extra_coverage_window": 90
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      },
+      "1.0": {
+        "episodes": 512,
+        "eligible_losses": 227,
+        "reactive": {
+          "alarm": 366,
+          "false_1_5": 344,
+          "control_alarm": 12,
+          "post_pulse_hit_2_5": 11,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 3
+        },
+        "tactile": {
+          "alarm": 128,
+          "false_1_5": 53,
+          "control_alarm": 13,
+          "post_pulse_hit_2_5": 26,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 39
+        },
+        "opportunities": {
+          "post_pulse_2_5": 161,
+          "strict_window": 11,
+          "extra_coverage_window": 78
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      },
+      "1.35": {
+        "episodes": 512,
+        "eligible_losses": 237,
+        "reactive": {
+          "alarm": 363,
+          "false_1_5": 335,
+          "control_alarm": 7,
+          "post_pulse_hit_2_5": 19,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 3
+        },
+        "tactile": {
+          "alarm": 118,
+          "false_1_5": 49,
+          "control_alarm": 10,
+          "post_pulse_hit_2_5": 32,
+          "strict_win": 0,
+          "extra_coverage": 0,
+          "before_or_at_pulse": 27
+        },
+        "opportunities": {
+          "post_pulse_2_5": 172,
+          "strict_window": 16,
+          "extra_coverage_window": 73
+        },
+        "advance_rate": 0.0,
+        "advance_seeds": 0
+      }
+    },
+    "winning_advance_frames": {},
+    "winning_lead_frames": {}
+  }
+}
