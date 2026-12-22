@@ -4,7 +4,7 @@ Follow the [environment setup](README.md#run-a-seeded-example). Run commands fro
 
 ## Reproduce the final offline comparison
 
-Restore the archived `runs/yaw-dose-v1/` reference from the [full experiment archive](ARTIFACTS.md), or regenerate that reference with the historical pipeline below. Collect training and calibration trajectories first, freeze the trained models and thresholds, and then evaluate the separately collected test cohort.
+Regenerate the `runs/yaw-dose-v1/` reference with the historical pipeline below, or request the archived copy from the [full experiment archive](ARTIFACTS.md). Collect training and calibration trajectories first, freeze the trained models and thresholds, and then evaluate the separately collected test cohort.
 
 ```bash
 python collect_directional_coverage.py train --output runs/directional-data-repro

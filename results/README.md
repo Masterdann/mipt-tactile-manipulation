@@ -1,6 +1,6 @@
 # Results
 
-These are frozen outputs of the experiments documented in the [scientific report](../INFORME_CIENTIFICO.md) and [experiment log](../BITACORA.md). Metrics and protocols are grouped by experiment. The [release archive](../ARTIFACTS.md) preserves the complete generated runs.
+These are frozen outputs of the experiments documented in the [scientific report](../INFORME_CIENTIFICO.md) and [experiment log](../BITACORA.md). Metrics and protocols are grouped by experiment. The complete generated runs are [available on request](../ARTIFACTS.md).
 
 | Experiment | Recorded evidence |
 | --- | --- |

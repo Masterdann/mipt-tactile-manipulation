@@ -15,7 +15,7 @@ In the final offline comparison, adding signed cube motion and per-finger load r
 | [Reproduction guide](REPRODUCE.md) | Environment and experiment commands |
 | [Results index](results/README.md) | Protocols, metrics, plots and frame-level results |
 | [Experiment log](BITACORA.md) and [roadmap](ROADMAP.md) | Chronology and status of the research |
-| [Full experiment archive](ARTIFACTS.md) | Download and restore the generated `runs/` tree |
+| [Full experiment archive](ARTIFACTS.md) | What the generated `runs/` tree contains and how to request it |
 
 ## Run a seeded example
 

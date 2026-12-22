@@ -1,25 +1,12 @@
 # Experiment archive
 
-The [v1.0.0 release](https://github.com/Masterdann/mipt-tactile-manipulation/releases/tag/v1.0.0) contains the generated `runs/` tree, including simulation traces, trained models, intermediate protocols and figures. The source checkout includes [indexed evidence](results/README.md) for browsing without downloading the archive.
+The experiments wrote about 7.5 GB to a local `runs/` tree: simulation traces, trained models, intermediate protocols and figures. That tree is not published. It is available on request: open an [issue](https://github.com/Masterdann/mipt-tactile-manipulation/issues) in this repository.
 
-## Download and extract
-
-Install the GitHub CLI and Zstandard. Authenticate with an account that can access this private repository. Download to a directory of your choice. Verify the SHA-256 manifest and extract from an empty directory to avoid overwriting locally generated runs.
-
-```bash
-mkdir mipt-archive
-gh release download v1.0.0 --repo Masterdann/mipt-tactile-manipulation \
-  --pattern 'mipt-runs.tar.zst.part-*' --pattern SHA256SUMS.txt --dir mipt-archive
-(cd mipt-archive && shasum -a 256 -c SHA256SUMS.txt)
-mkdir mipt-extracted
-cat mipt-archive/mipt-runs.tar.zst.part-* | zstd -dc | tar -xf - -C mipt-extracted
-```
-
-The archive preserves paths relative to the repository root. Link or copy the extracted `runs/` into a fresh checkout before running a command that expects archived inputs. Use new output paths for reproductions. [Reproduction guide](REPRODUCE.md)
+This checkout includes [indexed evidence](results/README.md) with the protocols, summaries and plots, and the [reproduction guide](REPRODUCE.md) lists the commands that regenerate the runs. Commands that expect archived inputs read them from `runs/` at the repository root.
 
 ## Large files referenced by the reports
 
-The paths below are inside the release archive. The Git checkout contains the corresponding summaries and plots when available.
+The paths below belong to the unpublished `runs/` tree. The Git checkout contains the corresponding summaries and plots when available.
 
 - `runs/alarm-intervention-v1/frames.csv.gz` (15.2 MiB)
 - `runs/alarm-intervention-v1/pairs.csv` (0.2 MiB)
