@@ -1,5 +1,5 @@
 {
-  "previous_run": "/Users/rogerenriquez/Desktop/Road to Analytic/mipt-tactile-manipulation/runs/pause-regrasp-v2",
+  "previous_run": "runs/pause-regrasp-v2",
   "frozen": {
     "environment": "HandManipulateBlockRotateZ_ContinuousTouchSensors-v1",
     "evaluation_seeds": [

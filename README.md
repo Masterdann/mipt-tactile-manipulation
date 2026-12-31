@@ -36,7 +36,7 @@ The yaw is estimated from a given starting point, and the first networks were tr
 | [Reproduction guide](docs/REPRODUCE.md) | Environment and experiment commands |
 | [Results index](results/README.md) | Protocols, metrics, plots and frame-level results |
 | [Experiment log](docs/BITACORA.md) and [roadmap](docs/ROADMAP.md) | Chronology and status of the research |
-| [Full experiment archive](docs/ARTIFACTS.md) | Download and restore the generated `runs/` tree |
+| [Full experiment archive](docs/ARTIFACTS.md) | What the generated `runs/` tree contains and how to request it |
 
 ## Repository layout
 
