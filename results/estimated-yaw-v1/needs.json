@@ -1,0 +1,135 @@
+{
+  "seeds": [
+    21500,
+    21501,
+    21502,
+    21503,
+    21504,
+    21505,
+    21506,
+    21507,
+    21508,
+    21509,
+    21510,
+    21511,
+    21512,
+    21513,
+    21514,
+    21515,
+    21516,
+    21517,
+    21518,
+    21519,
+    21520,
+    21521,
+    21522,
+    21523,
+    21524,
+    21525,
+    21526,
+    21527,
+    21528,
+    21529,
+    21530,
+    21531
+  ],
+  "degradations": "Standard deviation in degrees across trials (offset) or frames (noise); delay in 40 ms frames",
+  "arms": {
+    "exact": {
+      "trials": 480,
+      "falls": 14,
+      "goals": 277,
+      "goals_by_force": {
+        "control": 44,
+        "ramp": 69,
+        "ramp20": 55,
+        "y+_same": 51,
+        "x+up_same": 58
+      }
+    },
+    "offset_1": {
+      "trials": 480,
+      "falls": 14,
+      "goals": 270,
+      "goals_by_force": {
+        "control": 45,
+        "ramp": 65,
+        "ramp20": 52,
+        "y+_same": 53,
+        "x+up_same": 55
+      }
+    },
+    "offset_2": {
+      "trials": 480,
+      "falls": 17,
+      "goals": 248,
+      "goals_by_force": {
+        "control": 45,
+        "ramp": 59,
+        "ramp20": 47,
+        "y+_same": 50,
+        "x+up_same": 47
+      }
+    },
+    "offset_4": {
+      "trials": 480,
+      "falls": 43,
+      "goals": 190,
+      "goals_by_force": {
+        "control": 35,
+        "ramp": 45,
+        "ramp20": 35,
+        "y+_same": 41,
+        "x+up_same": 34
+      }
+    },
+    "offset_8": {
+      "trials": 480,
+      "falls": 77,
+      "goals": 146,
+      "goals_by_force": {
+        "control": 34,
+        "ramp": 24,
+        "ramp20": 26,
+        "y+_same": 35,
+        "x+up_same": 27
+      }
+    },
+    "noise_4": {
+      "trials": 480,
+      "falls": 14,
+      "goals": 268,
+      "goals_by_force": {
+        "control": 44,
+        "ramp": 67,
+        "ramp20": 55,
+        "y+_same": 54,
+        "x+up_same": 48
+      }
+    },
+    "delay_3": {
+      "trials": 480,
+      "falls": 14,
+      "goals": 267,
+      "goals_by_force": {
+        "control": 44,
+        "ramp": 68,
+        "ramp20": 51,
+        "y+_same": 47,
+        "x+up_same": 57
+      }
+    },
+    "blind": {
+      "trials": 480,
+      "falls": 178,
+      "goals": 55,
+      "goals_by_force": {
+        "control": 15,
+        "ramp": 6,
+        "ramp20": 21,
+        "y+_same": 13,
+        "x+up_same": 0
+      }
+    }
+  }
+}

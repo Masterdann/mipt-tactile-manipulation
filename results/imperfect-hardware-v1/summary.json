@@ -1,0 +1,940 @@
+{
+  "confirmed": {
+    "sensor_delay_40ms: fewer_falls_than_continue": true,
+    "sensor_delay_40ms: falls_close_to_clean": false,
+    "sensor_delay_40ms: turns_close_to_clean": false,
+    "sensor_delay_80ms: fewer_falls_than_continue": true,
+    "sensor_delay_80ms: falls_close_to_clean": false,
+    "sensor_delay_80ms: turns_close_to_clean": false,
+    "silent_10pct: fewer_falls_than_continue": true,
+    "silent_10pct: falls_close_to_clean": true,
+    "silent_10pct: turns_close_to_clean": false,
+    "silent_finger: fewer_falls_than_continue": true,
+    "silent_finger: falls_close_to_clean": true,
+    "silent_finger: turns_close_to_clean": false,
+    "motor_delay_40ms: fewer_falls_than_continue": true,
+    "motor_delay_40ms: falls_close_to_clean": false,
+    "motor_delay_40ms: turns_close_to_clean": false,
+    "strength_30pct: fewer_falls_than_continue": true,
+    "strength_30pct: falls_close_to_clean": true,
+    "strength_30pct: turns_close_to_clean": true,
+    "friction_x0.7: fewer_falls_than_continue": true,
+    "friction_x0.7: falls_close_to_clean": false,
+    "friction_x0.7: turns_close_to_clean": false,
+    "everything_mild: fewer_falls_than_continue": true,
+    "everything_mild: falls_close_to_clean": false,
+    "everything_mild: turns_close_to_clean": false,
+    "clean: falls_as_good_as_dv": false
+  },
+  "tests": {
+    "sensor_delay_40ms: fewer_falls_than_continue": {
+      "delta_pp": -14.869791666666668,
+      "level": 0.998,
+      "gained": 5,
+      "lost": 576,
+      "interval_pp": [
+        -17.057317708333333,
+        -12.734375
+      ],
+      "limit_pp": 0.0
+    },
+    "sensor_delay_40ms: falls_close_to_clean": {
+      "delta_pp": 2.3177083333333335,
+      "level": 0.998,
+      "gained": 97,
+      "lost": 8,
+      "interval_pp": [
+        1.4583333333333333,
+        3.281276041666672
+      ],
+      "limit_pp": 2.0
+    },
+    "sensor_delay_40ms: turns_close_to_clean": {
+      "delta_pp": -6.015625,
+      "level": 0.998,
+      "gained": 188,
+      "lost": 419,
+      "interval_pp": [
+        -8.177109374999999,
+        -3.9583072916666615
+      ],
+      "limit_pp": -5.0
+    },
+    "sensor_delay_80ms: fewer_falls_than_continue": {
+      "delta_pp": -11.354166666666666,
+      "level": 0.998,
+      "gained": 8,
+      "lost": 444,
+      "interval_pp": [
+        -13.229166666666666,
+        -9.557291666666666
+      ],
+      "limit_pp": 0.0
+    },
+    "sensor_delay_80ms: falls_close_to_clean": {
+      "delta_pp": 5.833333333333333,
+      "level": 0.998,
+      "gained": 230,
+      "lost": 6,
+      "interval_pp": [
+        4.505208333333333,
+        7.265651041666672
+      ],
+      "limit_pp": 2.0
+    },
+    "sensor_delay_80ms: turns_close_to_clean": {
+      "delta_pp": -11.067708333333332,
+      "level": 0.998,
+      "gained": 225,
+      "lost": 650,
+      "interval_pp": [
+        -13.932317708333333,
+        -8.28125
+      ],
+      "limit_pp": -5.0
+    },
+    "silent_10pct: fewer_falls_than_continue": {
+      "delta_pp": -16.145833333333336,
+      "level": 0.998,
+      "gained": 22,
+      "lost": 642,
+      "interval_pp": [
+        -18.645859375,
+        -13.749947916666658
+      ],
+      "limit_pp": 0.0
+    },
+    "silent_10pct: falls_close_to_clean": {
+      "delta_pp": 1.0416666666666665,
+      "level": 0.998,
+      "gained": 58,
+      "lost": 18,
+      "interval_pp": [
+        0.234375,
+        1.9791927083333387
+      ],
+      "limit_pp": 2.0
+    },
+    "silent_10pct: turns_close_to_clean": {
+      "delta_pp": -6.328125,
+      "level": 0.998,
+      "gained": 245,
+      "lost": 488,
+      "interval_pp": [
+        -9.296875,
+        -3.3072916666666665
+      ],
+      "limit_pp": -5.0
+    },
+    "silent_finger: fewer_falls_than_continue": {
+      "delta_pp": -16.40625,
+      "level": 0.998,
+      "gained": 18,
+      "lost": 648,
+      "interval_pp": [
+        -18.932291666666668,
+        -13.90625
+      ],
+      "limit_pp": 0.0
+    },
+    "silent_finger: falls_close_to_clean": {
+      "delta_pp": 0.78125,
+      "level": 0.998,
+      "gained": 57,
+      "lost": 27,
+      "interval_pp": [
+        -0.078125,
+        1.5885416666666665
+      ],
+      "limit_pp": 2.0
+    },
+    "silent_finger: turns_close_to_clean": {
+      "delta_pp": -15.598958333333332,
+      "level": 0.998,
+      "gained": 249,
+      "lost": 848,
+      "interval_pp": [
+        -19.348984375,
+        -11.796848958333328
+      ],
+      "limit_pp": -5.0
+    },
+    "motor_delay_40ms: fewer_falls_than_continue": {
+      "delta_pp": -14.739583333333334,
+      "level": 0.998,
+      "gained": 4,
+      "lost": 570,
+      "interval_pp": [
+        -16.875,
+        -12.682291666666668
+      ],
+      "limit_pp": 0.0
+    },
+    "motor_delay_40ms: falls_close_to_clean": {
+      "delta_pp": 2.890625,
+      "level": 0.998,
+      "gained": 119,
+      "lost": 8,
+      "interval_pp": [
+        1.875,
+        3.9843749999999996
+      ],
+      "limit_pp": 2.0
+    },
+    "motor_delay_40ms: turns_close_to_clean": {
+      "delta_pp": -6.666666666666667,
+      "level": 0.998,
+      "gained": 209,
+      "lost": 465,
+      "interval_pp": [
+        -8.906276041666667,
+        -4.453125
+      ],
+      "limit_pp": -5.0
+    },
+    "strength_30pct: fewer_falls_than_continue": {
+      "delta_pp": -17.630208333333332,
+      "level": 0.998,
+      "gained": 7,
+      "lost": 684,
+      "interval_pp": [
+        -20.182291666666664,
+        -15.130208333333334
+      ],
+      "limit_pp": 0.0
+    },
+    "strength_30pct: falls_close_to_clean": {
+      "delta_pp": 0.10416666666666667,
+      "level": 0.998,
+      "gained": 34,
+      "lost": 30,
+      "interval_pp": [
+        -0.5729427083333328,
+        0.8593750000000001
+      ],
+      "limit_pp": 2.0
+    },
+    "strength_30pct: turns_close_to_clean": {
+      "delta_pp": -0.078125,
+      "level": 0.998,
+      "gained": 278,
+      "lost": 281,
+      "interval_pp": [
+        -2.1354166666666665,
+        1.9791666666666665
+      ],
+      "limit_pp": -5.0
+    },
+    "friction_x0.7: fewer_falls_than_continue": {
+      "delta_pp": -21.979166666666668,
+      "level": 0.998,
+      "gained": 15,
+      "lost": 859,
+      "interval_pp": [
+        -24.713541666666668,
+        -19.348958333333332
+      ],
+      "limit_pp": 0.0
+    },
+    "friction_x0.7: falls_close_to_clean": {
+      "delta_pp": 2.6822916666666665,
+      "level": 0.998,
+      "gained": 128,
+      "lost": 25,
+      "interval_pp": [
+        1.6666666666666667,
+        3.802083333333333
+      ],
+      "limit_pp": 2.0
+    },
+    "friction_x0.7: turns_close_to_clean": {
+      "delta_pp": -4.895833333333333,
+      "level": 0.998,
+      "gained": 314,
+      "lost": 502,
+      "interval_pp": [
+        -7.942734374999999,
+        -1.875
+      ],
+      "limit_pp": -5.0
+    },
+    "everything_mild: fewer_falls_than_continue": {
+      "delta_pp": -11.328125,
+      "level": 0.998,
+      "gained": 16,
+      "lost": 451,
+      "interval_pp": [
+        -13.307291666666668,
+        -9.479166666666666
+      ],
+      "limit_pp": 0.0
+    },
+    "everything_mild: falls_close_to_clean": {
+      "delta_pp": 6.666666666666667,
+      "level": 0.998,
+      "gained": 279,
+      "lost": 23,
+      "interval_pp": [
+        5.104140625,
+        8.359401041666672
+      ],
+      "limit_pp": 2.0
+    },
+    "everything_mild: turns_close_to_clean": {
+      "delta_pp": -17.890625,
+      "level": 0.998,
+      "gained": 288,
+      "lost": 975,
+      "interval_pp": [
+        -21.48440104166667,
+        -14.322916666666666
+      ],
+      "limit_pp": -5.0
+    },
+    "clean: falls_as_good_as_dv": {
+      "delta_pp": 1.6145833333333335,
+      "level": 0.998,
+      "gained": 86,
+      "lost": 24,
+      "interval_pp": [
+        0.49479166666666663,
+        2.7083593750000055
+      ],
+      "limit_pp": 1.0
+    }
+  },
+  "conditions": {
+    "clean": {
+      "continue": {
+        "trials": 3840,
+        "falls": 809,
+        "goals": 1021,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 0,
+        "early_alarms": 0,
+        "silent_falls": 809,
+        "median_delay": null,
+        "final_estimate_error_deg": 0.0
+      },
+      "dv": {
+        "trials": 3840,
+        "falls": 87,
+        "goals": 2208,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 59,
+        "early_alarms": 100,
+        "silent_falls": 0,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 0.0
+      },
+      "touch": {
+        "trials": 3840,
+        "falls": 149,
+        "goals": 1889,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 42,
+        "early_alarms": 51,
+        "silent_falls": 0,
+        "median_delay": 3.0,
+        "final_estimate_error_deg": 2.5117338866554726
+      }
+    },
+    "sensor_delay_40ms": {
+      "touch": {
+        "trials": 3840,
+        "falls": 238,
+        "goals": 1658,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 41,
+        "early_alarms": 45,
+        "silent_falls": 0,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 2.925576593974071
+      }
+    },
+    "sensor_delay_80ms": {
+      "touch": {
+        "trials": 3840,
+        "falls": 373,
+        "goals": 1464,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 37,
+        "early_alarms": 45,
+        "silent_falls": 0,
+        "median_delay": 5.0,
+        "final_estimate_error_deg": 3.4122991621760406
+      }
+    },
+    "silent_10pct": {
+      "touch": {
+        "trials": 3840,
+        "falls": 189,
+        "goals": 1646,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 181,
+        "early_alarms": 413,
+        "silent_falls": 3,
+        "median_delay": 2.0,
+        "final_estimate_error_deg": 3.7105253596470638
+      }
+    },
+    "silent_finger": {
+      "touch": {
+        "trials": 3840,
+        "falls": 179,
+        "goals": 1290,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 206,
+        "early_alarms": 501,
+        "silent_falls": 1,
+        "median_delay": 2.0,
+        "final_estimate_error_deg": 6.433126772773936
+      }
+    },
+    "motor_delay_40ms": {
+      "continue": {
+        "trials": 3840,
+        "falls": 826,
+        "goals": 984,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 0,
+        "early_alarms": 0,
+        "silent_falls": 826,
+        "median_delay": null,
+        "final_estimate_error_deg": 0.0
+      },
+      "dv": {
+        "trials": 3840,
+        "falls": 177,
+        "goals": 1955,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 60,
+        "early_alarms": 105,
+        "silent_falls": 0,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 0.0
+      },
+      "touch": {
+        "trials": 3840,
+        "falls": 260,
+        "goals": 1633,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 39,
+        "early_alarms": 42,
+        "silent_falls": 0,
+        "median_delay": 3.0,
+        "final_estimate_error_deg": 2.926029918280662
+      }
+    },
+    "strength_30pct": {
+      "continue": {
+        "trials": 3840,
+        "falls": 830,
+        "goals": 1039,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 0,
+        "early_alarms": 0,
+        "silent_falls": 830,
+        "median_delay": null,
+        "final_estimate_error_deg": 0.0
+      },
+      "dv": {
+        "trials": 3840,
+        "falls": 100,
+        "goals": 2178,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 62,
+        "early_alarms": 115,
+        "silent_falls": 0,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 0.0
+      },
+      "touch": {
+        "trials": 3840,
+        "falls": 153,
+        "goals": 1886,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 41,
+        "early_alarms": 50,
+        "silent_falls": 0,
+        "median_delay": 3.0,
+        "final_estimate_error_deg": 2.5385239284236345
+      }
+    },
+    "friction_x0.7": {
+      "continue": {
+        "trials": 3840,
+        "falls": 1096,
+        "goals": 932,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 0,
+        "early_alarms": 0,
+        "silent_falls": 1096,
+        "median_delay": null,
+        "final_estimate_error_deg": 0.0
+      },
+      "dv": {
+        "trials": 3840,
+        "falls": 197,
+        "goals": 2015,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 80,
+        "early_alarms": 180,
+        "silent_falls": 0,
+        "median_delay": 3.0,
+        "final_estimate_error_deg": 0.0
+      },
+      "touch": {
+        "trials": 3840,
+        "falls": 252,
+        "goals": 1701,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 52,
+        "early_alarms": 75,
+        "silent_falls": 0,
+        "median_delay": 2.0,
+        "final_estimate_error_deg": 2.8511585054799
+      }
+    },
+    "everything_mild": {
+      "continue": {
+        "trials": 3840,
+        "falls": 840,
+        "goals": 967,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 0,
+        "early_alarms": 0,
+        "silent_falls": 840,
+        "median_delay": null,
+        "final_estimate_error_deg": 0.0
+      },
+      "dv": {
+        "trials": 3840,
+        "falls": 197,
+        "goals": 1911,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 56,
+        "early_alarms": 90,
+        "silent_falls": 0,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 0.0
+      },
+      "touch": {
+        "trials": 3840,
+        "falls": 405,
+        "goals": 1202,
+        "controls": 768,
+        "control_falls": 0,
+        "false_alarms": 232,
+        "early_alarms": 442,
+        "silent_falls": 2,
+        "median_delay": 4.0,
+        "final_estimate_error_deg": 4.990367532787215
+      }
+    }
+  },
+  "touch_minus_dv": {
+    "clean": {
+      "fell": {
+        "delta_pp": 1.6145833333333335,
+        "level": 0.95,
+        "gained": 86,
+        "lost": 24,
+        "interval_pp": [
+          0.9114583333333334,
+          2.3177083333333335
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -8.307291666666666,
+        "level": 0.95,
+        "gained": 310,
+        "lost": 629,
+        "interval_pp": [
+          -10.338541666666666,
+          -6.328125
+        ]
+      }
+    },
+    "sensor_delay_40ms": {
+      "fell": {
+        "delta_pp": 3.9322916666666665,
+        "level": 0.95,
+        "gained": 169,
+        "lost": 18,
+        "interval_pp": [
+          3.0729166666666665,
+          4.817708333333334
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -14.322916666666666,
+        "level": 0.95,
+        "gained": 264,
+        "lost": 814,
+        "interval_pp": [
+          -16.666666666666664,
+          -11.979166666666668
+        ]
+      }
+    },
+    "sensor_delay_80ms": {
+      "fell": {
+        "delta_pp": 7.447916666666667,
+        "level": 0.95,
+        "gained": 303,
+        "lost": 17,
+        "interval_pp": [
+          6.302083333333333,
+          8.619791666666666
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -19.375,
+        "level": 0.95,
+        "gained": 238,
+        "lost": 982,
+        "interval_pp": [
+          -21.979166666666668,
+          -16.796875
+        ]
+      }
+    },
+    "silent_10pct": {
+      "fell": {
+        "delta_pp": 2.65625,
+        "level": 0.95,
+        "gained": 126,
+        "lost": 24,
+        "interval_pp": [
+          1.8489583333333333,
+          3.463541666666667
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -14.635416666666668,
+        "level": 0.95,
+        "gained": 308,
+        "lost": 870,
+        "interval_pp": [
+          -17.005208333333332,
+          -12.291666666666666
+        ]
+      }
+    },
+    "silent_finger": {
+      "fell": {
+        "delta_pp": 2.3958333333333335,
+        "level": 0.95,
+        "gained": 122,
+        "lost": 30,
+        "interval_pp": [
+          1.5625,
+          3.229166666666667
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -23.90625,
+        "level": 0.95,
+        "gained": 261,
+        "lost": 1179,
+        "interval_pp": [
+          -26.953125,
+          -20.885416666666668
+        ]
+      }
+    },
+    "motor_delay_40ms": {
+      "fell": {
+        "delta_pp": 2.1614583333333335,
+        "level": 0.95,
+        "gained": 111,
+        "lost": 28,
+        "interval_pp": [
+          1.40625,
+          2.9427083333333335
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -8.385416666666666,
+        "level": 0.95,
+        "gained": 328,
+        "lost": 650,
+        "interval_pp": [
+          -10.390625,
+          -6.354166666666666
+        ]
+      }
+    },
+    "strength_30pct": {
+      "fell": {
+        "delta_pp": 1.3802083333333333,
+        "level": 0.95,
+        "gained": 80,
+        "lost": 27,
+        "interval_pp": [
+          0.78125,
+          1.9791666666666665
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -7.604166666666666,
+        "level": 0.95,
+        "gained": 332,
+        "lost": 624,
+        "interval_pp": [
+          -9.661458333333334,
+          -5.546875
+        ]
+      }
+    },
+    "friction_x0.7": {
+      "fell": {
+        "delta_pp": 1.4322916666666665,
+        "level": 0.95,
+        "gained": 116,
+        "lost": 61,
+        "interval_pp": [
+          0.7291666666666666,
+          2.1354166666666665
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -8.177083333333334,
+        "level": 0.95,
+        "gained": 292,
+        "lost": 606,
+        "interval_pp": [
+          -10.026041666666668,
+          -6.302083333333333
+        ]
+      }
+    },
+    "everything_mild": {
+      "fell": {
+        "delta_pp": 5.416666666666667,
+        "level": 0.95,
+        "gained": 235,
+        "lost": 27,
+        "interval_pp": [
+          4.427083333333334,
+          6.432942708333275
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -18.463541666666668,
+        "level": 0.95,
+        "gained": 254,
+        "lost": 963,
+        "interval_pp": [
+          -20.885416666666668,
+          -16.041666666666668
+        ]
+      }
+    }
+  },
+  "dv_minus_clean_dv": {
+    "clean": {
+      "fell": {
+        "delta_pp": 0.0,
+        "level": 0.95,
+        "gained": 0,
+        "lost": 0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": 0.0,
+        "level": 0.95,
+        "gained": 0,
+        "lost": 0,
+        "interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "motor_delay_40ms": {
+      "fell": {
+        "delta_pp": 2.34375,
+        "level": 0.95,
+        "gained": 106,
+        "lost": 16,
+        "interval_pp": [
+          1.7187500000000002,
+          2.994791666666667
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -6.588541666666667,
+        "level": 0.95,
+        "gained": 151,
+        "lost": 404,
+        "interval_pp": [
+          -7.968749999999999,
+          -5.234375
+        ]
+      }
+    },
+    "strength_30pct": {
+      "fell": {
+        "delta_pp": 0.3385416666666667,
+        "level": 0.95,
+        "gained": 26,
+        "lost": 13,
+        "interval_pp": [
+          0.026041666666666668,
+          0.6510416666666667
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -0.78125,
+        "level": 0.95,
+        "gained": 186,
+        "lost": 216,
+        "interval_pp": [
+          -1.953125,
+          0.390625
+        ]
+      }
+    },
+    "friction_x0.7": {
+      "fell": {
+        "delta_pp": 2.864583333333333,
+        "level": 0.95,
+        "gained": 127,
+        "lost": 17,
+        "interval_pp": [
+          2.109375,
+          3.671875
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -5.026041666666667,
+        "level": 0.95,
+        "gained": 224,
+        "lost": 417,
+        "interval_pp": [
+          -6.510416666666667,
+          -3.4895833333333335
+        ]
+      }
+    },
+    "everything_mild": {
+      "fell": {
+        "delta_pp": 2.864583333333333,
+        "level": 0.95,
+        "gained": 131,
+        "lost": 21,
+        "interval_pp": [
+          2.1614583333333335,
+          3.567708333333333
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -7.734375,
+        "level": 0.95,
+        "gained": 244,
+        "lost": 541,
+        "interval_pp": [
+          -9.557291666666666,
+          -5.884765625000057
+        ]
+      }
+    }
+  },
+  "touch_by_force": {
+    "clean": {
+      "control": 0,
+      "ramp": 21,
+      "ramp20": 18,
+      "y+_same": 91,
+      "x+up_same": 9,
+      "-x+y_same": 10
+    },
+    "sensor_delay_40ms": {
+      "control": 0,
+      "ramp": 31,
+      "ramp20": 22,
+      "y+_same": 147,
+      "x+up_same": 17,
+      "-x+y_same": 21
+    },
+    "sensor_delay_80ms": {
+      "control": 0,
+      "ramp": 59,
+      "ramp20": 23,
+      "y+_same": 206,
+      "x+up_same": 33,
+      "-x+y_same": 52
+    },
+    "silent_10pct": {
+      "control": 0,
+      "ramp": 35,
+      "ramp20": 26,
+      "y+_same": 94,
+      "x+up_same": 18,
+      "-x+y_same": 16
+    },
+    "silent_finger": {
+      "control": 0,
+      "ramp": 27,
+      "ramp20": 16,
+      "y+_same": 97,
+      "x+up_same": 17,
+      "-x+y_same": 22
+    },
+    "motor_delay_40ms": {
+      "control": 0,
+      "ramp": 33,
+      "ramp20": 23,
+      "y+_same": 159,
+      "x+up_same": 18,
+      "-x+y_same": 27
+    },
+    "strength_30pct": {
+      "control": 0,
+      "ramp": 20,
+      "ramp20": 18,
+      "y+_same": 87,
+      "x+up_same": 12,
+      "-x+y_same": 16
+    },
+    "friction_x0.7": {
+      "control": 0,
+      "ramp": 38,
+      "ramp20": 32,
+      "y+_same": 134,
+      "x+up_same": 23,
+      "-x+y_same": 25
+    },
+    "everything_mild": {
+      "control": 0,
+      "ramp": 84,
+      "ramp20": 20,
+      "y+_same": 200,
+      "x+up_same": 41,
+      "-x+y_same": 60
+    }
+  }
+}

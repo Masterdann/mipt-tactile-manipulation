@@ -1,0 +1,188 @@
+{
+  "threshold": 0.8731406927108765,
+  "threshold_rule": "Half of the dv control alarms on validation seeds, as for the previous alarm",
+  "groups": {
+    "control": {
+      "dv": {
+        "trials": 768,
+        "alarms": 53,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "old_touch": {
+        "trials": 768,
+        "alarms": 33,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "new_touch": {
+        "trials": 768,
+        "alarms": 26,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      }
+    },
+    "known": {
+      "dv": {
+        "trials": 768,
+        "alarms": 709,
+        "falls": 82,
+        "falls_silent": 0,
+        "median_delay_in_falls": 2.0,
+        "p90_delay_in_falls": 11.0
+      },
+      "old_touch": {
+        "trials": 768,
+        "alarms": 768,
+        "falls": 82,
+        "falls_silent": 0,
+        "median_delay_in_falls": 2.0,
+        "p90_delay_in_falls": 5.0
+      },
+      "new_touch": {
+        "trials": 768,
+        "alarms": 768,
+        "falls": 82,
+        "falls_silent": 0,
+        "median_delay_in_falls": 2.0,
+        "p90_delay_in_falls": 5.0
+      }
+    },
+    "random": {
+      "dv": {
+        "trials": 2304,
+        "alarms": 1791,
+        "falls": 198,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 9.700000000000017
+      },
+      "old_touch": {
+        "trials": 2304,
+        "alarms": 1056,
+        "falls": 198,
+        "falls_silent": 1,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 8.0
+      },
+      "new_touch": {
+        "trials": 2304,
+        "alarms": 2285,
+        "falls": 198,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 6.0
+      }
+    },
+    "random_mostly_+y": {
+      "dv": {
+        "trials": 210,
+        "alarms": 186,
+        "falls": 59,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.5,
+        "p90_delay_in_falls": 8.600000000000009
+      },
+      "old_touch": {
+        "trials": 210,
+        "alarms": 128,
+        "falls": 59,
+        "falls_silent": 0,
+        "median_delay_in_falls": 5.0,
+        "p90_delay_in_falls": 11.0
+      },
+      "new_touch": {
+        "trials": 210,
+        "alarms": 208,
+        "falls": 59,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 7.0
+      }
+    },
+    "random_mostly_up": {
+      "dv": {
+        "trials": 254,
+        "alarms": 236,
+        "falls": 67,
+        "falls_silent": 0,
+        "median_delay_in_falls": 4.0,
+        "p90_delay_in_falls": 10.0
+      },
+      "old_touch": {
+        "trials": 254,
+        "alarms": 253,
+        "falls": 67,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 6.0
+      },
+      "new_touch": {
+        "trials": 254,
+        "alarms": 254,
+        "falls": 67,
+        "falls_silent": 0,
+        "median_delay_in_falls": 3.0,
+        "p90_delay_in_falls": 6.0
+      }
+    },
+    "random_mostly_-y": {
+      "dv": {
+        "trials": 265,
+        "alarms": 233,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "old_touch": {
+        "trials": 265,
+        "alarms": 65,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "new_touch": {
+        "trials": 265,
+        "alarms": 259,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      }
+    },
+    "random_down": {
+      "dv": {
+        "trials": 749,
+        "alarms": 406,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "old_touch": {
+        "trials": 749,
+        "alarms": 114,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      },
+      "new_touch": {
+        "trials": 749,
+        "alarms": 746,
+        "falls": 0,
+        "falls_silent": 0,
+        "median_delay_in_falls": null,
+        "p90_delay_in_falls": null
+      }
+    }
+  }
+}

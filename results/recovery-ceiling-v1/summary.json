@@ -1,0 +1,179 @@
+{
+  "fingers_at_alarm": {
+    "all": {
+      "cases": 140,
+      "found": 139,
+      "robust": 138,
+      "median_frames_to_fall": 31.0,
+      "mean_nominal_survival": 0.018571428571428572,
+      "end_with_two_fingers_or_palm": 138
+    },
+    "by_profile": {
+      "ramp": {
+        "cases": 101,
+        "found": 100,
+        "robust": 99,
+        "median_frames_to_fall": 32.0,
+        "mean_nominal_survival": 0.011386138613861388,
+        "end_with_two_fingers_or_palm": 99
+      },
+      "ramp20": {
+        "cases": 39,
+        "found": 39,
+        "robust": 39,
+        "median_frames_to_fall": 25.0,
+        "mean_nominal_survival": 0.037179487179487186,
+        "end_with_two_fingers_or_palm": 39
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "cases": 86,
+        "found": 85,
+        "robust": 84,
+        "median_frames_to_fall": 31.0,
+        "mean_nominal_survival": 0.02732558139534883,
+        "end_with_two_fingers_or_palm": 84
+      },
+      "1.00": {
+        "cases": 32,
+        "found": 32,
+        "robust": 32,
+        "median_frames_to_fall": 31.0,
+        "mean_nominal_survival": 0.0078125,
+        "end_with_two_fingers_or_palm": 32
+      },
+      "1.35": {
+        "cases": 22,
+        "found": 22,
+        "robust": 22,
+        "median_frames_to_fall": 30.5,
+        "mean_nominal_survival": 0.0,
+        "end_with_two_fingers_or_palm": 22
+      }
+    }
+  },
+  "fingers_at_force_start": {
+    "all": {
+      "cases": 140,
+      "found": 140,
+      "robust": 139,
+      "median_frames_to_fall": 35.0,
+      "mean_nominal_survival": 0.03321428571428572,
+      "end_with_two_fingers_or_palm": 139
+    },
+    "by_profile": {
+      "ramp": {
+        "cases": 101,
+        "found": 101,
+        "robust": 100,
+        "median_frames_to_fall": 35.0,
+        "mean_nominal_survival": 0.019306930693069307,
+        "end_with_two_fingers_or_palm": 100
+      },
+      "ramp20": {
+        "cases": 39,
+        "found": 39,
+        "robust": 39,
+        "median_frames_to_fall": 35.0,
+        "mean_nominal_survival": 0.06923076923076923,
+        "end_with_two_fingers_or_palm": 39
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "cases": 86,
+        "found": 86,
+        "robust": 85,
+        "median_frames_to_fall": 35.0,
+        "mean_nominal_survival": 0.04186046511627906,
+        "end_with_two_fingers_or_palm": 85
+      },
+      "1.00": {
+        "cases": 32,
+        "found": 32,
+        "robust": 32,
+        "median_frames_to_fall": 35.0,
+        "mean_nominal_survival": 0.028124999999999997,
+        "end_with_two_fingers_or_palm": 32
+      },
+      "1.35": {
+        "cases": 22,
+        "found": 22,
+        "robust": 22,
+        "median_frames_to_fall": 34.0,
+        "mean_nominal_survival": 0.00681818181818182,
+        "end_with_two_fingers_or_palm": 22
+      }
+    }
+  },
+  "fingers_and_wrist_at_alarm": {
+    "all": {
+      "cases": 140,
+      "found": 140,
+      "robust": 138,
+      "median_frames_to_fall": 31.0,
+      "mean_nominal_survival": 0.021785714285714283,
+      "end_with_two_fingers_or_palm": 136
+    },
+    "by_profile": {
+      "ramp": {
+        "cases": 101,
+        "found": 101,
+        "robust": 99,
+        "median_frames_to_fall": 32.0,
+        "mean_nominal_survival": 0.012871287128712874,
+        "end_with_two_fingers_or_palm": 98
+      },
+      "ramp20": {
+        "cases": 39,
+        "found": 39,
+        "robust": 39,
+        "median_frames_to_fall": 25.0,
+        "mean_nominal_survival": 0.04487179487179487,
+        "end_with_two_fingers_or_palm": 38
+      }
+    },
+    "by_friction": {
+      "0.65": {
+        "cases": 86,
+        "found": 86,
+        "robust": 85,
+        "median_frames_to_fall": 31.0,
+        "mean_nominal_survival": 0.029651162790697672,
+        "end_with_two_fingers_or_palm": 84
+      },
+      "1.00": {
+        "cases": 32,
+        "found": 32,
+        "robust": 31,
+        "median_frames_to_fall": 31.0,
+        "mean_nominal_survival": 0.010937500000000001,
+        "end_with_two_fingers_or_palm": 31
+      },
+      "1.35": {
+        "cases": 22,
+        "found": 22,
+        "robust": 22,
+        "median_frames_to_fall": 30.5,
+        "mean_nominal_survival": 0.00681818181818182,
+        "end_with_two_fingers_or_palm": 21
+      }
+    }
+  },
+  "any_setting": {
+    "cases": 140,
+    "found": 140,
+    "robust": 140
+  },
+  "single_posture_transfer": {
+    "cases": 140,
+    "kept_on_held_out_seeds": 119,
+    "postures_tried": 138,
+    "best_in_hindsight": 130,
+    "picks": [
+      78,
+      76
+    ]
+  }
+}

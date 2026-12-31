@@ -1,0 +1,483 @@
+{
+  "seeds": [
+    27000,
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008,
+    27009,
+    27010,
+    27011,
+    27012,
+    27013,
+    27014,
+    27015,
+    27016,
+    27017,
+    27018,
+    27019,
+    27020,
+    27021,
+    27022,
+    27023,
+    27024,
+    27025,
+    27026,
+    27027,
+    27028,
+    27029,
+    27030,
+    27031,
+    27032,
+    27033,
+    27034,
+    27035,
+    27036,
+    27037,
+    27038,
+    27039,
+    27040,
+    27041,
+    27042,
+    27043,
+    27044,
+    27045,
+    27046,
+    27047,
+    27048,
+    27049,
+    27050,
+    27051,
+    27052,
+    27053,
+    27054,
+    27055,
+    27056,
+    27057,
+    27058,
+    27059,
+    27060,
+    27061,
+    27062,
+    27063,
+    27064,
+    27065,
+    27066,
+    27067,
+    27068,
+    27069,
+    27070,
+    27071,
+    27072,
+    27073,
+    27074,
+    27075,
+    27076,
+    27077,
+    27078,
+    27079,
+    27080,
+    27081,
+    27082,
+    27083,
+    27084,
+    27085,
+    27086,
+    27087,
+    27088,
+    27089,
+    27090,
+    27091,
+    27092,
+    27093,
+    27094,
+    27095,
+    27096,
+    27097,
+    27098,
+    27099,
+    27100,
+    27101,
+    27102,
+    27103,
+    27104,
+    27105,
+    27106,
+    27107,
+    27108,
+    27109,
+    27110,
+    27111,
+    27112,
+    27113,
+    27114,
+    27115,
+    27116,
+    27117,
+    27118,
+    27119,
+    27120,
+    27121,
+    27122,
+    27123,
+    27124,
+    27125,
+    27126,
+    27127,
+    27128,
+    27129,
+    27130,
+    27131,
+    27132,
+    27133,
+    27134,
+    27135,
+    27136,
+    27137,
+    27138,
+    27139,
+    27140,
+    27141,
+    27142,
+    27143,
+    27144,
+    27145,
+    27146,
+    27147,
+    27148,
+    27149,
+    27150,
+    27151,
+    27152,
+    27153,
+    27154,
+    27155,
+    27156,
+    27157,
+    27158,
+    27159,
+    27160,
+    27161,
+    27162,
+    27163,
+    27164,
+    27165,
+    27166,
+    27167,
+    27168,
+    27169,
+    27170,
+    27171,
+    27172,
+    27173,
+    27174,
+    27175,
+    27176,
+    27177,
+    27178,
+    27179,
+    27180,
+    27181,
+    27182,
+    27183,
+    27184,
+    27185,
+    27186,
+    27187,
+    27188,
+    27189,
+    27190,
+    27191,
+    27192,
+    27193,
+    27194,
+    27195,
+    27196,
+    27197,
+    27198,
+    27199,
+    27200,
+    27201,
+    27202,
+    27203,
+    27204,
+    27205,
+    27206,
+    27207,
+    27208,
+    27209,
+    27210,
+    27211,
+    27212,
+    27213,
+    27214,
+    27215,
+    27216,
+    27217,
+    27218,
+    27219,
+    27220,
+    27221,
+    27222,
+    27223,
+    27224,
+    27225,
+    27226,
+    27227,
+    27228,
+    27229,
+    27230,
+    27231,
+    27232,
+    27233,
+    27234,
+    27235,
+    27236,
+    27237,
+    27238,
+    27239,
+    27240,
+    27241,
+    27242,
+    27243,
+    27244,
+    27245,
+    27246,
+    27247,
+    27248,
+    27249,
+    27250,
+    27251,
+    27252,
+    27253,
+    27254,
+    27255
+  ],
+  "frictions": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "forces": {
+    "control": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0
+      ]
+    ],
+    "ramp": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.4444444444444444,
+        0.8888888888888888,
+        1.3333333333333333,
+        1.7777777777777777,
+        2.2222222222222223,
+        2.6666666666666665,
+        3.111111111111111,
+        3.5555555555555554
+      ]
+    ],
+    "ramp20": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0761904761904762,
+        0.1523809523809524,
+        0.22857142857142856,
+        0.3047619047619048,
+        0.38095238095238093,
+        0.45714285714285713,
+        0.5333333333333333,
+        0.6095238095238096,
+        0.6857142857142857,
+        0.7619047619047619,
+        0.8380952380952381,
+        0.9142857142857143,
+        0.9904761904761905,
+        1.0666666666666667,
+        1.1428571428571428,
+        1.2190476190476192,
+        1.2952380952380953,
+        1.3714285714285714,
+        1.4476190476190476,
+        1.5238095238095237
+      ]
+    ],
+    "y+_same": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.4444444444444444,
+        0.8888888888888888,
+        1.3333333333333333,
+        1.7777777777777777,
+        2.2222222222222223,
+        2.6666666666666665,
+        3.111111111111111,
+        3.5555555555555554
+      ]
+    ],
+    "x+up_same": [
+      [
+        0.7071067811865476,
+        0.0,
+        0.7071067811865476
+      ],
+      [
+        0.4444444444444444,
+        0.8888888888888888,
+        1.3333333333333333,
+        1.7777777777777777,
+        2.2222222222222223,
+        2.6666666666666665,
+        3.111111111111111,
+        3.5555555555555554
+      ]
+    ]
+  },
+  "groups": {
+    "other_size": [
+      "side_4.5",
+      "side_5.5"
+    ],
+    "other_weight": [
+      "mass_half",
+      "mass_double"
+    ],
+    "extreme_size": [
+      "side_4.0",
+      "side_6.0"
+    ],
+    "nominal": [
+      "nominal"
+    ]
+  },
+  "arms": {
+    "continue": {
+      "networks": "new",
+      "alarm": null,
+      "yaw": "exact"
+    },
+    "dv": {
+      "networks": "new",
+      "alarm": "dv",
+      "yaw": "exact"
+    },
+    "old": {
+      "networks": "old",
+      "alarm": "touch",
+      "yaw": "estimate"
+    },
+    "new": {
+      "networks": "new",
+      "alarm": "touch",
+      "yaw": "estimate"
+    },
+    "new_exact_yaw": {
+      "networks": "new",
+      "alarm": "touch",
+      "yaw": "exact"
+    }
+  },
+  "cubes": {
+    "nominal": {
+      "side_cm": 5.0,
+      "mass_g": 70.875
+    },
+    "side_4.5": {
+      "side_cm": 4.5,
+      "mass_g": 70.875
+    },
+    "side_5.5": {
+      "side_cm": 5.5,
+      "mass_g": 70.875
+    },
+    "mass_half": {
+      "side_cm": 5.0,
+      "mass_g": 35.4375
+    },
+    "mass_double": {
+      "side_cm": 5.0,
+      "mass_g": 141.75
+    },
+    "side_4.0": {
+      "side_cm": 4.0,
+      "mass_g": 70.875
+    },
+    "side_6.0": {
+      "side_cm": 6.0,
+      "mass_g": 70.875
+    }
+  },
+  "training_cubes": {
+    "side_cm": [
+      4.2,
+      5.8
+    ],
+    "mass_scale_log_uniform": [
+      0.4,
+      2.5
+    ],
+    "nominal_share": 0.2,
+    "never_within_cm_of_sides": [
+      0.1,
+      [
+        4.5,
+        5.5
+      ]
+    ],
+    "never_within_share_of_mass_scales": [
+      0.1,
+      [
+        0.5,
+        2.0
+      ]
+    ]
+  },
+  "rules": {
+    "other_size: falls_as_good_as_dv": "fell in pushed trials, new minus dv, upper bound below +1.0 points",
+    "other_weight: falls_as_good_as_dv": "fell in pushed trials, new minus dv, upper bound below +1.0 points",
+    "other_size: falls_not_worse_than_old": "fell in pushed trials, new minus old, upper bound below +1.0 points",
+    "other_weight: falls_not_worse_than_old": "fell in pushed trials, new minus old, upper bound below +1.0 points",
+    "other_size: more_turns_than_old": "goal_reached in pushed trials, new minus old, lower bound above +0.0 points",
+    "other_weight: more_turns_than_old": "goal_reached in pushed trials, new minus old, lower bound above +0.0 points",
+    "other_size: turns_close_to_exact_yaw": "goal_reached in pushed trials, new minus new_exact_yaw, lower bound above -5.0 points",
+    "other_weight: turns_close_to_exact_yaw": "goal_reached in pushed trials, new minus new_exact_yaw, lower bound above -5.0 points",
+    "other_size: fewer_false_alarms_than_old": "alarmed in control trials, new minus old, upper bound below +0.0 points",
+    "other_weight: fewer_false_alarms_than_old": "alarmed in control trials, new minus old, upper bound below +0.0 points",
+    "nominal: nominal_falls_not_worse": "fell in pushed trials, new minus old, upper bound below +1.0 points",
+    "nominal: nominal_turns_not_worse": "goal_reached in pushed trials, new minus old, lower bound above -5.0 points"
+  },
+  "descriptive": "Extreme sizes, single cubes, estimate error and every other difference",
+  "interval_level": 0.9958333333333333,
+  "falls": "Within the trial or one second later",
+  "stopping": "One run, no interim look",
+  "sha256": {
+    "maneuver": "82826e5f512d8284e8eaa308da7f4a143a48b7fb7ae41f076fd85f54d9f177f0",
+    "alarm": "e910320883a23b2c601f6f5adfc16aca0eed533581005084a0c268779183bbaf",
+    "alarm_threshold": "eabd72ac01c58bd33ec771753dc10b280ecddf5805c2f0bbf6a41c65255afeb6",
+    "estimator": "062366a8c542b79c6687f73e2ec3ae4ba80595b1f563215ac9412e2e98c60df7",
+    "old_alarm": "6de9eac735fb470119ac2a563ede5294b9a694c3c660eca2a48d4c865c593a83",
+    "old_alarm_threshold": "38556e0205820e1e4a900b0c03cfddf03f58b7675407c68349fdf375b94310a0",
+    "old_estimator": "384389883e4d592f675da5f2216e8fcb73e25113afc20d20b540b4dc50d6de48"
+  }
+}

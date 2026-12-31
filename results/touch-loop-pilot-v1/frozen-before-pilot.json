@@ -1,0 +1,184 @@
+{
+  "detectors": {
+    "dv": {
+      "velocity_factor": 1.0,
+      "calibration": {
+        "control_alarms": 74,
+        "controls": 768,
+        "useful": 42,
+        "losses": 708,
+        "alarmed_ramps": 1014,
+        "ramps": 1152
+      }
+    },
+    "touch": {
+      "touch_threshold": 0.9477120326459407,
+      "velocity_factor": null,
+      "calibration": {
+        "control_alarms": 68,
+        "controls": 768,
+        "useful": 200,
+        "losses": 708,
+        "alarmed_ramps": 755,
+        "ramps": 1152
+      }
+    },
+    "either": {
+      "touch_threshold": 0.9477120326459407,
+      "velocity_factor": 8.0,
+      "calibration": {
+        "control_alarms": 68,
+        "controls": 768,
+        "useful": 205,
+        "losses": 708,
+        "alarmed_ramps": 823,
+        "ramps": 1152
+      }
+    }
+  },
+  "training_frames": 311168,
+  "positive_frames": 8185,
+  "train_data": [
+    "directional-coverage-data-v1/train",
+    "gradual-feasibility-data-v1/test"
+  ],
+  "calibration_data": [
+    "directional-coverage-data-v1/calibration",
+    "gradual-feasibility-data-v1/calibration"
+  ],
+  "training_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "threshold_rule": "Maximize alerts 2-5 frames before a loss with no more alarms in calibration controls than dv",
+  "touch_inputs": "Per-finger tactile peak, load share and share change over four frames. Arming also uses touch only.",
+  "pilot_seeds": [
+    10600,
+    10601,
+    10602,
+    10603,
+    10604,
+    10605,
+    10606,
+    10607,
+    10608,
+    10609,
+    10610,
+    10611,
+    10612,
+    10613,
+    10614,
+    10615,
+    10616,
+    10617,
+    10618,
+    10619,
+    10620,
+    10621,
+    10622,
+    10623,
+    10624,
+    10625,
+    10626,
+    10627,
+    10628,
+    10629,
+    10630,
+    10631,
+    10632,
+    10633,
+    10634,
+    10635,
+    10636,
+    10637,
+    10638,
+    10639,
+    10640,
+    10641,
+    10642,
+    10643,
+    10644,
+    10645,
+    10646,
+    10647,
+    10648,
+    10649,
+    10650,
+    10651,
+    10652,
+    10653,
+    10654,
+    10655,
+    10656,
+    10657,
+    10658,
+    10659,
+    10660,
+    10661,
+    10662,
+    10663
+  ],
+  "frictions": [
+    0.65,
+    1.0,
+    1.35
+  ],
+  "profiles_n": {
+    "control": [
+      0.0
+    ],
+    "ramp": [
+      0.4444444444444444,
+      0.8888888888888888,
+      1.3333333333333333,
+      1.7777777777777777,
+      2.2222222222222223,
+      2.6666666666666665,
+      3.111111111111111,
+      3.5555555555555554
+    ],
+    "ramp20": [
+      0.0761904761904762,
+      0.1523809523809524,
+      0.22857142857142856,
+      0.3047619047619048,
+      0.38095238095238093,
+      0.45714285714285713,
+      0.5333333333333333,
+      0.6095238095238096,
+      0.6857142857142857,
+      0.7619047619047619,
+      0.8380952380952381,
+      0.9142857142857143,
+      0.9904761904761905,
+      1.0666666666666667,
+      1.1428571428571428,
+      1.2190476190476192,
+      1.2952380952380953,
+      1.3714285714285714,
+      1.4476190476190476,
+      1.5238095238095237
+    ]
+  },
+  "arms": {
+    "continue": "Keep turning",
+    "dv": "Regrasp at the fixed simulator-pose velocity-change alarm",
+    "touch": "Regrasp at the touch-only alarm",
+    "either": "Regrasp at the first of a recalibrated dv and touch",
+    "yoked": "Regrasp at the touch alarm frame of another seed with the same friction and profile",
+    "light_grip": "Keep turning with +0.045 on thumb and opposing finger from frame 15"
+  },
+  "primary": "Falls, paired against continue, seed-clustered bootstrap",
+  "rules": {
+    "informative_profile": "Falls with 'continue' reach 5% of the trials of a ramp. Rules below use the informative ramps pooled.",
+    "improves": "Net fall reduction vs continue of at least 1.0 percentage points",
+    "touch_path": "touch improves, beats yoked and light_grip, and is at least as good as dv",
+    "grip_path": "light_grip or yoked improves and is at least as good as touch",
+    "controller_path": "no arm improves",
+    "mixed": "anything else, reported as is",
+    "status": "Point estimates choose the next experiment. The pilot supports no confirmatory claim."
+  }
+}

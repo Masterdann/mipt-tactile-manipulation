@@ -1,0 +1,142 @@
+{
+  "noise": null,
+  "dv": {
+    "control_alarms": 54,
+    "controls": 768,
+    "ramps": 1536,
+    "before_force": 46,
+    "detected": 1374,
+    "falls": 115,
+    "falls_silent": 0,
+    "falls_in_12_frames": 105,
+    "median_delay": 9.0
+  },
+  "old_touch_without_noise": {
+    "control_alarms": 66,
+    "controls": 768,
+    "ramps": 1536,
+    "before_force": 72,
+    "detected": 998,
+    "falls": 115,
+    "falls_silent": 45,
+    "falls_in_12_frames": 59,
+    "median_delay": 5.0
+  },
+  "old_touch": {
+    "control_alarms": 66,
+    "controls": 768,
+    "ramps": 1536,
+    "before_force": 72,
+    "detected": 998,
+    "falls": 115,
+    "falls_silent": 45,
+    "falls_in_12_frames": 59,
+    "median_delay": 5.0
+  },
+  "candidates": {
+    "quarter_dv": {
+      "threshold": 0.9501689076423645,
+      "control_alarms": 13,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 24,
+      "detected": 1512,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 108,
+      "median_delay": 2.0
+    },
+    "half_dv": {
+      "threshold": 0.8089817762374878,
+      "control_alarms": 27,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 44,
+      "detected": 1492,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 107,
+      "median_delay": 1.0
+    },
+    "dv": {
+      "threshold": 0.6317728161811829,
+      "control_alarms": 54,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 76,
+      "detected": 1460,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 102,
+      "median_delay": 1.0
+    }
+  },
+  "half_dv_under_other_noise": {
+    "0.0 N, 0%": {
+      "control_alarms": 27,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 44,
+      "detected": 1492,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 107,
+      "median_delay": 1.0
+    },
+    "0.01 N, 3%": {
+      "control_alarms": 288,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 197,
+      "detected": 1339,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 94,
+      "median_delay": 1.0
+    },
+    "0.02 N, 5%": {
+      "control_alarms": 530,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 368,
+      "detected": 1167,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 89,
+      "median_delay": 2.0
+    },
+    "0.05 N, 5%": {
+      "control_alarms": 291,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 137,
+      "detected": 1398,
+      "falls": 115,
+      "falls_silent": 0,
+      "falls_in_12_frames": 110,
+      "median_delay": 3.0
+    },
+    "0.08 N, 8%": {
+      "control_alarms": 122,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 42,
+      "detected": 1485,
+      "falls": 115,
+      "falls_silent": 1,
+      "falls_in_12_frames": 113,
+      "median_delay": 4.0
+    },
+    "0.12 N, 10%": {
+      "control_alarms": 35,
+      "controls": 768,
+      "ramps": 1536,
+      "before_force": 12,
+      "detected": 1317,
+      "falls": 115,
+      "falls_silent": 5,
+      "falls_in_12_frames": 89,
+      "median_delay": 7.0
+    }
+  }
+}

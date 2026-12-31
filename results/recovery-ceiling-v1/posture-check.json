@@ -1,0 +1,51 @@
+{
+  "trials": 2304,
+  "arms": {
+    "continue": {
+      "falls": 197,
+      "goals": 830
+    },
+    "dv": {
+      "falls": 176,
+      "goals": 810
+    },
+    "light_touch": {
+      "falls": 174,
+      "goals": 797
+    },
+    "posture": {
+      "falls": 30,
+      "goals": 498
+    }
+  },
+  "posture_vs_continue": {
+    "avoided": 175,
+    "new": 8,
+    "delta_pp": -7.248263888888889,
+    "ci_95_pp": [
+      -9.071180555555555,
+      -5.512152777777778
+    ]
+  },
+  "posture_vs_dv": {
+    "avoided": 151,
+    "new": 5,
+    "delta_pp": -6.336805555555555,
+    "ci_95_pp": [
+      -7.942708333333333,
+      -4.774305555555555
+    ]
+  },
+  "by_profile": {
+    "ramp": {
+      "continue": 141,
+      "dv": 124,
+      "posture": 20
+    },
+    "ramp20": {
+      "continue": 56,
+      "dv": 52,
+      "posture": 10
+    }
+  }
+}

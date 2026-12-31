@@ -1,0 +1,671 @@
+{
+  "arms": {
+    "continue": {
+      "trials": 2304,
+      "falls": 190,
+      "falls_in_trial": 175,
+      "goals": 781,
+      "falls_without_alarm": 190,
+      "alarms": 0,
+      "alarms_before_force": 0,
+      "median_delay": null,
+      "controls": 1152,
+      "control_alarms": 0,
+      "control_falls": 0,
+      "control_goals": 642
+    },
+    "dv": {
+      "trials": 2304,
+      "falls": 57,
+      "falls_in_trial": 55,
+      "goals": 1579,
+      "falls_without_alarm": 0,
+      "alarms": 2161,
+      "alarms_before_force": 68,
+      "median_delay": 9.0,
+      "controls": 1152,
+      "control_alarms": 72,
+      "control_falls": 0,
+      "control_goals": 644
+    },
+    "old_touch": {
+      "trials": 2304,
+      "falls": 113,
+      "falls_in_trial": 108,
+      "goals": 1500,
+      "falls_without_alarm": 77,
+      "alarms": 1689,
+      "alarms_before_force": 134,
+      "median_delay": 4.0,
+      "controls": 1152,
+      "control_alarms": 107,
+      "control_falls": 0,
+      "control_goals": 669
+    },
+    "new_touch": {
+      "trials": 2304,
+      "falls": 48,
+      "falls_in_trial": 46,
+      "goals": 1480,
+      "falls_without_alarm": 0,
+      "alarms": 2304,
+      "alarms_before_force": 58,
+      "median_delay": 2.0,
+      "controls": 1152,
+      "control_alarms": 95,
+      "control_falls": 0,
+      "control_goals": 656
+    },
+    "clock": {
+      "trials": 2304,
+      "falls": 128,
+      "falls_in_trial": 104,
+      "goals": 1350,
+      "falls_without_alarm": 0,
+      "alarms": 2304,
+      "alarms_before_force": 2220,
+      "median_delay": -11.0,
+      "controls": 1152,
+      "control_alarms": 1152,
+      "control_falls": 0,
+      "control_goals": 856
+    },
+    "yoked": {
+      "trials": 2304,
+      "falls": 113,
+      "falls_in_trial": 104,
+      "goals": 1359,
+      "falls_without_alarm": 0,
+      "alarms": 2304,
+      "alarms_before_force": 960,
+      "median_delay": 3.0,
+      "controls": 1152,
+      "control_alarms": 95,
+      "control_falls": 0,
+      "control_goals": 651
+    }
+  },
+  "primary": {
+    "beats_old_touch": {
+      "delta_pp": -2.821180555555556,
+      "level": 0.9833333333333333,
+      "gained": 9,
+      "lost": 74,
+      "interval_pp": [
+        -4.123263888888888,
+        -1.6927083333333333
+      ]
+    },
+    "timing_information": {
+      "delta_pp": -2.821180555555556,
+      "level": 0.9833333333333333,
+      "gained": 13,
+      "lost": 78,
+      "interval_pp": [
+        -4.166666666666666,
+        -1.6059027777777777
+      ]
+    },
+    "as_good_as_dv": {
+      "delta_pp": -0.390625,
+      "level": 0.9833333333333333,
+      "gained": 12,
+      "lost": 21,
+      "interval_pp": [
+        -1.128472222222222,
+        0.26041666666666663
+      ]
+    }
+  },
+  "confirmed": {
+    "beats_old_touch": true,
+    "timing_information": true,
+    "as_good_as_dv": true
+  },
+  "new_touch_minus": {
+    "continue": {
+      "fell": {
+        "delta_pp": -6.163194444444445,
+        "level": 0.95,
+        "gained": 4,
+        "lost": 146,
+        "interval_pp": [
+          -7.769097222222222,
+          -4.6875
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": 30.338541666666668,
+        "level": 0.95,
+        "gained": 816,
+        "lost": 117,
+        "interval_pp": [
+          26.258680555555557,
+          34.41840277777778
+        ]
+      }
+    },
+    "dv": {
+      "fell": {
+        "delta_pp": -0.390625,
+        "level": 0.95,
+        "gained": 12,
+        "lost": 21,
+        "interval_pp": [
+          -0.9982638888888888,
+          0.13020833333333331
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -4.296875,
+        "level": 0.95,
+        "gained": 168,
+        "lost": 267,
+        "interval_pp": [
+          -6.380208333333333,
+          -2.213541666666667
+        ]
+      }
+    },
+    "old_touch": {
+      "fell": {
+        "delta_pp": -2.821180555555556,
+        "level": 0.95,
+        "gained": 9,
+        "lost": 74,
+        "interval_pp": [
+          -3.8628472222222223,
+          -1.8663194444444444
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": -0.8680555555555556,
+        "level": 0.95,
+        "gained": 192,
+        "lost": 212,
+        "interval_pp": [
+          -3.2552083333333335,
+          1.4756944444444444
+        ]
+      }
+    },
+    "clock": {
+      "fell": {
+        "delta_pp": -3.4722222222222223,
+        "level": 0.95,
+        "gained": 19,
+        "lost": 99,
+        "interval_pp": [
+          -4.6875,
+          -2.34375
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": 5.642361111111112,
+        "level": 0.95,
+        "gained": 390,
+        "lost": 260,
+        "interval_pp": [
+          2.647569444444444,
+          8.637152777777777
+        ]
+      }
+    },
+    "yoked": {
+      "fell": {
+        "delta_pp": -2.821180555555556,
+        "level": 0.95,
+        "gained": 13,
+        "lost": 78,
+        "interval_pp": [
+          -3.90625,
+          -1.8229166666666667
+        ]
+      },
+      "goal_reached": {
+        "delta_pp": 5.251736111111112,
+        "level": 0.95,
+        "gained": 329,
+        "lost": 208,
+        "interval_pp": [
+          2.7332899305555736,
+          7.769097222222222
+        ]
+      }
+    }
+  },
+  "by_profile": {
+    "ramp": {
+      "continue": {
+        "trials": 1152,
+        "falls": 131,
+        "falls_in_trial": 126,
+        "goals": 372,
+        "falls_without_alarm": 131,
+        "alarms": 0,
+        "alarms_before_force": 0,
+        "median_delay": null,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "dv": {
+        "trials": 1152,
+        "falls": 42,
+        "falls_in_trial": 42,
+        "goals": 800,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 34,
+        "median_delay": 2.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "old_touch": {
+        "trials": 1152,
+        "falls": 76,
+        "falls_in_trial": 75,
+        "goals": 768,
+        "falls_without_alarm": 49,
+        "alarms": 868,
+        "alarms_before_force": 67,
+        "median_delay": 1.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "new_touch": {
+        "trials": 1152,
+        "falls": 29,
+        "falls_in_trial": 28,
+        "goals": 807,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 38,
+        "median_delay": 1.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "clock": {
+        "trials": 1152,
+        "falls": 109,
+        "falls_in_trial": 90,
+        "goals": 638,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 1110,
+        "median_delay": -11.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "yoked": {
+        "trials": 1152,
+        "falls": 89,
+        "falls_in_trial": 82,
+        "goals": 623,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 547,
+        "median_delay": 1.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      }
+    },
+    "ramp20": {
+      "continue": {
+        "trials": 1152,
+        "falls": 59,
+        "falls_in_trial": 49,
+        "goals": 409,
+        "falls_without_alarm": 59,
+        "alarms": 0,
+        "alarms_before_force": 0,
+        "median_delay": null,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "dv": {
+        "trials": 1152,
+        "falls": 15,
+        "falls_in_trial": 13,
+        "goals": 779,
+        "falls_without_alarm": 0,
+        "alarms": 1009,
+        "alarms_before_force": 34,
+        "median_delay": 11.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "old_touch": {
+        "trials": 1152,
+        "falls": 37,
+        "falls_in_trial": 33,
+        "goals": 732,
+        "falls_without_alarm": 28,
+        "alarms": 821,
+        "alarms_before_force": 67,
+        "median_delay": 6.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "new_touch": {
+        "trials": 1152,
+        "falls": 19,
+        "falls_in_trial": 18,
+        "goals": 673,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 20,
+        "median_delay": 4.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "clock": {
+        "trials": 1152,
+        "falls": 19,
+        "falls_in_trial": 14,
+        "goals": 712,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 1110,
+        "median_delay": -11.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      },
+      "yoked": {
+        "trials": 1152,
+        "falls": 24,
+        "falls_in_trial": 22,
+        "goals": 736,
+        "falls_without_alarm": 0,
+        "alarms": 1152,
+        "alarms_before_force": 413,
+        "median_delay": 4.0,
+        "controls": 0,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 0
+      }
+    }
+  },
+  "by_friction": {
+    "0.65": {
+      "continue": {
+        "trials": 768,
+        "falls": 105,
+        "falls_in_trial": 102,
+        "goals": 257,
+        "falls_without_alarm": 105,
+        "alarms": 0,
+        "alarms_before_force": 0,
+        "median_delay": null,
+        "controls": 384,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 214
+      },
+      "dv": {
+        "trials": 768,
+        "falls": 37,
+        "falls_in_trial": 37,
+        "goals": 459,
+        "falls_without_alarm": 0,
+        "alarms": 727,
+        "alarms_before_force": 46,
+        "median_delay": 6.0,
+        "controls": 384,
+        "control_alarms": 42,
+        "control_falls": 0,
+        "control_goals": 211
+      },
+      "old_touch": {
+        "trials": 768,
+        "falls": 59,
+        "falls_in_trial": 58,
+        "goals": 450,
+        "falls_without_alarm": 37,
+        "alarms": 564,
+        "alarms_before_force": 58,
+        "median_delay": 4.0,
+        "controls": 384,
+        "control_alarms": 47,
+        "control_falls": 0,
+        "control_goals": 229
+      },
+      "new_touch": {
+        "trials": 768,
+        "falls": 30,
+        "falls_in_trial": 29,
+        "goals": 456,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 29,
+        "median_delay": 2.0,
+        "controls": 384,
+        "control_alarms": 36,
+        "control_falls": 0,
+        "control_goals": 215
+      },
+      "clock": {
+        "trials": 768,
+        "falls": 64,
+        "falls_in_trial": 54,
+        "goals": 431,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 740,
+        "median_delay": -11.0,
+        "controls": 384,
+        "control_alarms": 384,
+        "control_falls": 0,
+        "control_goals": 277
+      },
+      "yoked": {
+        "trials": 768,
+        "falls": 63,
+        "falls_in_trial": 58,
+        "goals": 414,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 324,
+        "median_delay": 3.0,
+        "controls": 384,
+        "control_alarms": 36,
+        "control_falls": 0,
+        "control_goals": 218
+      }
+    },
+    "1.00": {
+      "continue": {
+        "trials": 768,
+        "falls": 55,
+        "falls_in_trial": 48,
+        "goals": 249,
+        "falls_without_alarm": 55,
+        "alarms": 0,
+        "alarms_before_force": 0,
+        "median_delay": null,
+        "controls": 384,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 219
+      },
+      "dv": {
+        "trials": 768,
+        "falls": 16,
+        "falls_in_trial": 14,
+        "goals": 555,
+        "falls_without_alarm": 0,
+        "alarms": 713,
+        "alarms_before_force": 14,
+        "median_delay": 9.0,
+        "controls": 384,
+        "control_alarms": 20,
+        "control_falls": 0,
+        "control_goals": 222
+      },
+      "old_touch": {
+        "trials": 768,
+        "falls": 32,
+        "falls_in_trial": 31,
+        "goals": 512,
+        "falls_without_alarm": 21,
+        "alarms": 567,
+        "alarms_before_force": 36,
+        "median_delay": 4.0,
+        "controls": 384,
+        "control_alarms": 28,
+        "control_falls": 0,
+        "control_goals": 224
+      },
+      "new_touch": {
+        "trials": 768,
+        "falls": 14,
+        "falls_in_trial": 14,
+        "goals": 499,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 15,
+        "median_delay": 2.0,
+        "controls": 384,
+        "control_alarms": 36,
+        "control_falls": 0,
+        "control_goals": 225
+      },
+      "clock": {
+        "trials": 768,
+        "falls": 44,
+        "falls_in_trial": 34,
+        "goals": 441,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 740,
+        "median_delay": -11.0,
+        "controls": 384,
+        "control_alarms": 384,
+        "control_falls": 0,
+        "control_goals": 286
+      },
+      "yoked": {
+        "trials": 768,
+        "falls": 31,
+        "falls_in_trial": 28,
+        "goals": 464,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 319,
+        "median_delay": 3.0,
+        "controls": 384,
+        "control_alarms": 36,
+        "control_falls": 0,
+        "control_goals": 221
+      }
+    },
+    "1.35": {
+      "continue": {
+        "trials": 768,
+        "falls": 30,
+        "falls_in_trial": 25,
+        "goals": 275,
+        "falls_without_alarm": 30,
+        "alarms": 0,
+        "alarms_before_force": 0,
+        "median_delay": null,
+        "controls": 384,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "control_goals": 209
+      },
+      "dv": {
+        "trials": 768,
+        "falls": 4,
+        "falls_in_trial": 4,
+        "goals": 565,
+        "falls_without_alarm": 0,
+        "alarms": 721,
+        "alarms_before_force": 8,
+        "median_delay": 9.0,
+        "controls": 384,
+        "control_alarms": 10,
+        "control_falls": 0,
+        "control_goals": 211
+      },
+      "old_touch": {
+        "trials": 768,
+        "falls": 22,
+        "falls_in_trial": 19,
+        "goals": 538,
+        "falls_without_alarm": 19,
+        "alarms": 558,
+        "alarms_before_force": 40,
+        "median_delay": 4.5,
+        "controls": 384,
+        "control_alarms": 32,
+        "control_falls": 0,
+        "control_goals": 216
+      },
+      "new_touch": {
+        "trials": 768,
+        "falls": 4,
+        "falls_in_trial": 3,
+        "goals": 525,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 14,
+        "median_delay": 2.0,
+        "controls": 384,
+        "control_alarms": 23,
+        "control_falls": 0,
+        "control_goals": 216
+      },
+      "clock": {
+        "trials": 768,
+        "falls": 20,
+        "falls_in_trial": 16,
+        "goals": 478,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 740,
+        "median_delay": -11.0,
+        "controls": 384,
+        "control_alarms": 384,
+        "control_falls": 0,
+        "control_goals": 293
+      },
+      "yoked": {
+        "trials": 768,
+        "falls": 19,
+        "falls_in_trial": 18,
+        "goals": 481,
+        "falls_without_alarm": 0,
+        "alarms": 768,
+        "alarms_before_force": 317,
+        "median_delay": 3.0,
+        "controls": 384,
+        "control_alarms": 23,
+        "control_falls": 0,
+        "control_goals": 212
+      }
+    }
+  }
+}

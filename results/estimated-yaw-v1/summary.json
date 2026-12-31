@@ -1,0 +1,2944 @@
+{
+  "confirmed": {
+    "known_falls_as_good_as_exact": true,
+    "varied_falls_as_good_as_exact": true,
+    "known_turns_close_to_exact": false,
+    "varied_turns_close_to_exact": false,
+    "varied_falls_better_than_continue": true,
+    "sensors_inform_the_turn": true
+  },
+  "tests": {
+    "known_falls_as_good_as_exact": {
+      "delta_pp": -0.1736111111111111,
+      "level": 0.9916666666666667,
+      "gained": 7,
+      "lost": 11,
+      "interval_pp": [
+        -0.607638888888889,
+        0.2170138888888889
+      ],
+      "limit_pp": 1.0
+    },
+    "varied_falls_as_good_as_exact": {
+      "delta_pp": -0.16850490196078433,
+      "level": 0.9916666666666667,
+      "gained": 56,
+      "lost": 89,
+      "interval_pp": [
+        -0.4187091503267974,
+        0.04084967320261438
+      ],
+      "limit_pp": 1.0
+    },
+    "known_turns_close_to_exact": {
+      "delta_pp": -3.342013888888889,
+      "level": 0.9916666666666667,
+      "gained": 68,
+      "lost": 145,
+      "interval_pp": [
+        -5.295138888888888,
+        -1.4756944444444444
+      ],
+      "limit_pp": -5.0
+    },
+    "varied_turns_close_to_exact": {
+      "delta_pp": -5.305351307189542,
+      "level": 0.9916666666666667,
+      "gained": 417,
+      "lost": 1456,
+      "interval_pp": [
+        -6.147875816993464,
+        -4.473039215686274
+      ],
+      "limit_pp": -5.0
+    },
+    "varied_falls_better_than_continue": {
+      "delta_pp": -20.368668300653596,
+      "level": 0.9916666666666667,
+      "gained": 15,
+      "lost": 4004,
+      "interval_pp": [
+        -21.934593715958606,
+        -18.744893790849673
+      ],
+      "limit_pp": 0.0
+    },
+    "sensors_inform_the_turn": {
+      "delta_pp": 33.353758169934636,
+      "level": 0.9916666666666667,
+      "gained": 7043,
+      "lost": 511,
+      "interval_pp": [
+        28.574282577614373,
+        38.061683006535944
+      ],
+      "limit_pp": 0.0
+    }
+  },
+  "arms": {
+    "known": {
+      "continue": {
+        "trials": 2304,
+        "falls": 198,
+        "goals": 949,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 2304,
+        "falls": 64,
+        "goals": 1608,
+        "alarms": 2304,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 2304,
+        "falls": 60,
+        "goals": 1531,
+        "alarms": 2304,
+        "mean_estimate_error_deg": 0.9343302771460725,
+        "final_estimate_error_deg": 1.3078760594730388,
+        "final_estimate_bias_deg": 0.04809314726324258
+      },
+      "average": {
+        "trials": 2304,
+        "falls": 48,
+        "goals": 513,
+        "alarms": 2304,
+        "mean_estimate_error_deg": 5.170643100078336,
+        "final_estimate_error_deg": 9.27140476154241,
+        "final_estimate_bias_deg": -6.5104729200051645
+      }
+    },
+    "varied": {
+      "continue": {
+        "trials": 19584,
+        "falls": 6901,
+        "goals": 4098,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 19584,
+        "falls": 2945,
+        "goals": 11136,
+        "alarms": 19576,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 19584,
+        "falls": 2912,
+        "goals": 10097,
+        "alarms": 19575,
+        "mean_estimate_error_deg": 1.6135062543490555,
+        "final_estimate_error_deg": 2.191575834521258,
+        "final_estimate_bias_deg": 0.2123043469776118
+      },
+      "average": {
+        "trials": 19584,
+        "falls": 2648,
+        "goals": 3565,
+        "alarms": 19577,
+        "mean_estimate_error_deg": 5.889322985402235,
+        "final_estimate_error_deg": 9.797667410202859,
+        "final_estimate_bias_deg": -5.915839719302595
+      }
+    },
+    "reserved": {
+      "continue": {
+        "trials": 3456,
+        "falls": 1535,
+        "goals": 604,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 3456,
+        "falls": 1147,
+        "goals": 1331,
+        "alarms": 3454,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 3456,
+        "falls": 1140,
+        "goals": 1179,
+        "alarms": 3454,
+        "mean_estimate_error_deg": 2.469851862449326,
+        "final_estimate_error_deg": 3.282334723912832,
+        "final_estimate_bias_deg": 1.7583804995308598
+      },
+      "average": {
+        "trials": 3456,
+        "falls": 1083,
+        "goals": 368,
+        "alarms": 3454,
+        "mean_estimate_error_deg": 6.855338085756137,
+        "final_estimate_error_deg": 11.073490106190434,
+        "final_estimate_bias_deg": -2.080722879247189
+      }
+    },
+    "harmless": {
+      "continue": {
+        "trials": 3456,
+        "falls": 0,
+        "goals": 1048,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 3456,
+        "falls": 0,
+        "goals": 2457,
+        "alarms": 3456,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 3456,
+        "falls": 0,
+        "goals": 2302,
+        "alarms": 3456,
+        "mean_estimate_error_deg": 1.2941196223971188,
+        "final_estimate_error_deg": 1.765807793440843,
+        "final_estimate_bias_deg": 0.009843081865673743
+      },
+      "average": {
+        "trials": 3456,
+        "falls": 1,
+        "goals": 835,
+        "alarms": 3456,
+        "mean_estimate_error_deg": 5.600663615735596,
+        "final_estimate_error_deg": 8.793871096806244,
+        "final_estimate_bias_deg": -6.2087231147780315
+      }
+    },
+    "control": {
+      "continue": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 695,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 698,
+        "alarms": 32,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 679,
+        "alarms": 37,
+        "mean_estimate_error_deg": 0.4670763783587329,
+        "final_estimate_error_deg": 0.6482807534175427,
+        "final_estimate_bias_deg": -0.0418340339966962
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 387,
+        "alarms": 43,
+        "mean_estimate_error_deg": 2.8054453454183768,
+        "final_estimate_error_deg": 4.846852547211033,
+        "final_estimate_bias_deg": -1.7892666148211545
+      }
+    },
+    "ramp": {
+      "continue": {
+        "trials": 1152,
+        "falls": 141,
+        "goals": 452,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 34,
+        "goals": 869,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 32,
+        "goals": 816,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.0316555094360595,
+        "final_estimate_error_deg": 1.3920821427056074,
+        "final_estimate_bias_deg": 0.12919730685510072
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 21,
+        "goals": 300,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.062187034654395,
+        "final_estimate_error_deg": 8.476560813663788,
+        "final_estimate_bias_deg": -6.857135491935576
+      }
+    },
+    "ramp20": {
+      "continue": {
+        "trials": 1152,
+        "falls": 57,
+        "goals": 497,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 30,
+        "goals": 739,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 28,
+        "goals": 715,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.8373513979959076,
+        "final_estimate_error_deg": 1.2239696420170985,
+        "final_estimate_bias_deg": -0.032722385426153425
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 27,
+        "goals": 213,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.279677597851204,
+        "final_estimate_error_deg": 10.070487877143051,
+        "final_estimate_bias_deg": -6.1619614810244565
+      }
+    },
+    "up_abrupt": {
+      "continue": {
+        "trials": 1152,
+        "falls": 366,
+        "goals": 383,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 202,
+        "goals": 687,
+        "alarms": 1150,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 198,
+        "goals": 604,
+        "alarms": 1149,
+        "mean_estimate_error_deg": 1.7564243807512794,
+        "final_estimate_error_deg": 2.4543532082864816,
+        "final_estimate_bias_deg": -0.08037999305995779
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 190,
+        "goals": 158,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 6.918944494427254,
+        "final_estimate_error_deg": 11.06754555655753,
+        "final_estimate_bias_deg": -9.883976090633183
+      }
+    },
+    "up_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 423,
+        "goals": 383,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 69,
+        "goals": 836,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 66,
+        "goals": 742,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.3620358866429463,
+        "final_estimate_error_deg": 1.827274737911722,
+        "final_estimate_bias_deg": 0.1942484527705706
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 58,
+        "goals": 281,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.785984640721343,
+        "final_estimate_error_deg": 9.867122294716005,
+        "final_estimate_bias_deg": -8.304875465117819
+      }
+    },
+    "up_wave": {
+      "continue": {
+        "trials": 1152,
+        "falls": 116,
+        "goals": 482,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 26,
+        "goals": 870,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 28,
+        "goals": 806,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.158184641528863,
+        "final_estimate_error_deg": 1.607366011965527,
+        "final_estimate_bias_deg": 0.2594352435427691
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 17,
+        "goals": 293,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.453134059061573,
+        "final_estimate_error_deg": 9.742018388559929,
+        "final_estimate_bias_deg": -7.816065588896257
+      }
+    },
+    "x+_same": {
+      "continue": {
+        "trials": 1152,
+        "falls": 29,
+        "goals": 190,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 11,
+        "goals": 828,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 8,
+        "goals": 751,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 1.098385997852352,
+        "final_estimate_error_deg": 1.5119946558812787,
+        "final_estimate_bias_deg": -0.031171399170231012
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 311,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 4.485712558918585,
+        "final_estimate_error_deg": 7.42215623225,
+        "final_estimate_bias_deg": -3.8961918340467827
+      }
+    },
+    "x+_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 77,
+        "goals": 72,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 16,
+        "goals": 752,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 19,
+        "goals": 644,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.4237311584134664,
+        "final_estimate_error_deg": 1.920449118089502,
+        "final_estimate_bias_deg": -0.015217029880634428
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 2,
+        "goals": 337,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 4.642763818203197,
+        "final_estimate_error_deg": 7.55282064931771,
+        "final_estimate_bias_deg": -2.5459304312892392
+      }
+    },
+    "y+_same": {
+      "continue": {
+        "trials": 1152,
+        "falls": 273,
+        "goals": 385,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 109,
+        "goals": 667,
+        "alarms": 1149,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 108,
+        "goals": 640,
+        "alarms": 1149,
+        "mean_estimate_error_deg": 1.438482768292897,
+        "final_estimate_error_deg": 1.9534131093971254,
+        "final_estimate_bias_deg": -0.5305824197676687
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 93,
+        "goals": 227,
+        "alarms": 1149,
+        "mean_estimate_error_deg": 5.0542960721837815,
+        "final_estimate_error_deg": 8.606037820739097,
+        "final_estimate_bias_deg": -5.470081216590638
+      }
+    },
+    "y+_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 374,
+        "goals": 264,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 205,
+        "goals": 605,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 201,
+        "goals": 585,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.4336814965863993,
+        "final_estimate_error_deg": 1.9783589673363704,
+        "final_estimate_bias_deg": -0.4906134556076266
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 178,
+        "goals": 204,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.180384892282933,
+        "final_estimate_error_deg": 9.105394284688758,
+        "final_estimate_bias_deg": -6.018060333645933
+      }
+    },
+    "x+up_same": {
+      "continue": {
+        "trials": 1152,
+        "falls": 152,
+        "goals": 173,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 19,
+        "goals": 781,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 20,
+        "goals": 728,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.1801932783709916,
+        "final_estimate_error_deg": 1.5545272568924222,
+        "final_estimate_bias_deg": 0.23880019112257314
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 4,
+        "goals": 288,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 4.8555728466364485,
+        "final_estimate_error_deg": 8.071837742879646,
+        "final_estimate_bias_deg": -3.5320231041940953
+      }
+    },
+    "x+up_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 630,
+        "goals": 19,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 48,
+        "goals": 646,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 51,
+        "goals": 562,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.9594515198436218,
+        "final_estimate_error_deg": 2.662062029392901,
+        "final_estimate_bias_deg": 1.0230125009069793
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 34,
+        "goals": 286,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.584566584203427,
+        "final_estimate_error_deg": 8.907850436155709,
+        "final_estimate_bias_deg": -1.0866669940273825
+      }
+    },
+    "x-up_same": {
+      "continue": {
+        "trials": 1152,
+        "falls": 674,
+        "goals": 327,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 153,
+        "goals": 736,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 148,
+        "goals": 675,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.3794501755168225,
+        "final_estimate_error_deg": 1.903314526439812,
+        "final_estimate_bias_deg": -0.26802509750293046
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 141,
+        "goals": 193,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 6.38889105067329,
+        "final_estimate_error_deg": 10.450095913534438,
+        "final_estimate_bias_deg": -9.162556340167365
+      }
+    },
+    "x-up_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 735,
+        "goals": 297,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 375,
+        "goals": 576,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 373,
+        "goals": 542,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.4921980489606643,
+        "final_estimate_error_deg": 2.0858991602412336,
+        "final_estimate_bias_deg": -0.004527271695368744
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 357,
+        "goals": 123,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 7.341963437340438,
+        "final_estimate_error_deg": 12.253864546698912,
+        "final_estimate_bias_deg": -11.333869139762571
+      }
+    },
+    "y+up_same": {
+      "continue": {
+        "trials": 1152,
+        "falls": 468,
+        "goals": 308,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 195,
+        "goals": 596,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 189,
+        "goals": 567,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.5569327546199738,
+        "final_estimate_error_deg": 2.144195796446062,
+        "final_estimate_bias_deg": -0.3092210219358204
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 162,
+        "goals": 164,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.694533177151572,
+        "final_estimate_error_deg": 9.737354342244291,
+        "final_estimate_bias_deg": -6.605689234131235
+      }
+    },
+    "y+up_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 680,
+        "goals": 191,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 320,
+        "goals": 502,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 317,
+        "goals": 456,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.66694982484918,
+        "final_estimate_error_deg": 2.257531393811416,
+        "final_estimate_bias_deg": 0.06456078777669332
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 285,
+        "goals": 115,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 6.308112762626303,
+        "final_estimate_error_deg": 11.371695010233559,
+        "final_estimate_bias_deg": -7.95835483842931
+      }
+    },
+    "y-up_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 369,
+        "goals": 20,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 50,
+        "goals": 723,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 46,
+        "goals": 616,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.8596721294912069,
+        "final_estimate_error_deg": 2.532315843048058,
+        "final_estimate_bias_deg": -0.6921413355548685
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 44,
+        "goals": 217,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 7.376579148686219,
+        "final_estimate_error_deg": 11.648943832395664,
+        "final_estimate_bias_deg": -10.590578063554823
+      }
+    },
+    "+x+y_abrupt": {
+      "continue": {
+        "trials": 1152,
+        "falls": 443,
+        "goals": 99,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 337,
+        "goals": 365,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 339,
+        "goals": 285,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 4.130403048787031,
+        "final_estimate_error_deg": 5.385333131105063,
+        "final_estimate_bias_deg": 4.592252711619057
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 310,
+        "goals": 141,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 7.741718457599406,
+        "final_estimate_error_deg": 11.319693086857452,
+        "final_estimate_bias_deg": 3.960287113897266
+      }
+    },
+    "+x+y+up_wave": {
+      "continue": {
+        "trials": 1152,
+        "falls": 338,
+        "goals": 218,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 90,
+        "goals": 610,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 85,
+        "goals": 577,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 1.497639714597178,
+        "final_estimate_error_deg": 2.007763175798751,
+        "final_estimate_bias_deg": 0.9660960668586246
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 67,
+        "goals": 196,
+        "alarms": 1151,
+        "mean_estimate_error_deg": 5.4812551145320585,
+        "final_estimate_error_deg": 9.321674099836725,
+        "final_estimate_bias_deg": -1.6297341372106886
+      }
+    },
+    "-x+y+up_abrupt": {
+      "continue": {
+        "trials": 1152,
+        "falls": 754,
+        "goals": 287,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 720,
+        "goals": 356,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 716,
+        "goals": 317,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.7527010534256753,
+        "final_estimate_error_deg": 2.4801102670101725,
+        "final_estimate_bias_deg": -1.5869649563554455
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 706,
+        "goals": 31,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 8.52472766128549,
+        "final_estimate_error_deg": 14.870390234379107,
+        "final_estimate_bias_deg": -14.582635882245473
+      }
+    },
+    "x-_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 304,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 777,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 745,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.6436929000641458,
+        "final_estimate_error_deg": 2.2590113252208317,
+        "final_estimate_bias_deg": 0.011010525368008691
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 1,
+        "goals": 278,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 5.786423295041765,
+        "final_estimate_error_deg": 8.951821952570498,
+        "final_estimate_bias_deg": -5.8751127566293535
+      }
+    },
+    "y-_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 116,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 785,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 720,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 1.4700119630691912,
+        "final_estimate_error_deg": 1.96936596002223,
+        "final_estimate_bias_deg": -0.04731462658333969
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 240,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 6.497151192163699,
+        "final_estimate_error_deg": 10.223921885595319,
+        "final_estimate_bias_deg": -8.19605693113363
+      }
+    },
+    "down_strong": {
+      "continue": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 628,
+        "alarms": 0,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "exact": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 895,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "estimate": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 837,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 0.7686540040580192,
+        "final_estimate_error_deg": 1.0690460950794678,
+        "final_estimate_bias_deg": 0.06583334681235223
+      },
+      "average": {
+        "trials": 1152,
+        "falls": 0,
+        "goals": 317,
+        "alarms": 1152,
+        "mean_estimate_error_deg": 4.518577609722944,
+        "final_estimate_error_deg": 7.206006562370768,
+        "final_estimate_bias_deg": -4.554710064246332
+      }
+    }
+  },
+  "estimate_minus": {
+    "known": {
+      "continue": {
+        "fell": {
+          "delta_pp": -5.989583333333334,
+          "level": 0.95,
+          "gained": 13,
+          "lost": 151,
+          "interval_pp": [
+            -7.552083333333333,
+            -4.470486111111112
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 25.260416666666668,
+          "level": 0.95,
+          "gained": 747,
+          "lost": 165,
+          "interval_pp": [
+            21.09375,
+            29.34027777777778
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.1736111111111111,
+          "level": 0.95,
+          "gained": 7,
+          "lost": 11,
+          "interval_pp": [
+            -0.5208333333333333,
+            0.13020833333333331
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -3.342013888888889,
+          "level": 0.95,
+          "gained": 68,
+          "lost": 145,
+          "interval_pp": [
+            -4.774305555555555,
+            -1.9097222222222223
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.5208333333333333,
+          "level": 0.95,
+          "gained": 18,
+          "lost": 6,
+          "interval_pp": [
+            0.0,
+            1.0850694444444444
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 44.18402777777778,
+          "level": 0.95,
+          "gained": 1059,
+          "lost": 41,
+          "interval_pp": [
+            40.10416666666667,
+            48.30729166666667
+          ]
+        }
+      }
+    },
+    "varied": {
+      "continue": {
+        "fell": {
+          "delta_pp": -20.368668300653596,
+          "level": 0.95,
+          "gained": 15,
+          "lost": 4004,
+          "interval_pp": [
+            -21.54309640522876,
+            -19.17892156862745
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 30.632148692810457,
+          "level": 0.95,
+          "gained": 6600,
+          "lost": 601,
+          "interval_pp": [
+            28.53860294117647,
+            32.71037581699346
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.16850490196078433,
+          "level": 0.95,
+          "gained": 56,
+          "lost": 89,
+          "interval_pp": [
+            -0.35232843137254904,
+            -0.010212418300653595
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.305351307189542,
+          "level": 0.95,
+          "gained": 417,
+          "lost": 1456,
+          "interval_pp": [
+            -5.933415032679738,
+            -4.682393790849673
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.3480392156862746,
+          "level": 0.95,
+          "gained": 291,
+          "lost": 27,
+          "interval_pp": [
+            0.7863562091503268,
+            2.0118464052287583
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 33.353758169934636,
+          "level": 0.95,
+          "gained": 7043,
+          "lost": 511,
+          "interval_pp": [
+            29.860983455882355,
+            36.856617647058826
+          ]
+        }
+      }
+    },
+    "reserved": {
+      "continue": {
+        "fell": {
+          "delta_pp": -11.429398148148149,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 399,
+          "interval_pp": [
+            -12.991898148148149,
+            -9.866898148148149
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 16.63773148148148,
+          "level": 0.95,
+          "gained": 667,
+          "lost": 92,
+          "interval_pp": [
+            14.496527777777779,
+            18.80787037037037
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.20254629629629628,
+          "level": 0.95,
+          "gained": 11,
+          "lost": 18,
+          "interval_pp": [
+            -0.6655092592592593,
+            0.1736111111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.398148148148148,
+          "level": 0.95,
+          "gained": 51,
+          "lost": 203,
+          "interval_pp": [
+            -5.555555555555555,
+            -3.298611111111111
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.6493055555555556,
+          "level": 0.95,
+          "gained": 64,
+          "lost": 7,
+          "interval_pp": [
+            1.0127314814814814,
+            2.372685185185185
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 23.466435185185187,
+          "level": 0.95,
+          "gained": 904,
+          "lost": 93,
+          "interval_pp": [
+            20.19675925925926,
+            26.79398148148148
+          ]
+        }
+      }
+    },
+    "harmless": {
+      "continue": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 36.28472222222222,
+          "level": 0.95,
+          "gained": 1481,
+          "lost": 227,
+          "interval_pp": [
+            32.98611111111111,
+            39.67013888888889
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.484953703703703,
+          "level": 0.95,
+          "gained": 95,
+          "lost": 250,
+          "interval_pp": [
+            -5.613425925925926,
+            -3.3275462962962967
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": -0.028935185185185182,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 1,
+          "interval_pp": [
+            -0.08680555555555555,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 42.44791666666667,
+          "level": 0.95,
+          "gained": 1531,
+          "lost": 64,
+          "interval_pp": [
+            38.59953703703704,
+            46.35416666666667
+          ]
+        }
+      }
+    },
+    "control": {
+      "continue": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.3888888888888888,
+          "level": 0.95,
+          "gained": 10,
+          "lost": 26,
+          "interval_pp": [
+            -2.517361111111111,
+            -0.3472222222222222
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.6493055555555556,
+          "level": 0.95,
+          "gained": 5,
+          "lost": 24,
+          "interval_pp": [
+            -2.604166666666667,
+            -0.6944444444444444
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 25.34722222222222,
+          "level": 0.95,
+          "gained": 307,
+          "lost": 15,
+          "interval_pp": [
+            21.180555555555554,
+            29.6875
+          ]
+        }
+      }
+    },
+    "ramp": {
+      "continue": {
+        "fell": {
+          "delta_pp": -9.461805555555555,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 111,
+          "interval_pp": [
+            -11.71875,
+            -7.291666666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 31.59722222222222,
+          "level": 0.95,
+          "gained": 422,
+          "lost": 58,
+          "interval_pp": [
+            27.083333333333332,
+            36.02430555555556
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.1736111111111111,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 5,
+          "interval_pp": [
+            -0.607638888888889,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.600694444444445,
+          "level": 0.95,
+          "gained": 23,
+          "lost": 76,
+          "interval_pp": [
+            -6.597222222222222,
+            -2.6909722222222223
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.9548611111111112,
+          "level": 0.95,
+          "gained": 12,
+          "lost": 1,
+          "interval_pp": [
+            0.26041666666666663,
+            1.8229166666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 44.79166666666667,
+          "level": 0.95,
+          "gained": 542,
+          "lost": 26,
+          "interval_pp": [
+            40.36458333333333,
+            49.30555555555556
+          ]
+        }
+      }
+    },
+    "ramp20": {
+      "continue": {
+        "fell": {
+          "delta_pp": -2.517361111111111,
+          "level": 0.95,
+          "gained": 11,
+          "lost": 40,
+          "interval_pp": [
+            -4.079861111111112,
+            -1.0416666666666665
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 18.92361111111111,
+          "level": 0.95,
+          "gained": 325,
+          "lost": 107,
+          "interval_pp": [
+            14.0625,
+            23.78472222222222
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.1736111111111111,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 6,
+          "interval_pp": [
+            -0.6944444444444444,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.083333333333333,
+          "level": 0.95,
+          "gained": 45,
+          "lost": 69,
+          "interval_pp": [
+            -3.9930555555555554,
+            -0.26041666666666663
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.08680555555555555,
+          "level": 0.95,
+          "gained": 6,
+          "lost": 5,
+          "interval_pp": [
+            -0.5208333333333333,
+            0.6944444444444444
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 43.57638888888889,
+          "level": 0.95,
+          "gained": 517,
+          "lost": 15,
+          "interval_pp": [
+            39.0625,
+            48.09027777777778
+          ]
+        }
+      }
+    },
+    "up_abrupt": {
+      "continue": {
+        "fell": {
+          "delta_pp": -14.583333333333334,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 172,
+          "interval_pp": [
+            -17.36111111111111,
+            -11.979166666666668
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 19.18402777777778,
+          "level": 0.95,
+          "gained": 288,
+          "lost": 67,
+          "interval_pp": [
+            15.364583333333334,
+            23.00347222222222
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.3472222222222222,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 6,
+          "interval_pp": [
+            -1.0416666666666665,
+            0.1736111111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -7.204861111111111,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 100,
+          "interval_pp": [
+            -9.114583333333332,
+            -5.295138888888888
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.6944444444444444,
+          "level": 0.95,
+          "gained": 11,
+          "lost": 3,
+          "interval_pp": [
+            -0.1736111111111111,
+            1.5625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 38.71527777777778,
+          "level": 0.95,
+          "gained": 465,
+          "lost": 19,
+          "interval_pp": [
+            34.63541666666667,
+            42.79513888888889
+          ]
+        }
+      }
+    },
+    "up_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -30.989583333333332,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 357,
+          "interval_pp": [
+            -34.89583333333333,
+            -27.17013888888889
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 31.163194444444443,
+          "level": 0.95,
+          "gained": 431,
+          "lost": 72,
+          "interval_pp": [
+            26.475694444444443,
+            35.85069444444444
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.26041666666666663,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 4,
+          "interval_pp": [
+            -0.78125,
+            0.1736111111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -8.159722222222223,
+          "level": 0.95,
+          "gained": 28,
+          "lost": 122,
+          "interval_pp": [
+            -10.32986111111111,
+            -6.076388888888888
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.6944444444444444,
+          "level": 0.95,
+          "gained": 11,
+          "lost": 3,
+          "interval_pp": [
+            -0.1736111111111111,
+            1.6493055555555556
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 40.01736111111111,
+          "level": 0.95,
+          "gained": 495,
+          "lost": 34,
+          "interval_pp": [
+            35.41666666666667,
+            44.61805555555556
+          ]
+        }
+      }
+    },
+    "up_wave": {
+      "continue": {
+        "fell": {
+          "delta_pp": -7.638888888888889,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 89,
+          "interval_pp": [
+            -9.635416666666668,
+            -5.729166666666666
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 28.125,
+          "level": 0.95,
+          "gained": 390,
+          "lost": 66,
+          "interval_pp": [
+            23.697916666666664,
+            32.55208333333333
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.1736111111111111,
+          "level": 0.95,
+          "gained": 5,
+          "lost": 3,
+          "interval_pp": [
+            -0.3472222222222222,
+            0.78125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.555555555555555,
+          "level": 0.95,
+          "gained": 31,
+          "lost": 95,
+          "interval_pp": [
+            -7.552083333333333,
+            -3.5590277777777777
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.9548611111111112,
+          "level": 0.95,
+          "gained": 12,
+          "lost": 1,
+          "interval_pp": [
+            0.1736111111111111,
+            1.9097222222222223
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 44.53125,
+          "level": 0.95,
+          "gained": 546,
+          "lost": 33,
+          "interval_pp": [
+            39.93055555555556,
+            49.13194444444444
+          ]
+        }
+      }
+    },
+    "x+_same": {
+      "continue": {
+        "fell": {
+          "delta_pp": -1.8229166666666667,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 21,
+          "interval_pp": [
+            -2.7777777777777777,
+            -0.9548611111111112
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 48.69791666666667,
+          "level": 0.95,
+          "gained": 595,
+          "lost": 34,
+          "interval_pp": [
+            44.01041666666667,
+            53.298611111111114
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.26041666666666663,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 4,
+          "interval_pp": [
+            -0.6944444444444444,
+            0.08680555555555555
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -6.684027777777778,
+          "level": 0.95,
+          "gained": 20,
+          "lost": 97,
+          "interval_pp": [
+            -8.76736111111111,
+            -4.6875
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.6944444444444444,
+          "level": 0.95,
+          "gained": 8,
+          "lost": 0,
+          "interval_pp": [
+            0.1736111111111111,
+            1.3888888888888888
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 38.19444444444444,
+          "level": 0.95,
+          "gained": 467,
+          "lost": 27,
+          "interval_pp": [
+            33.76736111111111,
+            42.62152777777778
+          ]
+        }
+      }
+    },
+    "x+_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -5.034722222222222,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 58,
+          "interval_pp": [
+            -6.510416666666667,
+            -3.6458333333333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 49.65277777777778,
+          "level": 0.95,
+          "gained": 591,
+          "lost": 19,
+          "interval_pp": [
+            45.05208333333333,
+            54.166666666666664
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.26041666666666663,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.607638888888889
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -9.375,
+          "level": 0.95,
+          "gained": 28,
+          "lost": 136,
+          "interval_pp": [
+            -11.805555555555555,
+            -7.03125
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.4756944444444444,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 0,
+          "interval_pp": [
+            0.5208333333333333,
+            2.604166666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 26.649305555555557,
+          "level": 0.95,
+          "gained": 351,
+          "lost": 44,
+          "interval_pp": [
+            22.743055555555554,
+            30.64236111111111
+          ]
+        }
+      }
+    },
+    "y+_same": {
+      "continue": {
+        "fell": {
+          "delta_pp": -14.322916666666666,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 166,
+          "interval_pp": [
+            -16.927083333333336,
+            -11.805555555555555
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 22.135416666666664,
+          "level": 0.95,
+          "gained": 302,
+          "lost": 47,
+          "interval_pp": [
+            18.14236111111111,
+            26.12847222222222
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.08680555555555555,
+          "level": 0.95,
+          "gained": 7,
+          "lost": 8,
+          "interval_pp": [
+            -0.78125,
+            0.607638888888889
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.34375,
+          "level": 0.95,
+          "gained": 27,
+          "lost": 54,
+          "interval_pp": [
+            -3.9930555555555554,
+            -0.78125
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.3020833333333335,
+          "level": 0.95,
+          "gained": 16,
+          "lost": 1,
+          "interval_pp": [
+            0.607638888888889,
+            2.083333333333333
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 35.85069444444444,
+          "level": 0.95,
+          "gained": 428,
+          "lost": 15,
+          "interval_pp": [
+            31.510416666666668,
+            40.10416666666667
+          ]
+        }
+      }
+    },
+    "y+_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -15.01736111111111,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 175,
+          "interval_pp": [
+            -17.881944444444446,
+            -12.239583333333332
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 27.864583333333332,
+          "level": 0.95,
+          "gained": 359,
+          "lost": 38,
+          "interval_pp": [
+            23.958333333333336,
+            31.68402777777778
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.3472222222222222,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 7,
+          "interval_pp": [
+            -0.9548611111111112,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.7361111111111112,
+          "level": 0.95,
+          "gained": 31,
+          "lost": 51,
+          "interval_pp": [
+            -3.298611111111111,
+            -0.1736111111111111
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.9965277777777777,
+          "level": 0.95,
+          "gained": 24,
+          "lost": 1,
+          "interval_pp": [
+            1.128472222222222,
+            3.038194444444444
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 33.07291666666667,
+          "level": 0.95,
+          "gained": 409,
+          "lost": 28,
+          "interval_pp": [
+            28.73263888888889,
+            37.5
+          ]
+        }
+      }
+    },
+    "x+up_same": {
+      "continue": {
+        "fell": {
+          "delta_pp": -11.458333333333332,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 132,
+          "interval_pp": [
+            -14.23611111111111,
+            -8.854166666666668
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 48.17708333333333,
+          "level": 0.95,
+          "gained": 564,
+          "lost": 9,
+          "interval_pp": [
+            43.83680555555556,
+            52.604166666666664
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.08680555555555555,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 2,
+          "interval_pp": [
+            -0.26041666666666663,
+            0.4340277777777778
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.600694444444445,
+          "level": 0.95,
+          "gained": 20,
+          "lost": 73,
+          "interval_pp": [
+            -6.423611111111111,
+            -2.864583333333333
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.3888888888888888,
+          "level": 0.95,
+          "gained": 16,
+          "lost": 0,
+          "interval_pp": [
+            0.4340277777777778,
+            2.517361111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 38.19444444444444,
+          "level": 0.95,
+          "gained": 465,
+          "lost": 25,
+          "interval_pp": [
+            33.85416666666667,
+            42.53472222222222
+          ]
+        }
+      }
+    },
+    "x+up_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -50.260416666666664,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 579,
+          "interval_pp": [
+            -54.34027777777778,
+            -46.18055555555556
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 47.13541666666667,
+          "level": 0.95,
+          "gained": 547,
+          "lost": 4,
+          "interval_pp": [
+            43.05555555555556,
+            51.302083333333336
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.26041666666666663,
+          "level": 0.95,
+          "gained": 6,
+          "lost": 3,
+          "interval_pp": [
+            -0.1736111111111111,
+            0.6944444444444444
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -7.291666666666667,
+          "level": 0.95,
+          "gained": 28,
+          "lost": 112,
+          "interval_pp": [
+            -9.375,
+            -5.208333333333334
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.4756944444444444,
+          "level": 0.95,
+          "gained": 19,
+          "lost": 2,
+          "interval_pp": [
+            0.5208333333333333,
+            2.604166666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 23.958333333333336,
+          "level": 0.95,
+          "gained": 331,
+          "lost": 55,
+          "interval_pp": [
+            19.96527777777778,
+            28.038194444444443
+          ]
+        }
+      }
+    },
+    "x-up_same": {
+      "continue": {
+        "fell": {
+          "delta_pp": -45.65972222222222,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 527,
+          "interval_pp": [
+            -50.173611111111114,
+            -41.14583333333333
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 30.208333333333332,
+          "level": 0.95,
+          "gained": 381,
+          "lost": 33,
+          "interval_pp": [
+            25.95486111111111,
+            34.46180555555556
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.4340277777777778,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 8,
+          "interval_pp": [
+            -1.128472222222222,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.295138888888888,
+          "level": 0.95,
+          "gained": 19,
+          "lost": 80,
+          "interval_pp": [
+            -7.204861111111111,
+            -3.4722222222222223
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.607638888888889,
+          "level": 0.95,
+          "gained": 10,
+          "lost": 3,
+          "interval_pp": [
+            -0.08680555555555555,
+            1.3888888888888888
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 41.84027777777778,
+          "level": 0.95,
+          "gained": 501,
+          "lost": 19,
+          "interval_pp": [
+            37.41319444444444,
+            46.18055555555556
+          ]
+        }
+      }
+    },
+    "x-up_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -31.42361111111111,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 362,
+          "interval_pp": [
+            -35.41883680555552,
+            -27.51736111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 21.26736111111111,
+          "level": 0.95,
+          "gained": 277,
+          "lost": 32,
+          "interval_pp": [
+            17.53472222222222,
+            25.0
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.1736111111111111,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 6,
+          "interval_pp": [
+            -0.607638888888889,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.951388888888889,
+          "level": 0.95,
+          "gained": 25,
+          "lost": 59,
+          "interval_pp": [
+            -4.600694444444445,
+            -1.3888888888888888
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.3888888888888888,
+          "level": 0.95,
+          "gained": 19,
+          "lost": 3,
+          "interval_pp": [
+            0.4340277777777778,
+            2.517361111111111
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 36.37152777777778,
+          "level": 0.95,
+          "gained": 448,
+          "lost": 29,
+          "interval_pp": [
+            31.770833333333332,
+            40.97222222222222
+          ]
+        }
+      }
+    },
+    "y+up_same": {
+      "continue": {
+        "fell": {
+          "delta_pp": -24.21875,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 281,
+          "interval_pp": [
+            -27.430555555555557,
+            -21.09375
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 22.48263888888889,
+          "level": 0.95,
+          "gained": 302,
+          "lost": 43,
+          "interval_pp": [
+            18.663194444444446,
+            26.302083333333332
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.5208333333333333,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 9,
+          "interval_pp": [
+            -1.128472222222222,
+            0.08680555555555555
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.517361111111111,
+          "level": 0.95,
+          "gained": 31,
+          "lost": 60,
+          "interval_pp": [
+            -4.079861111111112,
+            -0.9548611111111112
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 2.34375,
+          "level": 0.95,
+          "gained": 29,
+          "lost": 2,
+          "interval_pp": [
+            1.3020833333333335,
+            3.5590277777777777
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 34.98263888888889,
+          "level": 0.95,
+          "gained": 429,
+          "lost": 26,
+          "interval_pp": [
+            30.46875,
+            39.49652777777778
+          ]
+        }
+      }
+    },
+    "y+up_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -31.510416666666668,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 363,
+          "interval_pp": [
+            -34.54861111111111,
+            -28.47222222222222
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 23.00347222222222,
+          "level": 0.95,
+          "gained": 300,
+          "lost": 35,
+          "interval_pp": [
+            19.35763888888889,
+            26.5625
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.26041666666666663,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 6,
+          "interval_pp": [
+            -0.8680555555555556,
+            0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -3.9930555555555554,
+          "level": 0.95,
+          "gained": 24,
+          "lost": 70,
+          "interval_pp": [
+            -5.729166666666666,
+            -2.34375
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 2.7777777777777777,
+          "level": 0.95,
+          "gained": 33,
+          "lost": 1,
+          "interval_pp": [
+            1.7361111111111112,
+            3.90625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 29.600694444444443,
+          "level": 0.95,
+          "gained": 367,
+          "lost": 26,
+          "interval_pp": [
+            25.34722222222222,
+            33.85416666666667
+          ]
+        }
+      }
+    },
+    "y-up_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": -28.038194444444443,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 323,
+          "interval_pp": [
+            -31.510416666666668,
+            -24.65277777777778
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 51.736111111111114,
+          "level": 0.95,
+          "gained": 606,
+          "lost": 10,
+          "interval_pp": [
+            47.91666666666667,
+            55.46875
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.3472222222222222,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 5,
+          "interval_pp": [
+            -0.78125,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -9.288194444444445,
+          "level": 0.95,
+          "gained": 37,
+          "lost": 144,
+          "interval_pp": [
+            -11.71875,
+            -6.944444444444445
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.1736111111111111,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.4340277777777778
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 34.63541666666667,
+          "level": 0.95,
+          "gained": 437,
+          "lost": 38,
+          "interval_pp": [
+            30.64236111111111,
+            38.62847222222222
+          ]
+        }
+      }
+    },
+    "+x+y_abrupt": {
+      "continue": {
+        "fell": {
+          "delta_pp": -9.027777777777777,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 108,
+          "interval_pp": [
+            -10.850694444444445,
+            -7.291666666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 16.145833333333336,
+          "level": 0.95,
+          "gained": 218,
+          "lost": 32,
+          "interval_pp": [
+            12.67361111111111,
+            19.70486111111111
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.1736111111111111,
+          "level": 0.95,
+          "gained": 9,
+          "lost": 7,
+          "interval_pp": [
+            -0.5208333333333333,
+            0.8680555555555556
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -6.944444444444445,
+          "level": 0.95,
+          "gained": 16,
+          "lost": 96,
+          "interval_pp": [
+            -9.114583333333332,
+            -4.947916666666666
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 2.517361111111111,
+          "level": 0.95,
+          "gained": 31,
+          "lost": 2,
+          "interval_pp": [
+            1.4756944444444444,
+            3.6458333333333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 12.5,
+          "level": 0.95,
+          "gained": 199,
+          "lost": 55,
+          "interval_pp": [
+            9.461805555555555,
+            15.711805555555555
+          ]
+        }
+      }
+    },
+    "+x+y+up_wave": {
+      "continue": {
+        "fell": {
+          "delta_pp": -21.961805555555554,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 253,
+          "interval_pp": [
+            -25.520833333333332,
+            -18.489583333333336
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 31.163194444444443,
+          "level": 0.95,
+          "gained": 380,
+          "lost": 21,
+          "interval_pp": [
+            27.256944444444443,
+            35.15625
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.4340277777777778,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 6,
+          "interval_pp": [
+            -0.9548611111111112,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.864583333333333,
+          "level": 0.95,
+          "gained": 29,
+          "lost": 62,
+          "interval_pp": [
+            -4.513888888888888,
+            -1.215277777777778
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 1.5625,
+          "level": 0.95,
+          "gained": 23,
+          "lost": 5,
+          "interval_pp": [
+            0.5208333333333333,
+            2.7777777777777777
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 33.07291666666667,
+          "level": 0.95,
+          "gained": 412,
+          "lost": 31,
+          "interval_pp": [
+            28.819444444444443,
+            37.32638888888889
+          ]
+        }
+      }
+    },
+    "-x+y+up_abrupt": {
+      "continue": {
+        "fell": {
+          "delta_pp": -3.298611111111111,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 38,
+          "interval_pp": [
+            -4.600694444444445,
+            -2.170138888888889
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 2.604166666666667,
+          "level": 0.95,
+          "gained": 69,
+          "lost": 39,
+          "interval_pp": [
+            0.3472222222222222,
+            5.034722222222222
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": -0.3472222222222222,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 5,
+          "interval_pp": [
+            -0.8680555555555556,
+            0.08680555555555555
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -3.3854166666666665,
+          "level": 0.95,
+          "gained": 6,
+          "lost": 45,
+          "interval_pp": [
+            -4.774305555555555,
+            -2.083333333333333
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.8680555555555556,
+          "level": 0.95,
+          "gained": 10,
+          "lost": 0,
+          "interval_pp": [
+            0.3472222222222222,
+            1.3888888888888888
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 24.82638888888889,
+          "level": 0.95,
+          "gained": 293,
+          "lost": 7,
+          "interval_pp": [
+            21.006944444444446,
+            28.819444444444443
+          ]
+        }
+      }
+    },
+    "x-_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 38.28125,
+          "level": 0.95,
+          "gained": 500,
+          "lost": 59,
+          "interval_pp": [
+            33.50694444444444,
+            43.05555555555556
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.7777777777777777,
+          "level": 0.95,
+          "gained": 42,
+          "lost": 74,
+          "interval_pp": [
+            -4.861111111111112,
+            -0.78125
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": -0.08680555555555555,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 1,
+          "interval_pp": [
+            -0.26041666666666663,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 40.53819444444444,
+          "level": 0.95,
+          "gained": 500,
+          "lost": 33,
+          "interval_pp": [
+            35.9375,
+            45.13888888888889
+          ]
+        }
+      }
+    },
+    "y-_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 52.43055555555556,
+          "level": 0.95,
+          "gained": 663,
+          "lost": 59,
+          "interval_pp": [
+            47.91666666666667,
+            57.03125
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.642361111111112,
+          "level": 0.95,
+          "gained": 38,
+          "lost": 103,
+          "interval_pp": [
+            -7.8125,
+            -3.5590277777777777
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 41.66666666666667,
+          "level": 0.95,
+          "gained": 503,
+          "lost": 23,
+          "interval_pp": [
+            37.41319444444444,
+            45.92013888888889
+          ]
+        }
+      }
+    },
+    "down_strong": {
+      "continue": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 18.14236111111111,
+          "level": 0.95,
+          "gained": 318,
+          "lost": 109,
+          "interval_pp": [
+            13.10763888888889,
+            23.26388888888889
+          ]
+        }
+      },
+      "exact": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.034722222222222,
+          "level": 0.95,
+          "gained": 15,
+          "lost": 73,
+          "interval_pp": [
+            -6.770833333333333,
+            -3.3854166666666665
+          ]
+        }
+      },
+      "average": {
+        "fell": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 45.13888888888889,
+          "level": 0.95,
+          "gained": 528,
+          "lost": 8,
+          "interval_pp": [
+            40.88541666666667,
+            49.56597222222222
+          ]
+        }
+      }
+    }
+  }
+}

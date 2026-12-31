@@ -1,0 +1,607 @@
+{
+  "seeds": [
+    21500,
+    21501,
+    21502,
+    21503,
+    21504,
+    21505,
+    21506,
+    21507,
+    21508,
+    21509,
+    21510,
+    21511
+  ],
+  "forces": [
+    "control",
+    "ramp",
+    "ramp20",
+    "y+_same",
+    "x+up_same"
+  ],
+  "cubes": {
+    "nominal": [
+      1.0,
+      1.0
+    ],
+    "side_4.0": [
+      0.8,
+      1.0
+    ],
+    "side_4.5": [
+      0.9,
+      1.0
+    ],
+    "side_5.5": [
+      1.1,
+      1.0
+    ],
+    "side_6.0": [
+      1.2,
+      1.0
+    ],
+    "mass_half": [
+      1.0,
+      0.5
+    ],
+    "mass_1.5": [
+      1.0,
+      1.5
+    ],
+    "mass_double": [
+      1.0,
+      2.0
+    ],
+    "small_light": [
+      0.9,
+      0.7290000000000001
+    ],
+    "large_heavy": [
+      1.1,
+      1.3310000000000004
+    ]
+  },
+  "arms": {
+    "nominal": {
+      "continue": {
+        "trials": 144,
+        "falls": 10,
+        "goals": 38,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 83,
+        "alarms": 138,
+        "early_alarms": 0,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 82,
+        "alarms": 143,
+        "early_alarms": 3,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 75,
+        "alarms": 143,
+        "early_alarms": 3,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 1.2338403406706409,
+        "final_estimate_bias_deg": -0.23513811353707906
+      }
+    },
+    "side_4.0": {
+      "continue": {
+        "trials": 144,
+        "falls": 103,
+        "goals": 4,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 48,
+        "goals": 17,
+        "alarms": 144,
+        "early_alarms": 0,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 53,
+        "goals": 20,
+        "alarms": 144,
+        "early_alarms": 4,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 4,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 54,
+        "goals": 18,
+        "alarms": 144,
+        "early_alarms": 4,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 4,
+        "control_falls": 0,
+        "final_estimate_error_deg": 7.213950457361587,
+        "final_estimate_bias_deg": 2.710811886515445
+      }
+    },
+    "side_4.5": {
+      "continue": {
+        "trials": 144,
+        "falls": 70,
+        "goals": 24,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 8,
+        "goals": 70,
+        "alarms": 144,
+        "early_alarms": 4,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 2,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 18,
+        "goals": 58,
+        "alarms": 144,
+        "early_alarms": 2,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 15,
+        "goals": 46,
+        "alarms": 144,
+        "early_alarms": 2,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 4,
+        "control_falls": 0,
+        "final_estimate_error_deg": 4.219626782610584,
+        "final_estimate_bias_deg": 1.0994493518526336
+      }
+    },
+    "side_5.5": {
+      "continue": {
+        "trials": 144,
+        "falls": 26,
+        "goals": 41,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 11,
+        "goals": 58,
+        "alarms": 130,
+        "early_alarms": 0,
+        "median_delay": 9.0,
+        "controls": 36,
+        "control_alarms": 2,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 11,
+        "goals": 79,
+        "alarms": 120,
+        "early_alarms": 21,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 19,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 10,
+        "goals": 48,
+        "alarms": 120,
+        "early_alarms": 21,
+        "median_delay": 2.5,
+        "controls": 36,
+        "control_alarms": 18,
+        "control_falls": 0,
+        "final_estimate_error_deg": 4.9412999999970815,
+        "final_estimate_bias_deg": -3.048129374422895
+      }
+    },
+    "side_6.0": {
+      "continue": {
+        "trials": 144,
+        "falls": 73,
+        "goals": 32,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 24,
+        "goals": 53,
+        "alarms": 137,
+        "early_alarms": 0,
+        "median_delay": 5.0,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 36,
+        "goals": 58,
+        "alarms": 110,
+        "early_alarms": 6,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 19,
+        "goals": 24,
+        "alarms": 113,
+        "early_alarms": 7,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 2,
+        "control_falls": 0,
+        "final_estimate_error_deg": 8.82109300678277,
+        "final_estimate_bias_deg": -3.6525509093961848
+      }
+    },
+    "mass_half": {
+      "continue": {
+        "trials": 144,
+        "falls": 28,
+        "goals": 32,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 2,
+        "goals": 77,
+        "alarms": 144,
+        "early_alarms": 0,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 5,
+        "goals": 80,
+        "alarms": 144,
+        "early_alarms": 41,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 32,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 4,
+        "goals": 68,
+        "alarms": 144,
+        "early_alarms": 41,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 32,
+        "control_falls": 0,
+        "final_estimate_error_deg": 2.5639066991184367,
+        "final_estimate_bias_deg": -0.034376725430412106
+      }
+    },
+    "mass_1.5": {
+      "continue": {
+        "trials": 144,
+        "falls": 2,
+        "goals": 51,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 0,
+        "goals": 84,
+        "alarms": 140,
+        "early_alarms": 0,
+        "median_delay": 5.0,
+        "controls": 36,
+        "control_alarms": 2,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 87,
+        "alarms": 142,
+        "early_alarms": 6,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 11,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 84,
+        "alarms": 143,
+        "early_alarms": 6,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 11,
+        "control_falls": 0,
+        "final_estimate_error_deg": 1.2130478742163484,
+        "final_estimate_bias_deg": 0.37322278818560073
+      }
+    },
+    "mass_double": {
+      "continue": {
+        "trials": 144,
+        "falls": 1,
+        "goals": 49,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 0,
+        "goals": 84,
+        "alarms": 139,
+        "early_alarms": 0,
+        "median_delay": 6.0,
+        "controls": 36,
+        "control_alarms": 3,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 0,
+        "goals": 92,
+        "alarms": 144,
+        "early_alarms": 59,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 29,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 0,
+        "goals": 74,
+        "alarms": 144,
+        "early_alarms": 59,
+        "median_delay": 3.0,
+        "controls": 36,
+        "control_alarms": 29,
+        "control_falls": 0,
+        "final_estimate_error_deg": 1.7654829271977233,
+        "final_estimate_bias_deg": 0.47436066404210286
+      }
+    },
+    "small_light": {
+      "continue": {
+        "trials": 144,
+        "falls": 84,
+        "goals": 30,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 24,
+        "goals": 55,
+        "alarms": 144,
+        "early_alarms": 0,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 1,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 29,
+        "goals": 55,
+        "alarms": 144,
+        "early_alarms": 17,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 14,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 29,
+        "goals": 38,
+        "alarms": 144,
+        "early_alarms": 17,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 14,
+        "control_falls": 0,
+        "final_estimate_error_deg": 5.452688457287975,
+        "final_estimate_bias_deg": 0.5545001912746168
+      }
+    },
+    "large_heavy": {
+      "continue": {
+        "trials": 144,
+        "falls": 14,
+        "goals": 53,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 144,
+        "falls": 6,
+        "goals": 70,
+        "alarms": 127,
+        "early_alarms": 0,
+        "median_delay": 9.0,
+        "controls": 36,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 144,
+        "falls": 7,
+        "goals": 80,
+        "alarms": 117,
+        "early_alarms": 42,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 21,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 144,
+        "falls": 6,
+        "goals": 64,
+        "alarms": 117,
+        "early_alarms": 36,
+        "median_delay": 2.0,
+        "controls": 36,
+        "control_alarms": 22,
+        "control_falls": 0,
+        "final_estimate_error_deg": 4.106757322298582,
+        "final_estimate_bias_deg": -2.3875108482536325
+      }
+    }
+  }
+}

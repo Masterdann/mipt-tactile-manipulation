@@ -1,4 +1,7 @@
+gymnasium==1.4.0
 gymnasium-robotics==1.4.2
+matplotlib==3.11.2
 mujoco==3.3.7
-matplotlib
+numpy==2.5.5
+pillow==13.0.0
 torch==2.9.1

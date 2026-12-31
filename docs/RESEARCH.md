@@ -1,0 +1,42 @@
+# Research summary
+
+## Measurements
+
+A finger supports the cube when the summed normal force of its MuJoCo finger–cube contacts is at least 0.05 N. A support-loss onset follows a stable grasp and marks the first of three consecutive samples with fewer than two supporting fingers. Simulation contact forces supply the labels. The offline predictors receive tactile readings. Support loss and a confirmed fall are measured separately.
+
+The closed-loop benchmark uses matched initial states, deterministic external perturbations, and held-out seeds. It reports falls, recovery at a fixed deadline, yaw error, and joint recovery and rotation success. Frame-wise measurements include actual support, alarm timing, the applied actuator command, and resumption.
+
+## Offline prediction
+
+The dataset contains 420 episodes. Evaluation splits are grouped by seed, and the prediction horizon is 200 ms. On the recorded test split, persistence attained average precision of 0.306 and warned on 18 of 42 evaluable losses. The one-frame MLP attained 0.330 and warned on 11 of 42, with 5.0 false alarms per evaluated minute versus 13.2 for persistence. The eight-frame MLP attained 0.175. The missed-event trace records a failure in which the first tactile sample affected by the pulse coincided with the onset of contact loss. [Metrics](../results/offline-v1/metrics.json) · [Missed event](../results/offline-v1/missed-event.json)
+
+## Simulated control
+
+1. **Early interventions.** We compared reactive and predictive triggers under a shared intervention, tested finger-specific corrections, and studied how much lead time a recovery action can exploit. Early predictive scores supported an offline comparison and gave limited recovery gains with the initial fixed correction.
+2. **Pause, regrasp, and resume.** We compared turning, pausing, active regrasp, and gradual drive resumption. A simulator pose check blocked resumption when the cube was outside the grasp zone. The detector and verified ramp were frozen for later intervention comparisons.
+3. **Learned control.** The ablation compared proprioception and cube pose, tactile history added to those inputs, and the same tactile inputs with an auxiliary prediction loss. We evaluated frozen policies at held-out seeds and friction settings. The auxiliary prediction head learned the target. The measured control difference depended on the friction setting.
+4. **Angular correction after resumption.** We validated finger contact using tactile readings and proximity to the cube, then calibrated the index and thumb. Requiring another finger in support reduced repeated support losses for the 160 ms correction relative to the same correction without the additional requirement. Drop outcomes in that experiment preceded completion of the ramp.
+5. **Directed grip reinforcement during the pause.** The first study tested a tactile unloading rule. A second used cube proximity when the tactile rule could identify no qualifying target. In the 256-seed replication, directed reinforcement reduced falls from 279 to 269 out of 768 trials with the upward pulse. With the outward pulse, both the existing and directed policies had 188 falls out of 768. The main effect across directions fell short of the preregistered adoption criteria. [Protocol](../results/pause-boost-replication-v1/protocol.json) · [Results and intervals](../results/pause-boost-replication-v1/summary.json)
+
+## Findings of the first phase
+
+- **Reactive regrasp in simulation.** In 2,304 paired perturbed episodes, triggering the same regrasp at Δv instead of continuing prevented 87 falls and introduced 13. Falls declined from 543 to 469, an absolute reduction of 3.21 percentage points (95% seed-clustered CI, 2.34 to 4.12). [Paired results](../results/support-gap-gate-v1/summary.json)
+- **Alert substitution within budget.** In the 800 ms ramp, a frozen rule combining tactile and kinematic scores with a recalibrated Δv threshold gained nine useful warnings and lost one compared with Δv. It met both false-alarm caps and covered 7 of 621 late losses. [Alert substitution](../results/reallocated-coverage-v1/summary.json)
+- **Final signal comparison.** On 384 new seeds, adding signed cube motion and tactile load transfer increased late-loss coverage from 123 to 175 of 619. The expanded rule exceeded the no-pulse control cap (113 versus 96) and retained only 13 of 24 useful Δv alerts. Neither candidate met the criteria for a closed-loop test. [Final comparison](../results/directional-coverage-v1/summary.json)
+
+## Closed-loop findings with touch
+
+Each test below used 384 new seeds (256 for the three tests with other cubes), three friction settings and rules frozen before a single run.
+
+- **Catch-and-resume maneuver.** With the same Δv alarm, falls dropped from 194 to 45 of 2,304 and successful turns rose from 830 to 1,709, compared with the earlier regrasp. [Results](../results/catch-resume-confirmation-v1/summary.json)
+- **Need for an alarm.** The best fixed start left 63 falls, against 36 with Δv. [Results](../results/always-on-confirmation-v1/summary.json)
+- **Retrained touch alarm.** Trained and tested with sensor noise, it left 48 falls, against 190 without a maneuver, 57 with Δv and 113 at another seed's alarm time. [Results](../results/touch-alarm-confirmation-v1/summary.json)
+- **Coverage criterion.** The original criterion failed because it rejects alarms more than five frames early. A corrected version, proposed after that failure, passed on two new cohorts. [Results](../results/touch-generalization-v1/summary.json)
+- **Varied forces.** An alarm trained on many push directions left 1,949 falls of 16,128, against 5,739 without a maneuver and 1,749 with Δv. It missed the 1-point margin (+1.24 points, 99.2% CI 0.66 to 1.81) and caused no falls under harmless pushes. [Results](../results/multidirection-alarm-v1/summary.json)
+- **Estimated yaw.** Replacing the exact cube yaw everywhere with an estimate from touch, joints and commands kept falls unchanged (2,912 and 2,945 of 19,584) and cost 5.31 points of successful turns, beyond the 5-point margin. [Results](../results/estimated-yaw-v1/summary.json)
+- **Unfamiliar cubes.** Without retraining, falls went from 2,283 to 765 of 6,144 with another size and from 877 to 246 with another weight. Both groups missed the 1-point falls margin against Δv (+2.82 and +1.20 points) and the 5-point turns margin against the exact yaw (−9.88 and −10.35). False alarms rose sharply with another weight. [Results](../results/new-cubes-v1/summary.json)
+- **Networks trained on varied cubes.** On cubes kept out of training, false alarms with another weight fell from 1,258 to 74 of 1,536 and turns rose by 6.18 points with another size and 4.59 with another weight. Falls did not improve against the earlier networks (+0.26 and +0.65 points, both intervals crossing the 1-point margin) and stayed behind Δv, mostly under the sideways push. [Results](../results/varied-cubes-v1/summary.json)
+- **Maneuver tuned on varied cubes.** With those networks and cubes kept out of tuning, falls went from 1,011 to 581 of 7,680 with another size and from 347 to 170 with another weight, and turns rose by 5.26 and 4.79 points. All eight rules were met, including at most 1 point more falls than Δv with the earlier maneuver. [Results](../results/varied-maneuver-v1/summary.json)
+- **Imperfect sensors and motors.** Without retraining, falls stayed well below no maneuver under all eight faults, but only 12 of 25 rules were met. Among single faults, sensors 80 ms late raised falls most (373 of 3,840, against 149 without faults), and losing touch in one finger cost 15.60 points of turns. With no faults and the same maneuver, touch left 1.61 points more falls than Δv, beyond the 1-point margin. [Results](../results/imperfect-hardware-v1/summary.json)
+
+In this simulation, a touch-only alarm triggers a useful recovery in time. It does not match the exact-pose alarm under varied forces. The full controller also works without reading the cube pose during the turn, from a given starting point. It still prevents falls with cubes of another size or weight, and tuning the maneuver on varied cubes roughly halved the falls that remained. Simulated delays and dead touch channels weaken it without cancelling the benefit. Physical transfer would require calibrated sensing, measured latency and repeated hardware trials. [Scientific report](INFORME_CIENTIFICO.md)

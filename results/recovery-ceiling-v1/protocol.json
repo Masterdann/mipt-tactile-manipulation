@@ -1,0 +1,30 @@
+{
+  "cases": 140,
+  "selection": "Falls in all five arms of light-touch-confirmation-v1",
+  "settings": {
+    "fingers_at_alarm": [
+      "alarm",
+      false
+    ],
+    "fingers_at_force_start": [
+      "force",
+      false
+    ],
+    "fingers_and_wrist_at_alarm": [
+      "alarm",
+      true
+    ]
+  },
+  "search": {
+    "method": "Cross-entropy over two held postures",
+    "first_stage_frames": 6,
+    "population": 48,
+    "elite": 8,
+    "max_iterations": 10,
+    "initial_spread": 0.35,
+    "stop_after_solutions": 12
+  },
+  "kept": "No sustained fall until 25 frames after the usual end of the trial",
+  "robust": "Kept in at least 80% of 20 fresh repeats with force error +-10% and action noise 0.02. Finalists are chosen with 10 separate repeats.",
+  "reading": "Hindsight upper bound for a controller. Main figure: robust solutions with fingers only at the dv alarm."
+}

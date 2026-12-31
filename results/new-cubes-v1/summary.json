@@ -1,0 +1,1548 @@
+{
+  "confirmed": {
+    "other_size: fewer_falls_than_continue": true,
+    "other_size: falls_as_good_as_dv": false,
+    "other_size: more_turns_than_continue": true,
+    "other_size: turns_close_to_exact_yaw": false,
+    "other_weight: fewer_falls_than_continue": true,
+    "other_weight: falls_as_good_as_dv": false,
+    "other_weight: more_turns_than_continue": true,
+    "other_weight: turns_close_to_exact_yaw": false
+  },
+  "tests": {
+    "other_size: fewer_falls_than_continue": {
+      "delta_pp": -24.70703125,
+      "level": 0.99375,
+      "gained": 90,
+      "lost": 1608,
+      "interval_pp": [
+        -26.888020833333332,
+        -22.444661458333336
+      ],
+      "limit_pp": 0.0
+    },
+    "other_size: falls_as_good_as_dv": {
+      "delta_pp": 2.815755208333333,
+      "level": 0.99375,
+      "gained": 300,
+      "lost": 127,
+      "interval_pp": [
+        1.6438802083333333,
+        4.00390625
+      ],
+      "limit_pp": 1.0
+    },
+    "other_size: more_turns_than_continue": {
+      "delta_pp": 7.356770833333333,
+      "level": 0.99375,
+      "gained": 1135,
+      "lost": 683,
+      "interval_pp": [
+        3.3854166666666665,
+        11.23865763346353
+      ],
+      "limit_pp": 0.0
+    },
+    "other_size: turns_close_to_exact_yaw": {
+      "delta_pp": -9.879557291666668,
+      "level": 0.99375,
+      "gained": 262,
+      "lost": 869,
+      "interval_pp": [
+        -12.036183675130212,
+        -7.763671875
+      ],
+      "limit_pp": -5.0
+    },
+    "other_weight: fewer_falls_than_continue": {
+      "delta_pp": -10.270182291666668,
+      "level": 0.99375,
+      "gained": 12,
+      "lost": 643,
+      "interval_pp": [
+        -11.767578125,
+        -8.821614583333332
+      ],
+      "limit_pp": 0.0
+    },
+    "other_weight: falls_as_good_as_dv": {
+      "delta_pp": 1.2044270833333335,
+      "level": 0.99375,
+      "gained": 116,
+      "lost": 42,
+      "interval_pp": [
+        0.610300699869788,
+        1.8229166666666667
+      ],
+      "limit_pp": 1.0
+    },
+    "other_weight: more_turns_than_continue": {
+      "delta_pp": 17.171223958333336,
+      "level": 0.99375,
+      "gained": 1659,
+      "lost": 604,
+      "interval_pp": [
+        13.606669108072907,
+        20.849609375
+      ],
+      "limit_pp": 0.0
+    },
+    "other_weight: turns_close_to_exact_yaw": {
+      "delta_pp": -10.3515625,
+      "level": 0.99375,
+      "gained": 207,
+      "lost": 843,
+      "interval_pp": [
+        -12.874348958333334,
+        -7.975260416666667
+      ],
+      "limit_pp": -5.0
+    }
+  },
+  "cubes": {
+    "nominal": {
+      "continue": {
+        "trials": 3072,
+        "falls": 392,
+        "goals": 902,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 103,
+        "goals": 1995,
+        "alarms": 2962,
+        "early_alarms": 88,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 51,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 120,
+        "goals": 1961,
+        "alarms": 3065,
+        "early_alarms": 21,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 13,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 117,
+        "goals": 1815,
+        "alarms": 3064,
+        "early_alarms": 22,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 18,
+        "control_falls": 0,
+        "final_estimate_error_deg": 1.4102723259521905,
+        "final_estimate_bias_deg": -0.11029839376414574
+      }
+    },
+    "side_4.5": {
+      "continue": {
+        "trials": 3072,
+        "falls": 1505,
+        "goals": 466,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 243,
+        "goals": 1285,
+        "alarms": 3072,
+        "early_alarms": 40,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 57,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 362,
+        "goals": 1052,
+        "alarms": 3072,
+        "early_alarms": 224,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 117,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 360,
+        "goals": 835,
+        "alarms": 3072,
+        "early_alarms": 225,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 113,
+        "control_falls": 0,
+        "final_estimate_error_deg": 4.845223468623853,
+        "final_estimate_bias_deg": 1.4978039654109765
+      }
+    },
+    "side_5.5": {
+      "continue": {
+        "trials": 3072,
+        "falls": 778,
+        "goals": 527,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 349,
+        "goals": 949,
+        "alarms": 2846,
+        "early_alarms": 68,
+        "median_delay": 7.0,
+        "controls": 768,
+        "control_alarms": 63,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 447,
+        "goals": 1000,
+        "alarms": 2677,
+        "early_alarms": 266,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 235,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 405,
+        "goals": 610,
+        "alarms": 2682,
+        "early_alarms": 283,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 265,
+        "control_falls": 0,
+        "final_estimate_error_deg": 5.968199901589257,
+        "final_estimate_bias_deg": -2.8238111140583673
+      }
+    },
+    "mass_half": {
+      "continue": {
+        "trials": 3072,
+        "falls": 799,
+        "goals": 713,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 139,
+        "goals": 1665,
+        "alarms": 3013,
+        "early_alarms": 144,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 66,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 223,
+        "goals": 1676,
+        "alarms": 3072,
+        "early_alarms": 667,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 577,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 216,
+        "goals": 1393,
+        "alarms": 3072,
+        "early_alarms": 656,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 578,
+        "control_falls": 0,
+        "final_estimate_error_deg": 2.6777415271329033,
+        "final_estimate_bias_deg": -0.7130906089983663
+      }
+    },
+    "mass_double": {
+      "continue": {
+        "trials": 3072,
+        "falls": 78,
+        "goals": 1304,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 33,
+        "goals": 1987,
+        "alarms": 2844,
+        "early_alarms": 48,
+        "median_delay": 6.0,
+        "controls": 768,
+        "control_alarms": 48,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 31,
+        "goals": 2032,
+        "alarms": 3043,
+        "early_alarms": 1192,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 671,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 30,
+        "goals": 1679,
+        "alarms": 3043,
+        "early_alarms": 1187,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 673,
+        "control_falls": 0,
+        "final_estimate_error_deg": 2.0808706703441735,
+        "final_estimate_bias_deg": 0.6542097098257352
+      }
+    },
+    "side_4.0": {
+      "continue": {
+        "trials": 3072,
+        "falls": 2242,
+        "goals": 95,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 1117,
+        "goals": 396,
+        "alarms": 3072,
+        "early_alarms": 16,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 6,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 1163,
+        "goals": 321,
+        "alarms": 3072,
+        "early_alarms": 206,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 106,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 1180,
+        "goals": 288,
+        "alarms": 3072,
+        "early_alarms": 205,
+        "median_delay": 2.0,
+        "controls": 768,
+        "control_alarms": 106,
+        "control_falls": 0,
+        "final_estimate_error_deg": 9.47130973972468,
+        "final_estimate_bias_deg": 3.423249903458496
+      }
+    },
+    "side_6.0": {
+      "continue": {
+        "trials": 3072,
+        "falls": 1674,
+        "goals": 385,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 768,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 3072,
+        "falls": 629,
+        "goals": 555,
+        "alarms": 2873,
+        "early_alarms": 44,
+        "median_delay": 5.0,
+        "controls": 768,
+        "control_alarms": 61,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 3072,
+        "falls": 908,
+        "goals": 550,
+        "alarms": 2355,
+        "early_alarms": 284,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 109,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 3072,
+        "falls": 746,
+        "goals": 306,
+        "alarms": 2355,
+        "early_alarms": 345,
+        "median_delay": 3.0,
+        "controls": 768,
+        "control_alarms": 136,
+        "control_falls": 0,
+        "final_estimate_error_deg": 8.615392353995235,
+        "final_estimate_bias_deg": -2.5218963085290578
+      }
+    }
+  },
+  "groups": {
+    "other_size": {
+      "continue": {
+        "trials": 6144,
+        "falls": 2283,
+        "goals": 993,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 1536,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 6144,
+        "falls": 592,
+        "goals": 2234,
+        "alarms": 5918,
+        "early_alarms": 108,
+        "median_delay": 3.0,
+        "controls": 1536,
+        "control_alarms": 120,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 6144,
+        "falls": 809,
+        "goals": 2052,
+        "alarms": 5749,
+        "early_alarms": 490,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 352,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 6144,
+        "falls": 765,
+        "goals": 1445,
+        "alarms": 5754,
+        "early_alarms": 508,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 378,
+        "control_falls": 0,
+        "final_estimate_error_deg": 5.403057748773694,
+        "final_estimate_bias_deg": -0.648941920052103
+      }
+    },
+    "other_weight": {
+      "continue": {
+        "trials": 6144,
+        "falls": 877,
+        "goals": 2017,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 1536,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 6144,
+        "falls": 172,
+        "goals": 3652,
+        "alarms": 5857,
+        "early_alarms": 192,
+        "median_delay": 5.0,
+        "controls": 1536,
+        "control_alarms": 114,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 6144,
+        "falls": 254,
+        "goals": 3708,
+        "alarms": 6115,
+        "early_alarms": 1859,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 1248,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 6144,
+        "falls": 246,
+        "goals": 3072,
+        "alarms": 6115,
+        "early_alarms": 1843,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 1251,
+        "control_falls": 0,
+        "final_estimate_error_deg": 2.371839191329155,
+        "final_estimate_bias_deg": -0.012335401207160103
+      }
+    },
+    "extreme_size": {
+      "continue": {
+        "trials": 6144,
+        "falls": 3916,
+        "goals": 480,
+        "alarms": 0,
+        "early_alarms": 0,
+        "median_delay": null,
+        "controls": 1536,
+        "control_alarms": 0,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "dv": {
+        "trials": 6144,
+        "falls": 1746,
+        "goals": 951,
+        "alarms": 5945,
+        "early_alarms": 60,
+        "median_delay": 3.0,
+        "controls": 1536,
+        "control_alarms": 67,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "touch": {
+        "trials": 6144,
+        "falls": 2071,
+        "goals": 871,
+        "alarms": 5427,
+        "early_alarms": 490,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 215,
+        "control_falls": 0,
+        "final_estimate_error_deg": 0.0,
+        "final_estimate_bias_deg": 0.0
+      },
+      "sightless": {
+        "trials": 6144,
+        "falls": 1926,
+        "goals": 594,
+        "alarms": 5427,
+        "early_alarms": 550,
+        "median_delay": 2.0,
+        "controls": 1536,
+        "control_alarms": 242,
+        "control_falls": 0,
+        "final_estimate_error_deg": 9.011071924040477,
+        "final_estimate_bias_deg": 0.2264681203702982
+      }
+    }
+  },
+  "differences": {
+    "other_size": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -24.70703125,
+          "level": 0.95,
+          "gained": 90,
+          "lost": 1608,
+          "interval_pp": [
+            -26.302083333333332,
+            -23.128255208333336
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 7.356770833333333,
+          "level": 0.95,
+          "gained": 1135,
+          "lost": 683,
+          "interval_pp": [
+            4.475911458333334,
+            10.139973958333332
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 2.815755208333333,
+          "level": 0.95,
+          "gained": 300,
+          "lost": 127,
+          "interval_pp": [
+            1.9856770833333333,
+            3.662109375
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -12.841796875,
+          "level": 0.95,
+          "gained": 444,
+          "lost": 1233,
+          "interval_pp": [
+            -14.680989583333334,
+            -11.067708333333332
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.7161458333333333,
+          "level": 0.95,
+          "gained": 71,
+          "lost": 115,
+          "interval_pp": [
+            -1.3346354166666665,
+            -0.13020833333333331
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -9.879557291666668,
+          "level": 0.95,
+          "gained": 262,
+          "lost": 869,
+          "interval_pp": [
+            -11.442057291666668,
+            -8.3984375
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 3.5319010416666665,
+          "level": 0.95,
+          "gained": 295,
+          "lost": 78,
+          "interval_pp": [
+            2.83203125,
+            4.231770833333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.962239583333333,
+          "level": 0.95,
+          "gained": 599,
+          "lost": 781,
+          "interval_pp": [
+            -4.557291666666666,
+            -1.3997395833333335
+          ]
+        }
+      }
+    },
+    "other_weight": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -10.270182291666668,
+          "level": 0.95,
+          "gained": 12,
+          "lost": 643,
+          "interval_pp": [
+            -11.344401041666668,
+            -9.228515625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 17.171223958333336,
+          "level": 0.95,
+          "gained": 1659,
+          "lost": 604,
+          "interval_pp": [
+            14.583333333333334,
+            19.775390625
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 1.2044270833333335,
+          "level": 0.95,
+          "gained": 116,
+          "lost": 42,
+          "interval_pp": [
+            0.78125,
+            1.6438802083333333
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -9.440104166666668,
+          "level": 0.95,
+          "gained": 496,
+          "lost": 1076,
+          "interval_pp": [
+            -11.458333333333332,
+            -7.486979166666667
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.13020833333333331,
+          "level": 0.95,
+          "gained": 8,
+          "lost": 16,
+          "interval_pp": [
+            -0.32552083333333337,
+            0.048828125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -10.3515625,
+          "level": 0.95,
+          "gained": 207,
+          "lost": 843,
+          "interval_pp": [
+            -12.158203125,
+            -8.642578125
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 1.3346354166666665,
+          "level": 0.95,
+          "gained": 124,
+          "lost": 42,
+          "interval_pp": [
+            0.87890625,
+            1.8229166666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 0.9114583333333334,
+          "level": 0.95,
+          "gained": 505,
+          "lost": 449,
+          "interval_pp": [
+            -0.22786458333333334,
+            2.067057291666667
+          ]
+        }
+      }
+    },
+    "extreme_size": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -32.38932291666667,
+          "level": 0.95,
+          "gained": 94,
+          "lost": 2084,
+          "interval_pp": [
+            -34.29361979166667,
+            -30.452473958333332
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 1.85546875,
+          "level": 0.95,
+          "gained": 502,
+          "lost": 388,
+          "interval_pp": [
+            0.244140625,
+            3.466796875
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 2.9296875,
+          "level": 0.95,
+          "gained": 519,
+          "lost": 339,
+          "interval_pp": [
+            1.7740885416666667,
+            4.1015625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.810546875,
+          "level": 0.95,
+          "gained": 310,
+          "lost": 667,
+          "interval_pp": [
+            -7.486979166666667,
+            -4.166666666666666
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -2.360026041666667,
+          "level": 0.95,
+          "gained": 175,
+          "lost": 320,
+          "interval_pp": [
+            -3.1901041666666665,
+            -1.5462239583333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.508463541666666,
+          "level": 0.95,
+          "gained": 207,
+          "lost": 484,
+          "interval_pp": [
+            -6.005859375,
+            -3.076171875
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 5.289713541666666,
+          "level": 0.95,
+          "gained": 533,
+          "lost": 208,
+          "interval_pp": [
+            4.296875,
+            6.282552083333333
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.3020833333333335,
+          "level": 0.95,
+          "gained": 359,
+          "lost": 439,
+          "interval_pp": [
+            -2.587890625,
+            0.03255208333333333
+          ]
+        }
+      }
+    },
+    "nominal": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -8.951822916666668,
+          "level": 0.95,
+          "gained": 8,
+          "lost": 283,
+          "interval_pp": [
+            -10.384114583333332,
+            -7.584635416666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 29.720052083333332,
+          "level": 0.95,
+          "gained": 1074,
+          "lost": 161,
+          "interval_pp": [
+            25.944010416666668,
+            33.49609375
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 0.4557291666666667,
+          "level": 0.95,
+          "gained": 34,
+          "lost": 20,
+          "interval_pp": [
+            -0.03255208333333333,
+            1.0091145833333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -5.859375,
+          "level": 0.95,
+          "gained": 171,
+          "lost": 351,
+          "interval_pp": [
+            -7.682291666666667,
+            -4.069010416666666
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.09765625,
+          "level": 0.95,
+          "gained": 6,
+          "lost": 9,
+          "interval_pp": [
+            -0.35807291666666663,
+            0.13020833333333331
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -4.752604166666666,
+          "level": 0.95,
+          "gained": 63,
+          "lost": 209,
+          "interval_pp": [
+            -5.989583333333334,
+            -3.515625
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 0.5533854166666667,
+          "level": 0.95,
+          "gained": 35,
+          "lost": 18,
+          "interval_pp": [
+            0.03255208333333333,
+            1.1067708333333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.1067708333333335,
+          "level": 0.95,
+          "gained": 181,
+          "lost": 215,
+          "interval_pp": [
+            -2.63671875,
+            0.4231770833333333
+          ]
+        }
+      }
+    },
+    "side_4.5": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -37.27213541666667,
+          "level": 0.95,
+          "gained": 58,
+          "lost": 1203,
+          "interval_pp": [
+            -39.81119791666667,
+            -34.765625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 12.01171875,
+          "level": 0.95,
+          "gained": 669,
+          "lost": 300,
+          "interval_pp": [
+            9.212239583333332,
+            14.811197916666666
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 3.80859375,
+          "level": 0.95,
+          "gained": 153,
+          "lost": 36,
+          "interval_pp": [
+            2.897135416666667,
+            4.720052083333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -14.6484375,
+          "level": 0.95,
+          "gained": 232,
+          "lost": 682,
+          "interval_pp": [
+            -16.829427083333336,
+            -12.5
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.06510416666666666,
+          "level": 0.95,
+          "gained": 13,
+          "lost": 15,
+          "interval_pp": [
+            -0.4557291666666667,
+            0.32552083333333337
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -7.063802083333333,
+          "level": 0.95,
+          "gained": 157,
+          "lost": 374,
+          "interval_pp": [
+            -8.756510416666668,
+            -5.403645833333334
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 3.8736979166666665,
+          "level": 0.95,
+          "gained": 153,
+          "lost": 34,
+          "interval_pp": [
+            2.994791666666667,
+            4.78515625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -7.584635416666667,
+          "level": 0.95,
+          "gained": 260,
+          "lost": 493,
+          "interval_pp": [
+            -9.537760416666668,
+            -5.598958333333334
+          ]
+        }
+      }
+    },
+    "side_5.5": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -12.141927083333332,
+          "level": 0.95,
+          "gained": 32,
+          "lost": 405,
+          "interval_pp": [
+            -14.225260416666666,
+            -10.123697916666668
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 2.701822916666667,
+          "level": 0.95,
+          "gained": 466,
+          "lost": 383,
+          "interval_pp": [
+            -1.7252604166666667,
+            6.93359375
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 1.8229166666666667,
+          "level": 0.95,
+          "gained": 147,
+          "lost": 91,
+          "interval_pp": [
+            0.4557291666666667,
+            3.1901041666666665
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -11.03515625,
+          "level": 0.95,
+          "gained": 212,
+          "lost": 551,
+          "interval_pp": [
+            -14.0625,
+            -8.104654947916739
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -1.3671875,
+          "level": 0.95,
+          "gained": 58,
+          "lost": 100,
+          "interval_pp": [
+            -2.5390625,
+            -0.26041666666666663
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -12.6953125,
+          "level": 0.95,
+          "gained": 105,
+          "lost": 495,
+          "interval_pp": [
+            -15.462239583333334,
+            -10.057779947916739
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 3.1901041666666665,
+          "level": 0.95,
+          "gained": 142,
+          "lost": 44,
+          "interval_pp": [
+            2.083333333333333,
+            4.329427083333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 1.66015625,
+          "level": 0.95,
+          "gained": 339,
+          "lost": 288,
+          "interval_pp": [
+            -0.9114583333333334,
+            4.231770833333334
+          ]
+        }
+      }
+    },
+    "mass_half": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -18.977864583333336,
+          "level": 0.95,
+          "gained": 8,
+          "lost": 591,
+          "interval_pp": [
+            -20.963541666666664,
+            -17.024739583333336
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 22.135416666666664,
+          "level": 0.95,
+          "gained": 893,
+          "lost": 213,
+          "interval_pp": [
+            18.782552083333336,
+            25.48828125
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 2.506510416666667,
+          "level": 0.95,
+          "gained": 106,
+          "lost": 29,
+          "interval_pp": [
+            1.7252604166666667,
+            3.3203125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -8.854166666666668,
+          "level": 0.95,
+          "gained": 240,
+          "lost": 512,
+          "interval_pp": [
+            -11.490885416666668,
+            -6.315104166666667
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.22786458333333334,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 11,
+          "interval_pp": [
+            -0.5859375,
+            0.09765625
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -9.212239583333332,
+          "level": 0.95,
+          "gained": 114,
+          "lost": 397,
+          "interval_pp": [
+            -11.458333333333332,
+            -7.063802083333333
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 2.734375,
+          "level": 0.95,
+          "gained": 113,
+          "lost": 29,
+          "interval_pp": [
+            1.8880208333333333,
+            3.6458333333333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 0.35807291666666663,
+          "level": 0.95,
+          "gained": 241,
+          "lost": 230,
+          "interval_pp": [
+            -1.26953125,
+            1.9856770833333333
+          ]
+        }
+      }
+    },
+    "mass_double": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -1.5625,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 52,
+          "interval_pp": [
+            -2.180989583333333,
+            -1.0091145833333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 12.20703125,
+          "level": 0.95,
+          "gained": 766,
+          "lost": 391,
+          "interval_pp": [
+            8.59375,
+            15.885416666666666
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": -0.09765625,
+          "level": 0.95,
+          "gained": 10,
+          "lost": 13,
+          "interval_pp": [
+            -0.390625,
+            0.1953125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -10.026041666666668,
+          "level": 0.95,
+          "gained": 256,
+          "lost": 564,
+          "interval_pp": [
+            -12.825520833333334,
+            -7.291666666666667
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -0.03255208333333333,
+          "level": 0.95,
+          "gained": 4,
+          "lost": 5,
+          "interval_pp": [
+            -0.22786458333333334,
+            0.1953125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -11.490885416666668,
+          "level": 0.95,
+          "gained": 93,
+          "lost": 446,
+          "interval_pp": [
+            -13.932291666666666,
+            -9.147135416666668
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": -0.06510416666666666,
+          "level": 0.95,
+          "gained": 11,
+          "lost": 13,
+          "interval_pp": [
+            -0.390625,
+            0.22786458333333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 1.46484375,
+          "level": 0.95,
+          "gained": 264,
+          "lost": 219,
+          "interval_pp": [
+            -0.1953125,
+            3.125
+          ]
+        }
+      }
+    },
+    "side_4.0": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -34.5703125,
+          "level": 0.95,
+          "gained": 66,
+          "lost": 1128,
+          "interval_pp": [
+            -36.62109375,
+            -32.51953125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 6.282552083333333,
+          "level": 0.95,
+          "gained": 264,
+          "lost": 71,
+          "interval_pp": [
+            5.013020833333334,
+            7.584635416666667
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 2.05078125,
+          "level": 0.95,
+          "gained": 223,
+          "lost": 160,
+          "interval_pp": [
+            0.6510416666666667,
+            3.4505208333333335
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -3.515625,
+          "level": 0.95,
+          "gained": 169,
+          "lost": 277,
+          "interval_pp": [
+            -5.143229166666666,
+            -1.8880208333333333
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": 0.5533854166666667,
+          "level": 0.95,
+          "gained": 48,
+          "lost": 31,
+          "interval_pp": [
+            -0.06510416666666666,
+            1.1393229166666665
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -1.07421875,
+          "level": 0.95,
+          "gained": 98,
+          "lost": 131,
+          "interval_pp": [
+            -2.180989583333333,
+            0.0
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 1.4973958333333335,
+          "level": 0.95,
+          "gained": 203,
+          "lost": 157,
+          "interval_pp": [
+            0.16276041666666669,
+            2.83203125
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.44140625,
+          "level": 0.95,
+          "gained": 179,
+          "lost": 254,
+          "interval_pp": [
+            -4.036458333333334,
+            -0.8138020833333334
+          ]
+        }
+      }
+    },
+    "side_6.0": {
+      "sightless minus continue": {
+        "fell": {
+          "delta_pp": -30.208333333333332,
+          "level": 0.95,
+          "gained": 28,
+          "lost": 956,
+          "interval_pp": [
+            -33.203125,
+            -27.180989583333332
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -2.571614583333333,
+          "level": 0.95,
+          "gained": 238,
+          "lost": 317,
+          "interval_pp": [
+            -5.631510416666666,
+            0.5208333333333333
+          ]
+        }
+      },
+      "sightless minus dv": {
+        "fell": {
+          "delta_pp": 3.80859375,
+          "level": 0.95,
+          "gained": 296,
+          "lost": 179,
+          "interval_pp": [
+            2.083333333333333,
+            5.533854166666666
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -8.10546875,
+          "level": 0.95,
+          "gained": 141,
+          "lost": 390,
+          "interval_pp": [
+            -10.7421875,
+            -5.598958333333334
+          ]
+        }
+      },
+      "sightless minus touch": {
+        "fell": {
+          "delta_pp": -5.2734375,
+          "level": 0.95,
+          "gained": 127,
+          "lost": 289,
+          "interval_pp": [
+            -6.803385416666667,
+            -3.7760416666666665
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -7.942708333333333,
+          "level": 0.95,
+          "gained": 109,
+          "lost": 353,
+          "interval_pp": [
+            -10.709635416666668,
+            -5.305989583333334
+          ]
+        }
+      },
+      "touch minus dv": {
+        "fell": {
+          "delta_pp": 9.08203125,
+          "level": 0.95,
+          "gained": 330,
+          "lost": 51,
+          "interval_pp": [
+            7.649739583333333,
+            10.546875
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -0.16276041666666669,
+          "level": 0.95,
+          "gained": 180,
+          "lost": 185,
+          "interval_pp": [
+            -2.115885416666667,
+            1.8880208333333333
+          ]
+        }
+      }
+    }
+  }
+}

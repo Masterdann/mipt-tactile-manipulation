@@ -1,0 +1,1999 @@
+{
+  "both_ramps": {
+    "arms": {
+      "continue": {
+        "trials": 2304,
+        "dropped": 192,
+        "dropped_with_extra_second": 201,
+        "goal_reached": 841
+      },
+      "dv_full": {
+        "trials": 2304,
+        "dropped": 36,
+        "dropped_with_extra_second": 36,
+        "goal_reached": 1607
+      },
+      "turn_full": {
+        "trials": 2304,
+        "dropped": 202,
+        "dropped_with_extra_second": 207,
+        "goal_reached": 1182
+      },
+      "clock_full": {
+        "trials": 2304,
+        "dropped": 63,
+        "dropped_with_extra_second": 65,
+        "goal_reached": 1327
+      },
+      "dv_yaw": {
+        "trials": 2304,
+        "dropped": 195,
+        "dropped_with_extra_second": 204,
+        "goal_reached": 879
+      },
+      "clock_yaw": {
+        "trials": 2304,
+        "dropped": 192,
+        "dropped_with_extra_second": 198,
+        "goal_reached": 881
+      },
+      "clock_posture": {
+        "trials": 2304,
+        "dropped": 76,
+        "dropped_with_extra_second": 76,
+        "goal_reached": 760
+      }
+    },
+    "primary": {
+      "no_alarm_falls": {
+        "delta_pp": 1.171875,
+        "level": 0.9833333333333333,
+        "gained": 48,
+        "lost": 21,
+        "interval_pp": [
+          0.043402777777777776,
+          2.34375
+        ]
+      },
+      "no_alarm_goals": {
+        "delta_pp": -12.152777777777777,
+        "level": 0.9833333333333333,
+        "gained": 189,
+        "lost": 469,
+        "interval_pp": [
+          -16.102430555555554,
+          -8.246527777777777
+        ]
+      },
+      "posture_prevents_falls": {
+        "delta_pp": -5.598958333333334,
+        "level": 0.9833333333333333,
+        "gained": 17,
+        "lost": 146,
+        "interval_pp": [
+          -7.465277777777778,
+          -3.8628472222222223
+        ]
+      }
+    },
+    "contrasts": {
+      "dv_full_minus_continue": {
+        "dropped": {
+          "delta_pp": -6.770833333333333,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 158,
+          "interval_pp": [
+            -8.42013888888889,
+            -5.251736111111112
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -7.161458333333333,
+          "level": 0.95,
+          "gained": 2,
+          "lost": 167,
+          "interval_pp": [
+            -8.855251736111093,
+            -5.598958333333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 33.24652777777778,
+          "level": 0.95,
+          "gained": 895,
+          "lost": 129,
+          "interval_pp": [
+            29.036458333333332,
+            37.5
+          ]
+        }
+      },
+      "turn_full_minus_continue": {
+        "dropped": {
+          "delta_pp": 0.4340277777777778,
+          "level": 0.95,
+          "gained": 131,
+          "lost": 121,
+          "interval_pp": [
+            -1.5625,
+            2.3871527777777777
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": 0.26041666666666663,
+          "level": 0.95,
+          "gained": 135,
+          "lost": 129,
+          "interval_pp": [
+            -1.7795138888888888,
+            2.256944444444444
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 14.800347222222221,
+          "level": 0.95,
+          "gained": 616,
+          "lost": 275,
+          "interval_pp": [
+            10.633680555555555,
+            18.96701388888889
+          ]
+        }
+      },
+      "turn_full_minus_clock_full": {
+        "dropped": {
+          "delta_pp": 6.032986111111112,
+          "level": 0.95,
+          "gained": 151,
+          "lost": 12,
+          "interval_pp": [
+            4.600694444444445,
+            7.508680555555555
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": 6.163194444444445,
+          "level": 0.95,
+          "gained": 156,
+          "lost": 14,
+          "interval_pp": [
+            4.6875,
+            7.682291666666667
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -6.293402777777778,
+          "level": 0.95,
+          "gained": 200,
+          "lost": 345,
+          "interval_pp": [
+            -8.81076388888889,
+            -3.7760416666666665
+          ]
+        }
+      },
+      "clock_full_minus_continue": {
+        "dropped": {
+          "delta_pp": -5.598958333333334,
+          "level": 0.95,
+          "gained": 14,
+          "lost": 143,
+          "interval_pp": [
+            -7.03125,
+            -4.210069444444445
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -5.902777777777778,
+          "level": 0.95,
+          "gained": 14,
+          "lost": 150,
+          "interval_pp": [
+            -7.421875,
+            -4.427083333333334
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 21.09375,
+          "level": 0.95,
+          "gained": 654,
+          "lost": 168,
+          "interval_pp": [
+            17.100694444444446,
+            25.04340277777778
+          ]
+        }
+      },
+      "clock_full_minus_dv_full": {
+        "dropped": {
+          "delta_pp": 1.171875,
+          "level": 0.95,
+          "gained": 48,
+          "lost": 21,
+          "interval_pp": [
+            0.26041666666666663,
+            2.170138888888889
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": 1.2586805555555556,
+          "level": 0.95,
+          "gained": 49,
+          "lost": 20,
+          "interval_pp": [
+            0.3038194444444445,
+            2.3003472222222223
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -12.152777777777777,
+          "level": 0.95,
+          "gained": 189,
+          "lost": 469,
+          "interval_pp": [
+            -15.40798611111111,
+            -8.940972222222223
+          ]
+        }
+      },
+      "clock_yaw_minus_continue": {
+        "dropped": {
+          "delta_pp": 0.0,
+          "level": 0.95,
+          "gained": 25,
+          "lost": 25,
+          "interval_pp": [
+            -0.6510416666666667,
+            0.6510416666666667
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -0.13020833333333331,
+          "level": 0.95,
+          "gained": 23,
+          "lost": 26,
+          "interval_pp": [
+            -0.7378472222222222,
+            0.5208333333333333
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 1.7361111111111112,
+          "level": 0.95,
+          "gained": 125,
+          "lost": 85,
+          "interval_pp": [
+            0.13020833333333331,
+            3.298611111111111
+          ]
+        }
+      },
+      "dv_yaw_minus_continue": {
+        "dropped": {
+          "delta_pp": 0.13020833333333331,
+          "level": 0.95,
+          "gained": 3,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.3038194444444445
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": 0.13020833333333331,
+          "level": 0.95,
+          "gained": 5,
+          "lost": 2,
+          "interval_pp": [
+            -0.043402777777777776,
+            0.3472222222222222
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 1.6493055555555556,
+          "level": 0.95,
+          "gained": 81,
+          "lost": 43,
+          "interval_pp": [
+            0.4774305555555556,
+            2.864583333333333
+          ]
+        }
+      },
+      "clock_yaw_minus_dv_yaw": {
+        "dropped": {
+          "delta_pp": -0.13020833333333331,
+          "level": 0.95,
+          "gained": 23,
+          "lost": 26,
+          "interval_pp": [
+            -0.7378472222222222,
+            0.4774305555555556
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -0.26041666666666663,
+          "level": 0.95,
+          "gained": 20,
+          "lost": 26,
+          "interval_pp": [
+            -0.8246527777777778,
+            0.3472222222222222
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 0.08680555555555555,
+          "level": 0.95,
+          "gained": 84,
+          "lost": 82,
+          "interval_pp": [
+            -1.128472222222222,
+            1.3020833333333335
+          ]
+        }
+      },
+      "clock_posture_minus_continue": {
+        "dropped": {
+          "delta_pp": -5.034722222222222,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 133,
+          "interval_pp": [
+            -6.423611111111111,
+            -3.689236111111111
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -5.425347222222222,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 142,
+          "interval_pp": [
+            -6.944444444444445,
+            -3.9930555555555554
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": -3.515625,
+          "level": 0.95,
+          "gained": 502,
+          "lost": 583,
+          "interval_pp": [
+            -9.027777777777777,
+            1.953125
+          ]
+        }
+      },
+      "clock_full_minus_clock_yaw": {
+        "dropped": {
+          "delta_pp": -5.598958333333334,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 146,
+          "interval_pp": [
+            -7.118055555555555,
+            -4.166666666666666
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -5.772569444444445,
+          "level": 0.95,
+          "gained": 17,
+          "lost": 150,
+          "interval_pp": [
+            -7.336154513888871,
+            -4.253472222222222
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 19.35763888888889,
+          "level": 0.95,
+          "gained": 629,
+          "lost": 183,
+          "interval_pp": [
+            15.45138888888889,
+            23.26388888888889
+          ]
+        }
+      },
+      "clock_full_minus_clock_posture": {
+        "dropped": {
+          "delta_pp": -0.564236111111111,
+          "level": 0.95,
+          "gained": 9,
+          "lost": 22,
+          "interval_pp": [
+            -1.128472222222222,
+            -0.043402777777777776
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -0.4774305555555556,
+          "level": 0.95,
+          "gained": 10,
+          "lost": 21,
+          "interval_pp": [
+            -1.0416666666666665,
+            0.043402777777777776
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 24.609375,
+          "level": 0.95,
+          "gained": 647,
+          "lost": 80,
+          "interval_pp": [
+            21.006944444444446,
+            28.255208333333332
+          ]
+        }
+      },
+      "dv_full_minus_dv_yaw": {
+        "dropped": {
+          "delta_pp": -6.901041666666667,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 160,
+          "interval_pp": [
+            -8.550347222222223,
+            -5.381944444444445
+          ]
+        },
+        "dropped_with_extra_second": {
+          "delta_pp": -7.291666666666667,
+          "level": 0.95,
+          "gained": 1,
+          "lost": 169,
+          "interval_pp": [
+            -8.984375,
+            -5.685763888888888
+          ]
+        },
+        "goal_reached": {
+          "delta_pp": 31.59722222222222,
+          "level": 0.95,
+          "gained": 852,
+          "lost": 124,
+          "interval_pp": [
+            27.51736111111111,
+            35.67708333333333
+          ]
+        }
+      }
+    }
+  },
+  "confirmed": {
+    "no_alarm_falls": false,
+    "no_alarm_goals": false,
+    "posture_prevents_falls": true
+  },
+  "by_profile": {
+    "control": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 629
+        },
+        "dv_full": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 631
+        },
+        "turn_full": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 862
+        },
+        "clock_full": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 831
+        },
+        "dv_yaw": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 630
+        },
+        "clock_yaw": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 714
+        },
+        "clock_posture": {
+          "trials": 1152,
+          "dropped": 0,
+          "dropped_with_extra_second": 0,
+          "goal_reached": 594
+        }
+      },
+      "primary": {
+        "no_alarm_falls": {
+          "delta_pp": 0.0,
+          "level": 0.9833333333333333,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_alarm_goals": {
+          "delta_pp": 17.36111111111111,
+          "level": 0.9833333333333333,
+          "gained": 297,
+          "lost": 97,
+          "interval_pp": [
+            11.458333333333332,
+            23.177083333333336
+          ]
+        },
+        "posture_prevents_falls": {
+          "delta_pp": 0.0,
+          "level": 0.9833333333333333,
+          "gained": 0,
+          "lost": 0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "contrasts": {
+        "dv_full_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 0.1736111111111111,
+            "level": 0.95,
+            "gained": 14,
+            "lost": 12,
+            "interval_pp": [
+              -0.9548611111111112,
+              1.3020833333333335
+            ]
+          }
+        },
+        "turn_full_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 20.225694444444446,
+            "level": 0.95,
+            "gained": 307,
+            "lost": 74,
+            "interval_pp": [
+              15.538194444444445,
+              24.913194444444446
+            ]
+          }
+        },
+        "turn_full_minus_clock_full": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 2.6909722222222223,
+            "level": 0.95,
+            "gained": 108,
+            "lost": 77,
+            "interval_pp": [
+              0.0,
+              5.46875
+            ]
+          }
+        },
+        "clock_full_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 17.53472222222222,
+            "level": 0.95,
+            "gained": 300,
+            "lost": 98,
+            "interval_pp": [
+              12.586805555555555,
+              22.395833333333336
+            ]
+          }
+        },
+        "clock_full_minus_dv_full": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 17.36111111111111,
+            "level": 0.95,
+            "gained": 297,
+            "lost": 97,
+            "interval_pp": [
+              12.5,
+              22.22222222222222
+            ]
+          }
+        },
+        "clock_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 7.378472222222222,
+            "level": 0.95,
+            "gained": 127,
+            "lost": 42,
+            "interval_pp": [
+              4.079861111111112,
+              10.76388888888889
+            ]
+          }
+        },
+        "dv_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 0.08680555555555555,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 1,
+            "interval_pp": [
+              -0.1736111111111111,
+              0.3472222222222222
+            ]
+          }
+        },
+        "clock_yaw_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 7.291666666666667,
+            "level": 0.95,
+            "gained": 125,
+            "lost": 41,
+            "interval_pp": [
+              4.079861111111112,
+              10.592447916666476
+            ]
+          }
+        },
+        "clock_posture_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -3.038194444444444,
+            "level": 0.95,
+            "gained": 215,
+            "lost": 250,
+            "interval_pp": [
+              -8.506944444444445,
+              2.430555555555556
+            ]
+          }
+        },
+        "clock_full_minus_clock_yaw": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 10.15625,
+            "level": 0.95,
+            "gained": 206,
+            "lost": 89,
+            "interval_pp": [
+              5.989583333333334,
+              14.409722222222221
+            ]
+          }
+        },
+        "clock_full_minus_clock_posture": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 20.572916666666664,
+            "level": 0.95,
+            "gained": 250,
+            "lost": 13,
+            "interval_pp": [
+              17.36111111111111,
+              23.958333333333336
+            ]
+          }
+        },
+        "dv_full_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 0.08680555555555555,
+            "level": 0.95,
+            "gained": 13,
+            "lost": 12,
+            "interval_pp": [
+              -0.9548611111111112,
+              1.128472222222222
+            ]
+          }
+        }
+      }
+    },
+    "ramp": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "dropped": 138,
+          "dropped_with_extra_second": 139,
+          "goal_reached": 399
+        },
+        "dv_full": {
+          "trials": 1152,
+          "dropped": 29,
+          "dropped_with_extra_second": 29,
+          "goal_reached": 790
+        },
+        "turn_full": {
+          "trials": 1152,
+          "dropped": 177,
+          "dropped_with_extra_second": 179,
+          "goal_reached": 518
+        },
+        "clock_full": {
+          "trials": 1152,
+          "dropped": 57,
+          "dropped_with_extra_second": 57,
+          "goal_reached": 606
+        },
+        "dv_yaw": {
+          "trials": 1152,
+          "dropped": 139,
+          "dropped_with_extra_second": 141,
+          "goal_reached": 395
+        },
+        "clock_yaw": {
+          "trials": 1152,
+          "dropped": 134,
+          "dropped_with_extra_second": 136,
+          "goal_reached": 407
+        },
+        "clock_posture": {
+          "trials": 1152,
+          "dropped": 61,
+          "dropped_with_extra_second": 61,
+          "goal_reached": 307
+        }
+      },
+      "primary": {
+        "no_alarm_falls": {
+          "delta_pp": 2.430555555555556,
+          "level": 0.9833333333333333,
+          "gained": 43,
+          "lost": 15,
+          "interval_pp": [
+            0.3472222222222222,
+            4.600694444444445
+          ]
+        },
+        "no_alarm_goals": {
+          "delta_pp": -15.972222222222221,
+          "level": 0.9833333333333333,
+          "gained": 80,
+          "lost": 264,
+          "interval_pp": [
+            -21.180555555555554,
+            -10.9375
+          ]
+        },
+        "posture_prevents_falls": {
+          "delta_pp": -6.684027777777778,
+          "level": 0.9833333333333333,
+          "gained": 16,
+          "lost": 93,
+          "interval_pp": [
+            -9.375,
+            -4.166666666666666
+          ]
+        }
+      },
+      "contrasts": {
+        "dv_full_minus_continue": {
+          "dropped": {
+            "delta_pp": -9.461805555555555,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 110,
+            "interval_pp": [
+              -11.71875,
+              -7.378472222222222
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -9.54861111111111,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 111,
+            "interval_pp": [
+              -11.805555555555555,
+              -7.378472222222222
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 33.94097222222222,
+            "level": 0.95,
+            "gained": 466,
+            "lost": 75,
+            "interval_pp": [
+              28.90625,
+              39.0625
+            ]
+          }
+        },
+        "turn_full_minus_continue": {
+          "dropped": {
+            "delta_pp": 3.3854166666666665,
+            "level": 0.95,
+            "gained": 112,
+            "lost": 73,
+            "interval_pp": [
+              0.3472222222222222,
+              6.510416666666667
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 3.4722222222222223,
+            "level": 0.95,
+            "gained": 114,
+            "lost": 74,
+            "interval_pp": [
+              0.4340277777777778,
+              6.597222222222222
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 10.32986111111111,
+            "level": 0.95,
+            "gained": 263,
+            "lost": 144,
+            "interval_pp": [
+              5.729166666666666,
+              15.01736111111111
+            ]
+          }
+        },
+        "turn_full_minus_clock_full": {
+          "dropped": {
+            "delta_pp": 10.416666666666668,
+            "level": 0.95,
+            "gained": 129,
+            "lost": 9,
+            "interval_pp": [
+              8.072916666666668,
+              12.847222222222221
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 10.590277777777777,
+            "level": 0.95,
+            "gained": 131,
+            "lost": 9,
+            "interval_pp": [
+              8.246527777777777,
+              13.10763888888889
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -7.638888888888889,
+            "level": 0.95,
+            "gained": 80,
+            "lost": 168,
+            "interval_pp": [
+              -11.024305555555555,
+              -4.340277777777778
+            ]
+          }
+        },
+        "clock_full_minus_continue": {
+          "dropped": {
+            "delta_pp": -7.03125,
+            "level": 0.95,
+            "gained": 14,
+            "lost": 95,
+            "interval_pp": [
+              -9.20138888888889,
+              -4.947916666666666
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -7.118055555555555,
+            "level": 0.95,
+            "gained": 14,
+            "lost": 96,
+            "interval_pp": [
+              -9.375,
+              -4.947916666666666
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 17.96875,
+            "level": 0.95,
+            "gained": 293,
+            "lost": 86,
+            "interval_pp": [
+              13.368055555555555,
+              22.569444444444446
+            ]
+          }
+        },
+        "clock_full_minus_dv_full": {
+          "dropped": {
+            "delta_pp": 2.430555555555556,
+            "level": 0.95,
+            "gained": 43,
+            "lost": 15,
+            "interval_pp": [
+              0.6944444444444444,
+              4.253472222222222
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 2.430555555555556,
+            "level": 0.95,
+            "gained": 43,
+            "lost": 15,
+            "interval_pp": [
+              0.6944444444444444,
+              4.253472222222222
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -15.972222222222221,
+            "level": 0.95,
+            "gained": 80,
+            "lost": 264,
+            "interval_pp": [
+              -20.225694444444446,
+              -11.805555555555555
+            ]
+          }
+        },
+        "clock_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": -0.3472222222222222,
+            "level": 0.95,
+            "gained": 14,
+            "lost": 18,
+            "interval_pp": [
+              -1.3888888888888888,
+              0.6944444444444444
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -0.26041666666666663,
+            "level": 0.95,
+            "gained": 14,
+            "lost": 17,
+            "interval_pp": [
+              -1.3020833333333335,
+              0.78125
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 0.6944444444444444,
+            "level": 0.95,
+            "gained": 56,
+            "lost": 48,
+            "interval_pp": [
+              -1.3888888888888888,
+              2.6909722222222223
+            ]
+          }
+        },
+        "dv_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.08680555555555555,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.26041666666666663
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.1736111111111111,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.4340277777777778
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -0.3472222222222222,
+            "level": 0.95,
+            "gained": 24,
+            "lost": 28,
+            "interval_pp": [
+              -1.8229166666666667,
+              1.128472222222222
+            ]
+          }
+        },
+        "clock_yaw_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": -0.4340277777777778,
+            "level": 0.95,
+            "gained": 13,
+            "lost": 18,
+            "interval_pp": [
+              -1.3888888888888888,
+              0.5208333333333333
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -0.4340277777777778,
+            "level": 0.95,
+            "gained": 12,
+            "lost": 17,
+            "interval_pp": [
+              -1.3888888888888888,
+              0.5208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 1.0416666666666665,
+            "level": 0.95,
+            "gained": 51,
+            "lost": 39,
+            "interval_pp": [
+              -0.607638888888889,
+              2.6909722222222223
+            ]
+          }
+        },
+        "clock_posture_minus_continue": {
+          "dropped": {
+            "delta_pp": -6.684027777777778,
+            "level": 0.95,
+            "gained": 15,
+            "lost": 92,
+            "interval_pp": [
+              -8.854166666666668,
+              -4.600694444444445
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -6.770833333333333,
+            "level": 0.95,
+            "gained": 15,
+            "lost": 93,
+            "interval_pp": [
+              -8.940972222222223,
+              -4.6875
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -7.986111111111111,
+            "level": 0.95,
+            "gained": 221,
+            "lost": 313,
+            "interval_pp": [
+              -14.0625,
+              -1.8229166666666667
+            ]
+          }
+        },
+        "clock_full_minus_clock_yaw": {
+          "dropped": {
+            "delta_pp": -6.684027777777778,
+            "level": 0.95,
+            "gained": 16,
+            "lost": 93,
+            "interval_pp": [
+              -8.854166666666668,
+              -4.600694444444445
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -6.857638888888889,
+            "level": 0.95,
+            "gained": 16,
+            "lost": 95,
+            "interval_pp": [
+              -9.114583333333332,
+              -4.6875
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 17.274305555555554,
+            "level": 0.95,
+            "gained": 285,
+            "lost": 86,
+            "interval_pp": [
+              12.934027777777779,
+              21.614583333333336
+            ]
+          }
+        },
+        "clock_full_minus_clock_posture": {
+          "dropped": {
+            "delta_pp": -0.3472222222222222,
+            "level": 0.95,
+            "gained": 8,
+            "lost": 12,
+            "interval_pp": [
+              -1.128472222222222,
+              0.4340277777777778
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -0.3472222222222222,
+            "level": 0.95,
+            "gained": 8,
+            "lost": 12,
+            "interval_pp": [
+              -1.128472222222222,
+              0.4340277777777778
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 25.95486111111111,
+            "level": 0.95,
+            "gained": 333,
+            "lost": 34,
+            "interval_pp": [
+              21.875,
+              30.036892361110922
+            ]
+          }
+        },
+        "dv_full_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": -9.54861111111111,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 111,
+            "interval_pp": [
+              -11.805555555555555,
+              -7.378472222222222
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -9.722222222222223,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 113,
+            "interval_pp": [
+              -11.979166666666668,
+              -7.552083333333333
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 34.28819444444444,
+            "level": 0.95,
+            "gained": 458,
+            "lost": 63,
+            "interval_pp": [
+              29.427083333333332,
+              39.14930555555556
+            ]
+          }
+        }
+      }
+    },
+    "ramp20": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "dropped": 54,
+          "dropped_with_extra_second": 62,
+          "goal_reached": 442
+        },
+        "dv_full": {
+          "trials": 1152,
+          "dropped": 7,
+          "dropped_with_extra_second": 7,
+          "goal_reached": 817
+        },
+        "turn_full": {
+          "trials": 1152,
+          "dropped": 25,
+          "dropped_with_extra_second": 28,
+          "goal_reached": 664
+        },
+        "clock_full": {
+          "trials": 1152,
+          "dropped": 6,
+          "dropped_with_extra_second": 8,
+          "goal_reached": 721
+        },
+        "dv_yaw": {
+          "trials": 1152,
+          "dropped": 56,
+          "dropped_with_extra_second": 63,
+          "goal_reached": 484
+        },
+        "clock_yaw": {
+          "trials": 1152,
+          "dropped": 58,
+          "dropped_with_extra_second": 62,
+          "goal_reached": 474
+        },
+        "clock_posture": {
+          "trials": 1152,
+          "dropped": 15,
+          "dropped_with_extra_second": 15,
+          "goal_reached": 453
+        }
+      },
+      "primary": {
+        "no_alarm_falls": {
+          "delta_pp": -0.08680555555555555,
+          "level": 0.9833333333333333,
+          "gained": 5,
+          "lost": 6,
+          "interval_pp": [
+            -0.78125,
+            0.607638888888889
+          ]
+        },
+        "no_alarm_goals": {
+          "delta_pp": -8.333333333333332,
+          "level": 0.9833333333333333,
+          "gained": 109,
+          "lost": 205,
+          "interval_pp": [
+            -12.934027777777779,
+            -3.8194444444444446
+          ]
+        },
+        "posture_prevents_falls": {
+          "delta_pp": -4.513888888888888,
+          "level": 0.9833333333333333,
+          "gained": 1,
+          "lost": 53,
+          "interval_pp": [
+            -6.423611111111111,
+            -2.7777777777777777
+          ]
+        }
+      },
+      "contrasts": {
+        "dv_full_minus_continue": {
+          "dropped": {
+            "delta_pp": -4.079861111111112,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 48,
+            "interval_pp": [
+              -5.555555555555555,
+              -2.7777777777777777
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -4.774305555555555,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 56,
+            "interval_pp": [
+              -6.336805555555555,
+              -3.3854166666666665
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 32.55208333333333,
+            "level": 0.95,
+            "gained": 429,
+            "lost": 54,
+            "interval_pp": [
+              27.864583333333332,
+              37.15277777777778
+            ]
+          }
+        },
+        "turn_full_minus_continue": {
+          "dropped": {
+            "delta_pp": -2.517361111111111,
+            "level": 0.95,
+            "gained": 19,
+            "lost": 48,
+            "interval_pp": [
+              -4.340277777777778,
+              -0.78125
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -2.951388888888889,
+            "level": 0.95,
+            "gained": 21,
+            "lost": 55,
+            "interval_pp": [
+              -4.861111111111112,
+              -1.128472222222222
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 19.270833333333336,
+            "level": 0.95,
+            "gained": 353,
+            "lost": 131,
+            "interval_pp": [
+              14.409722222222221,
+              24.04513888888889
+            ]
+          }
+        },
+        "turn_full_minus_clock_full": {
+          "dropped": {
+            "delta_pp": 1.6493055555555556,
+            "level": 0.95,
+            "gained": 22,
+            "lost": 3,
+            "interval_pp": [
+              0.607638888888889,
+              2.864583333333333
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 1.7361111111111112,
+            "level": 0.95,
+            "gained": 25,
+            "lost": 5,
+            "interval_pp": [
+              0.607638888888889,
+              3.038194444444444
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -4.947916666666666,
+            "level": 0.95,
+            "gained": 120,
+            "lost": 177,
+            "interval_pp": [
+              -8.159722222222223,
+              -1.8229166666666667
+            ]
+          }
+        },
+        "clock_full_minus_continue": {
+          "dropped": {
+            "delta_pp": -4.166666666666666,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 48,
+            "interval_pp": [
+              -5.642361111111112,
+              -2.864583333333333
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -4.6875,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 54,
+            "interval_pp": [
+              -6.25,
+              -3.298611111111111
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 24.21875,
+            "level": 0.95,
+            "gained": 361,
+            "lost": 82,
+            "interval_pp": [
+              19.791666666666664,
+              28.645833333333332
+            ]
+          }
+        },
+        "clock_full_minus_dv_full": {
+          "dropped": {
+            "delta_pp": -0.08680555555555555,
+            "level": 0.95,
+            "gained": 5,
+            "lost": 6,
+            "interval_pp": [
+              -0.607638888888889,
+              0.5208333333333333
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.08680555555555555,
+            "level": 0.95,
+            "gained": 6,
+            "lost": 5,
+            "interval_pp": [
+              -0.5208333333333333,
+              0.78125
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -8.333333333333332,
+            "level": 0.95,
+            "gained": 109,
+            "lost": 205,
+            "interval_pp": [
+              -12.065972222222223,
+              -4.600694444444445
+            ]
+          }
+        },
+        "clock_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.3472222222222222,
+            "level": 0.95,
+            "gained": 11,
+            "lost": 7,
+            "interval_pp": [
+              -0.4340277777777778,
+              1.3020833333333335
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.0,
+            "level": 0.95,
+            "gained": 9,
+            "lost": 9,
+            "interval_pp": [
+              -0.78125,
+              0.78125
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 2.7777777777777777,
+            "level": 0.95,
+            "gained": 69,
+            "lost": 37,
+            "interval_pp": [
+              0.78125,
+              4.774305555555555
+            ]
+          }
+        },
+        "dv_yaw_minus_continue": {
+          "dropped": {
+            "delta_pp": 0.1736111111111111,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 0,
+            "interval_pp": [
+              0.0,
+              0.4340277777777778
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": 0.08680555555555555,
+            "level": 0.95,
+            "gained": 3,
+            "lost": 2,
+            "interval_pp": [
+              -0.1736111111111111,
+              0.4340277777777778
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 3.6458333333333335,
+            "level": 0.95,
+            "gained": 57,
+            "lost": 15,
+            "interval_pp": [
+              1.9965277777777777,
+              5.381944444444445
+            ]
+          }
+        },
+        "clock_yaw_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": 0.1736111111111111,
+            "level": 0.95,
+            "gained": 10,
+            "lost": 8,
+            "interval_pp": [
+              -0.607638888888889,
+              0.9548611111111112
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -0.08680555555555555,
+            "level": 0.95,
+            "gained": 8,
+            "lost": 9,
+            "interval_pp": [
+              -0.78125,
+              0.607638888888889
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": -0.8680555555555556,
+            "level": 0.95,
+            "gained": 33,
+            "lost": 43,
+            "interval_pp": [
+              -2.517361111111111,
+              0.78125
+            ]
+          }
+        },
+        "clock_posture_minus_continue": {
+          "dropped": {
+            "delta_pp": -3.3854166666666665,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 41,
+            "interval_pp": [
+              -4.6875,
+              -2.170138888888889
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -4.079861111111112,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 49,
+            "interval_pp": [
+              -5.555555555555555,
+              -2.7777777777777777
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 0.9548611111111112,
+            "level": 0.95,
+            "gained": 281,
+            "lost": 270,
+            "interval_pp": [
+              -5.034722222222222,
+              6.770833333333333
+            ]
+          }
+        },
+        "clock_full_minus_clock_yaw": {
+          "dropped": {
+            "delta_pp": -4.513888888888888,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 53,
+            "interval_pp": [
+              -6.076388888888888,
+              -3.038194444444444
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -4.6875,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 55,
+            "interval_pp": [
+              -6.336805555555555,
+              -3.125
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 21.44097222222222,
+            "level": 0.95,
+            "gained": 344,
+            "lost": 97,
+            "interval_pp": [
+              17.01388888888889,
+              25.868055555555557
+            ]
+          }
+        },
+        "clock_full_minus_clock_posture": {
+          "dropped": {
+            "delta_pp": -0.78125,
+            "level": 0.95,
+            "gained": 1,
+            "lost": 10,
+            "interval_pp": [
+              -1.6493055555555556,
+              -0.08680555555555555
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -0.607638888888889,
+            "level": 0.95,
+            "gained": 2,
+            "lost": 9,
+            "interval_pp": [
+              -1.4756944444444444,
+              0.08680555555555555
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 23.26388888888889,
+            "level": 0.95,
+            "gained": 314,
+            "lost": 46,
+            "interval_pp": [
+              19.35763888888889,
+              27.256944444444443
+            ]
+          }
+        },
+        "dv_full_minus_dv_yaw": {
+          "dropped": {
+            "delta_pp": -4.253472222222222,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 49,
+            "interval_pp": [
+              -5.729166666666666,
+              -2.951388888888889
+            ]
+          },
+          "dropped_with_extra_second": {
+            "delta_pp": -4.861111111111112,
+            "level": 0.95,
+            "gained": 0,
+            "lost": 56,
+            "interval_pp": [
+              -6.423611111111111,
+              -3.3854166666666665
+            ]
+          },
+          "goal_reached": {
+            "delta_pp": 28.90625,
+            "level": 0.95,
+            "gained": 394,
+            "lost": 61,
+            "interval_pp": [
+              24.39236111111111,
+              33.42013888888889
+            ]
+          }
+        }
+      }
+    }
+  },
+  "by_friction": {
+    "0.65": {
+      "continue": {
+        "trials": 768,
+        "dropped": 113,
+        "dropped_with_extra_second": 116,
+        "goal_reached": 267
+      },
+      "dv_full": {
+        "trials": 768,
+        "dropped": 22,
+        "dropped_with_extra_second": 22,
+        "goal_reached": 459
+      },
+      "turn_full": {
+        "trials": 768,
+        "dropped": 86,
+        "dropped_with_extra_second": 87,
+        "goal_reached": 351
+      },
+      "clock_full": {
+        "trials": 768,
+        "dropped": 30,
+        "dropped_with_extra_second": 31,
+        "goal_reached": 412
+      },
+      "dv_yaw": {
+        "trials": 768,
+        "dropped": 114,
+        "dropped_with_extra_second": 115,
+        "goal_reached": 271
+      },
+      "clock_yaw": {
+        "trials": 768,
+        "dropped": 113,
+        "dropped_with_extra_second": 114,
+        "goal_reached": 281
+      },
+      "clock_posture": {
+        "trials": 768,
+        "dropped": 35,
+        "dropped_with_extra_second": 35,
+        "goal_reached": 228
+      }
+    },
+    "1.00": {
+      "continue": {
+        "trials": 768,
+        "dropped": 52,
+        "dropped_with_extra_second": 58,
+        "goal_reached": 276
+      },
+      "dv_full": {
+        "trials": 768,
+        "dropped": 10,
+        "dropped_with_extra_second": 10,
+        "goal_reached": 553
+      },
+      "turn_full": {
+        "trials": 768,
+        "dropped": 67,
+        "dropped_with_extra_second": 71,
+        "goal_reached": 398
+      },
+      "clock_full": {
+        "trials": 768,
+        "dropped": 18,
+        "dropped_with_extra_second": 19,
+        "goal_reached": 443
+      },
+      "dv_yaw": {
+        "trials": 768,
+        "dropped": 54,
+        "dropped_with_extra_second": 62,
+        "goal_reached": 285
+      },
+      "clock_yaw": {
+        "trials": 768,
+        "dropped": 53,
+        "dropped_with_extra_second": 55,
+        "goal_reached": 288
+      },
+      "clock_posture": {
+        "trials": 768,
+        "dropped": 24,
+        "dropped_with_extra_second": 24,
+        "goal_reached": 263
+      }
+    },
+    "1.35": {
+      "continue": {
+        "trials": 768,
+        "dropped": 27,
+        "dropped_with_extra_second": 27,
+        "goal_reached": 298
+      },
+      "dv_full": {
+        "trials": 768,
+        "dropped": 4,
+        "dropped_with_extra_second": 4,
+        "goal_reached": 595
+      },
+      "turn_full": {
+        "trials": 768,
+        "dropped": 49,
+        "dropped_with_extra_second": 49,
+        "goal_reached": 433
+      },
+      "clock_full": {
+        "trials": 768,
+        "dropped": 15,
+        "dropped_with_extra_second": 15,
+        "goal_reached": 472
+      },
+      "dv_yaw": {
+        "trials": 768,
+        "dropped": 27,
+        "dropped_with_extra_second": 27,
+        "goal_reached": 323
+      },
+      "clock_yaw": {
+        "trials": 768,
+        "dropped": 26,
+        "dropped_with_extra_second": 29,
+        "goal_reached": 312
+      },
+      "clock_posture": {
+        "trials": 768,
+        "dropped": 17,
+        "dropped_with_extra_second": 17,
+        "goal_reached": 269
+      }
+    }
+  }
+}

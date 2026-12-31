@@ -1,0 +1,1830 @@
+{
+  "both_ramps": {
+    "arms": {
+      "continue": {
+        "trials": 2304,
+        "falls": 197,
+        "goals": 830,
+        "maneuvers": 0,
+        "mean_low_support_frames": 24.03689236111111
+      },
+      "light_grip": {
+        "trials": 2304,
+        "falls": 190,
+        "goals": 818,
+        "maneuvers": 0,
+        "mean_low_support_frames": 23.42795138888889
+      },
+      "touch": {
+        "trials": 2304,
+        "falls": 185,
+        "goals": 821,
+        "maneuvers": 1599,
+        "mean_low_support_frames": 23.57986111111111
+      },
+      "light_touch": {
+        "trials": 2304,
+        "falls": 174,
+        "goals": 797,
+        "maneuvers": 1554,
+        "mean_low_support_frames": 23.006510416666668
+      },
+      "dv": {
+        "trials": 2304,
+        "falls": 176,
+        "goals": 810,
+        "maneuvers": 2096,
+        "mean_low_support_frames": 23.62543402777778
+      }
+    },
+    "falls_in_every_arm": 140,
+    "falls_in_any_arm": 228,
+    "primary": {
+      "light_grip_effect": {
+        "interval_level": 0.975,
+        "dropped": {
+          "delta": -0.0030381944444444445,
+          "interval": [
+            -0.009114583333333334,
+            0.0030381944444444445
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.005208333333333333,
+          "interval": [
+            -0.014756944444444444,
+            0.004340277777777778
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.6089409722222222,
+          "interval": [
+            -1.1111111111111112,
+            -0.12716471354166636
+          ]
+        },
+        "falls_avoided": 25,
+        "falls_new": 18
+      },
+      "touch_added_to_light_grip": {
+        "interval_level": 0.975,
+        "dropped": {
+          "delta": -0.006944444444444444,
+          "interval": [
+            -0.012586805555555556,
+            -0.001736111111111111
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.009114583333333334,
+          "interval": [
+            -0.018663194444444444,
+            0.0
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.4214409722222222,
+          "interval": [
+            -0.8138075086805555,
+            -0.05078125
+          ]
+        },
+        "falls_avoided": 22,
+        "falls_new": 6
+      }
+    },
+    "secondary": {
+      "touch_effect": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": -0.005208333333333333,
+          "interval": [
+            -0.010416666666666666,
+            0.0
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.00390625,
+          "interval": [
+            -0.012586805555555556,
+            0.004340277777777778
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.45703125,
+          "interval": [
+            -0.8828125,
+            -0.046440972222222224
+          ]
+        },
+        "falls_avoided": 23,
+        "falls_new": 11
+      },
+      "dv_effect": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": -0.009114583333333334,
+          "interval": [
+            -0.015625,
+            -0.0030381944444444445
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.008680555555555556,
+          "interval": [
+            -0.018663194444444444,
+            0.0013020833333333333
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.4114583333333333,
+          "interval": [
+            -0.8697916666666666,
+            0.03212890624999905
+          ]
+        },
+        "falls_avoided": 33,
+        "falls_new": 12
+      },
+      "touch_vs_dv": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": 0.00390625,
+          "interval": [
+            -0.001736111111111111,
+            0.009548611111111112
+          ]
+        },
+        "goal_reached": {
+          "delta": 0.004774305555555556,
+          "interval": [
+            -0.004774305555555556,
+            0.014756944444444444
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.045572916666666664,
+          "interval": [
+            -0.4479166666666667,
+            0.3546006944444444
+          ]
+        },
+        "falls_avoided": 16,
+        "falls_new": 25
+      },
+      "light_grip_vs_dv": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": 0.006076388888888889,
+          "interval": [
+            0.00043402777777777775,
+            0.012152777777777778
+          ]
+        },
+        "goal_reached": {
+          "delta": 0.003472222222222222,
+          "interval": [
+            -0.005642361111111111,
+            0.012586805555555556
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.1974826388888889,
+          "interval": [
+            -0.6080837673611109,
+            0.2092013888888889
+          ]
+        },
+        "falls_avoided": 13,
+        "falls_new": 27
+      },
+      "light_grip_vs_touch": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": 0.002170138888888889,
+          "interval": [
+            -0.003472222222222222,
+            0.0078125
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.0013020833333333333,
+          "interval": [
+            -0.009548611111111112,
+            0.006944444444444444
+          ]
+        },
+        "low_support_frames": {
+          "delta": -0.1519097222222222,
+          "interval": [
+            -0.5785698784722221,
+            0.2656358506944435
+          ]
+        },
+        "falls_avoided": 17,
+        "falls_new": 22
+      },
+      "both_vs_continue": {
+        "interval_level": 0.95,
+        "dropped": {
+          "delta": -0.009982638888888888,
+          "interval": [
+            -0.017361111111111112,
+            -0.0030381944444444445
+          ]
+        },
+        "goal_reached": {
+          "delta": -0.014322916666666666,
+          "interval": [
+            -0.025173611111111112,
+            -0.00390625
+          ]
+        },
+        "low_support_frames": {
+          "delta": -1.0303819444444444,
+          "interval": [
+            -1.5785807291666663,
+            -0.4930555555555556
+          ]
+        },
+        "falls_avoided": 40,
+        "falls_new": 17
+      }
+    },
+    "interaction": {
+      "delta": -0.001736111111111111,
+      "interval_95": [
+        -0.0078125,
+        0.004774305555555556
+      ]
+    }
+  },
+  "confirmed": {
+    "light_grip_effect": false,
+    "touch_added_to_light_grip": true
+  },
+  "by_profile": {
+    "control": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "falls": 0,
+          "goals": 652,
+          "maneuvers": 0,
+          "mean_low_support_frames": 9.989583333333334
+        },
+        "light_grip": {
+          "trials": 1152,
+          "falls": 0,
+          "goals": 650,
+          "maneuvers": 0,
+          "mean_low_support_frames": 9.578993055555555
+        },
+        "touch": {
+          "trials": 1152,
+          "falls": 0,
+          "goals": 655,
+          "maneuvers": 84,
+          "mean_low_support_frames": 9.92013888888889
+        },
+        "light_touch": {
+          "trials": 1152,
+          "falls": 0,
+          "goals": 650,
+          "maneuvers": 55,
+          "mean_low_support_frames": 9.59375
+        },
+        "dv": {
+          "trials": 1152,
+          "falls": 0,
+          "goals": 652,
+          "maneuvers": 66,
+          "mean_low_support_frames": 9.9921875
+        }
+      },
+      "falls_in_every_arm": 0,
+      "falls_in_any_arm": 0,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.001736111111111111,
+            "interval": [
+              -0.012152777777777778,
+              0.0078125
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4105902777777778,
+            "interval": [
+              -0.6258680555555556,
+              -0.1857638888888889
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.014756944444444444,
+            "interval": [
+              -0.027777777777777776,
+              0.059895833333333336
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              0.0,
+              0.006076388888888889
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.06944444444444445,
+            "interval": [
+              -0.125,
+              -0.018229166666666668
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              -0.030381944444444444,
+              0.035590277777777776
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              0.0,
+              0.006076388888888889
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.0720486111111111,
+            "interval": [
+              -0.1345486111111111,
+              -0.013020833333333334
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.001736111111111111,
+            "interval": [
+              -0.010416666666666666,
+              0.006944444444444444
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4131944444444444,
+            "interval": [
+              -0.6032986111111112,
+              -0.21786024305555746
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.004340277777777778,
+            "interval": [
+              -0.013020833333333334,
+              0.004340277777777778
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.3411458333333333,
+            "interval": [
+              -0.5347222222222222,
+              -0.13975694444444445
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.001736111111111111,
+            "interval": [
+              -0.010416666666666666,
+              0.006944444444444444
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.3958333333333333,
+            "interval": [
+              -0.59375,
+              -0.1970486111111111
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 0
+        }
+      },
+      "interaction": {
+        "delta": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "ramp": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "falls": 141,
+          "goals": 391,
+          "maneuvers": 0,
+          "mean_low_support_frames": 24.256944444444443
+        },
+        "light_grip": {
+          "trials": 1152,
+          "falls": 133,
+          "goals": 383,
+          "maneuvers": 0,
+          "mean_low_support_frames": 23.25173611111111
+        },
+        "touch": {
+          "trials": 1152,
+          "falls": 133,
+          "goals": 394,
+          "maneuvers": 820,
+          "mean_low_support_frames": 23.848958333333332
+        },
+        "light_touch": {
+          "trials": 1152,
+          "falls": 122,
+          "goals": 375,
+          "maneuvers": 792,
+          "mean_low_support_frames": 22.85590277777778
+        },
+        "dv": {
+          "trials": 1152,
+          "falls": 124,
+          "goals": 386,
+          "maneuvers": 1152,
+          "mean_low_support_frames": 23.88454861111111
+        }
+      },
+      "falls_in_every_arm": 101,
+      "falls_in_any_arm": 162,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.006944444444444444,
+            "interval": [
+              -0.017361111111111112,
+              0.003472222222222222
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.006944444444444444,
+            "interval": [
+              -0.020833333333333332,
+              0.006944444444444444
+            ]
+          },
+          "low_support_frames": {
+            "delta": -1.0052083333333333,
+            "interval": [
+              -1.9418619791666663,
+              -0.11283637152777715
+            ]
+          },
+          "falls_avoided": 18,
+          "falls_new": 10
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.009548611111111112,
+            "interval": [
+              -0.019097222222222224,
+              -0.0008680555555555555
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.006944444444444444,
+            "interval": [
+              -0.021701388888888888,
+              0.006944444444444444
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.3958333333333333,
+            "interval": [
+              -1.0746527777777777,
+              0.2526041666666667
+            ]
+          },
+          "falls_avoided": 15,
+          "falls_new": 4
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.006944444444444444,
+            "interval": [
+              -0.015625,
+              0.0008680555555555555
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              -0.011284722222222222,
+              0.016493055555555556
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4079861111111111,
+            "interval": [
+              -1.1875217013888886,
+              0.3376736111111111
+            ]
+          },
+          "falls_avoided": 16,
+          "falls_new": 8
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.014756944444444444,
+            "interval": [
+              -0.024305555555555556,
+              -0.005208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.004340277777777778,
+            "interval": [
+              -0.019097222222222224,
+              0.010416666666666666
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.3723958333333333,
+            "interval": [
+              -1.1935763888888888,
+              0.4149522569444426
+            ]
+          },
+          "falls_avoided": 24,
+          "falls_new": 7
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0078125,
+            "interval": [
+              -0.001736111111111111,
+              0.017361111111111112
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.006944444444444444,
+            "interval": [
+              -0.006076388888888889,
+              0.019965277777777776
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.035590277777777776,
+            "interval": [
+              -0.7361328124999997,
+              0.6848958333333334
+            ]
+          },
+          "falls_avoided": 11,
+          "falls_new": 20
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0078125,
+            "interval": [
+              -0.001736111111111111,
+              0.018229166666666668
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0026041666666666665,
+            "interval": [
+              -0.016493055555555556,
+              0.011284722222222222
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.6328125,
+            "interval": [
+              -1.3463541666666667,
+              0.07727864583333144
+            ]
+          },
+          "falls_avoided": 11,
+          "falls_new": 20
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              -0.009548611111111112,
+              0.009548611111111112
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.009548611111111112,
+            "interval": [
+              -0.0234375,
+              0.004340277777777778
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.5972222222222222,
+            "interval": [
+              -1.3828342013888886,
+              0.15887586805555365
+            ]
+          },
+          "falls_avoided": 14,
+          "falls_new": 14
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.016493055555555556,
+            "interval": [
+              -0.027777777777777776,
+              -0.005208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.013888888888888888,
+            "interval": [
+              -0.029513888888888888,
+              0.001736111111111111
+            ]
+          },
+          "low_support_frames": {
+            "delta": -1.4010416666666667,
+            "interval": [
+              -2.389778645833333,
+              -0.4487847222222222
+            ]
+          },
+          "falls_avoided": 28,
+          "falls_new": 9
+        }
+      },
+      "interaction": {
+        "delta": -0.0026041666666666665,
+        "interval_95": [
+          -0.013020833333333334,
+          0.006944444444444444
+        ]
+      }
+    },
+    "ramp20": {
+      "arms": {
+        "continue": {
+          "trials": 1152,
+          "falls": 56,
+          "goals": 439,
+          "maneuvers": 0,
+          "mean_low_support_frames": 23.81684027777778
+        },
+        "light_grip": {
+          "trials": 1152,
+          "falls": 57,
+          "goals": 435,
+          "maneuvers": 0,
+          "mean_low_support_frames": 23.604166666666668
+        },
+        "touch": {
+          "trials": 1152,
+          "falls": 52,
+          "goals": 427,
+          "maneuvers": 779,
+          "mean_low_support_frames": 23.31076388888889
+        },
+        "light_touch": {
+          "trials": 1152,
+          "falls": 52,
+          "goals": 422,
+          "maneuvers": 762,
+          "mean_low_support_frames": 23.157118055555557
+        },
+        "dv": {
+          "trials": 1152,
+          "falls": 52,
+          "goals": 424,
+          "maneuvers": 944,
+          "mean_low_support_frames": 23.366319444444443
+        }
+      },
+      "falls_in_every_arm": 39,
+      "falls_in_any_arm": 66,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": 0.0008680555555555555,
+            "interval": [
+              -0.005208333333333333,
+              0.006944444444444444
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.003472222222222222,
+            "interval": [
+              -0.015625,
+              0.0078125
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.2126736111111111,
+            "interval": [
+              -0.5876736111111112,
+              0.16145833333333334
+            ]
+          },
+          "falls_avoided": 7,
+          "falls_new": 8
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.004340277777777778,
+            "interval": [
+              -0.012152777777777778,
+              0.001736111111111111
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.011284722222222222,
+            "interval": [
+              -0.022569444444444444,
+              -0.0008680555555555555
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4470486111111111,
+            "interval": [
+              -0.8489583333333334,
+              -0.05728081597222159
+            ]
+          },
+          "falls_avoided": 7,
+          "falls_new": 2
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.003472222222222222,
+            "interval": [
+              -0.008680555555555556,
+              0.001736111111111111
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.010416666666666666,
+            "interval": [
+              -0.021701388888888888,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.5060763888888888,
+            "interval": [
+              -0.8914930555555556,
+              -0.12152777777777778
+            ]
+          },
+          "falls_avoided": 7,
+          "falls_new": 3
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.003472222222222222,
+            "interval": [
+              -0.009548611111111112,
+              0.001736111111111111
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.013020833333333334,
+            "interval": [
+              -0.026041666666666668,
+              0.0
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4505208333333333,
+            "interval": [
+              -0.8923828124999997,
+              -0.026909722222222224
+            ]
+          },
+          "falls_avoided": 9,
+          "falls_new": 5
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0,
+            "interval": [
+              -0.005208333333333333,
+              0.005208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              -0.010416666666666666,
+              0.015625
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.05555555555555555,
+            "interval": [
+              -0.4340277777777778,
+              0.3315972222222222
+            ]
+          },
+          "falls_avoided": 5,
+          "falls_new": 5
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.004340277777777778,
+            "interval": [
+              -0.0008680555555555555,
+              0.009548611111111112
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.009548611111111112,
+            "interval": [
+              -0.001736111111111111,
+              0.020833333333333332
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.2378472222222222,
+            "interval": [
+              -0.15538194444444445,
+              0.6493055555555556
+            ]
+          },
+          "falls_avoided": 2,
+          "falls_new": 7
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.004340277777777778,
+            "interval": [
+              -0.001736111111111111,
+              0.01043836805555366
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.006944444444444444,
+            "interval": [
+              -0.003472222222222222,
+              0.017361111111111112
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.2934027777777778,
+            "interval": [
+              -0.1293402777777778,
+              0.7222222222222222
+            ]
+          },
+          "falls_avoided": 3,
+          "falls_new": 8
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.003472222222222222,
+            "interval": [
+              -0.013020833333333334,
+              0.004340277777777778
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.014756944444444444,
+            "interval": [
+              -0.028645833333333332,
+              -0.0008680555555555555
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.6597222222222222,
+            "interval": [
+              -1.140625,
+              -0.19268663194444635
+            ]
+          },
+          "falls_avoided": 12,
+          "falls_new": 8
+        }
+      },
+      "interaction": {
+        "delta": -0.0008680555555555555,
+        "interval_95": [
+          -0.008680555555555556,
+          0.006944444444444444
+        ]
+      }
+    }
+  },
+  "by_friction": {
+    "0.65": {
+      "arms": {
+        "continue": {
+          "trials": 768,
+          "falls": 123,
+          "goals": 266,
+          "maneuvers": 0,
+          "mean_low_support_frames": 27.151041666666668
+        },
+        "light_grip": {
+          "trials": 768,
+          "falls": 114,
+          "goals": 261,
+          "maneuvers": 0,
+          "mean_low_support_frames": 26.94921875
+        },
+        "touch": {
+          "trials": 768,
+          "falls": 119,
+          "goals": 254,
+          "maneuvers": 538,
+          "mean_low_support_frames": 27.282552083333332
+        },
+        "light_touch": {
+          "trials": 768,
+          "falls": 106,
+          "goals": 250,
+          "maneuvers": 515,
+          "mean_low_support_frames": 26.803385416666668
+        },
+        "dv": {
+          "trials": 768,
+          "falls": 112,
+          "goals": 255,
+          "maneuvers": 711,
+          "mean_low_support_frames": 27.186197916666668
+        }
+      },
+      "falls_in_every_arm": 86,
+      "falls_in_any_arm": 144,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.01171875,
+            "interval": [
+              -0.02734375,
+              0.0026041666666666665
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.006510416666666667,
+            "interval": [
+              -0.026041666666666668,
+              0.01171875
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.20182291666666666,
+            "interval": [
+              -0.9609375,
+              0.5312662760416677
+            ]
+          },
+          "falls_avoided": 18,
+          "falls_new": 9
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.010416666666666666,
+            "interval": [
+              -0.0234375,
+              0.0013020833333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.014322916666666666,
+            "interval": [
+              -0.03125,
+              0.0026041666666666665
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.14583333333333334,
+            "interval": [
+              -0.9296875,
+              0.6119954427083343
+            ]
+          },
+          "falls_avoided": 13,
+          "falls_new": 5
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.005208333333333333,
+            "interval": [
+              -0.016927083333333332,
+              0.006510416666666667
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.015625,
+            "interval": [
+              -0.032552083333333336,
+              0.0013020833333333333
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.13151041666666666,
+            "interval": [
+              -0.5924479166666666,
+              0.8658854166666666
+            ]
+          },
+          "falls_avoided": 13,
+          "falls_new": 9
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.014322916666666666,
+            "interval": [
+              -0.028645833333333332,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.014322916666666666,
+            "interval": [
+              -0.032552083333333336,
+              0.00390625
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.03515625,
+            "interval": [
+              -0.6979166666666666,
+              0.7721354166666666
+            ]
+          },
+          "falls_avoided": 21,
+          "falls_new": 10
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.009114583333333334,
+            "interval": [
+              -0.005208333333333333,
+              0.022135416666666668
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0013020833333333333,
+            "interval": [
+              -0.018229166666666668,
+              0.016927083333333332
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.09635416666666667,
+            "interval": [
+              -0.5677083333333334,
+              0.7708658854166639
+            ]
+          },
+          "falls_avoided": 12,
+          "falls_new": 19
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              -0.010416666666666666,
+              0.015625
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0078125,
+            "interval": [
+              -0.009114583333333334,
+              0.024739583333333332
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.23697916666666666,
+            "interval": [
+              -0.9505208333333334,
+              0.4791666666666667
+            ]
+          },
+          "falls_avoided": 12,
+          "falls_new": 14
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.006510416666666667,
+            "interval": [
+              -0.018229166666666668,
+              0.005208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.009114583333333334,
+            "interval": [
+              -0.009114583333333334,
+              0.02734375
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.3333333333333333,
+            "interval": [
+              -1.0625,
+              0.3932291666666667
+            ]
+          },
+          "falls_avoided": 13,
+          "falls_new": 8
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.022135416666666668,
+            "interval": [
+              -0.037760416666666664,
+              -0.0078125
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.020833333333333332,
+            "interval": [
+              -0.0390625,
+              -0.0026041666666666665
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.34765625,
+            "interval": [
+              -1.1419270833333333,
+              0.4388020833333333
+            ]
+          },
+          "falls_avoided": 26,
+          "falls_new": 9
+        }
+      },
+      "interaction": {
+        "delta": -0.005208333333333333,
+        "interval_95": [
+          -0.022135416666666668,
+          0.010416666666666666
+        ]
+      }
+    },
+    "1.00": {
+      "arms": {
+        "continue": {
+          "trials": 768,
+          "falls": 48,
+          "goals": 270,
+          "maneuvers": 0,
+          "mean_low_support_frames": 23.713541666666668
+        },
+        "light_grip": {
+          "trials": 768,
+          "falls": 49,
+          "goals": 269,
+          "maneuvers": 0,
+          "mean_low_support_frames": 23.083333333333332
+        },
+        "touch": {
+          "trials": 768,
+          "falls": 43,
+          "goals": 273,
+          "maneuvers": 530,
+          "mean_low_support_frames": 22.669270833333332
+        },
+        "light_touch": {
+          "trials": 768,
+          "falls": 43,
+          "goals": 262,
+          "maneuvers": 522,
+          "mean_low_support_frames": 22.194010416666668
+        },
+        "dv": {
+          "trials": 768,
+          "falls": 42,
+          "goals": 269,
+          "maneuvers": 693,
+          "mean_low_support_frames": 22.993489583333332
+        }
+      },
+      "falls_in_every_arm": 32,
+      "falls_in_any_arm": 55,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": 0.0013020833333333333,
+            "interval": [
+              -0.0078125,
+              0.01171875
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0013020833333333333,
+            "interval": [
+              -0.014322916666666666,
+              0.01171875
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.6302083333333334,
+            "interval": [
+              -1.3450520833333333,
+              0.06640625
+            ]
+          },
+          "falls_avoided": 5,
+          "falls_new": 6
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.0078125,
+            "interval": [
+              -0.016927083333333332,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.009114583333333334,
+            "interval": [
+              -0.0234375,
+              0.00390625
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.8893229166666666,
+            "interval": [
+              -1.4348958333333333,
+              -0.3515625
+            ]
+          },
+          "falls_avoided": 7,
+          "falls_new": 1
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.006510416666666667,
+            "interval": [
+              -0.014322916666666666,
+              0.0013020833333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.00390625,
+            "interval": [
+              -0.0078125,
+              0.015625
+            ]
+          },
+          "low_support_frames": {
+            "delta": -1.0442708333333333,
+            "interval": [
+              -1.62109375,
+              -0.4895833333333333
+            ]
+          },
+          "falls_avoided": 7,
+          "falls_new": 2
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.0078125,
+            "interval": [
+              -0.016927083333333332,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0013020833333333333,
+            "interval": [
+              -0.016927083333333332,
+              0.014322916666666666
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.7200520833333334,
+            "interval": [
+              -1.4114583333333333,
+              -0.040364583333333336
+            ]
+          },
+          "falls_avoided": 8,
+          "falls_new": 2
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0013020833333333333,
+            "interval": [
+              -0.006510416666666667,
+              0.009114583333333334
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.005208333333333333,
+            "interval": [
+              -0.0078125,
+              0.018229166666666668
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.32421875,
+            "interval": [
+              -0.890625,
+              0.23570963541666384
+            ]
+          },
+          "falls_avoided": 4,
+          "falls_new": 5
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.009114583333333334,
+            "interval": [
+              0.0013020833333333333,
+              0.018229166666666668
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "interval": [
+              -0.015625,
+              0.015625
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.08984375,
+            "interval": [
+              -0.5533854166666666,
+              0.7356770833333334
+            ]
+          },
+          "falls_avoided": 1,
+          "falls_new": 8
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0078125,
+            "interval": [
+              -0.0013020833333333333,
+              0.016927083333333332
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.005208333333333333,
+            "interval": [
+              -0.016927083333333332,
+              0.006510416666666667
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.4140625,
+            "interval": [
+              -0.22526041666666666,
+              1.0481770833333333
+            ]
+          },
+          "falls_avoided": 3,
+          "falls_new": 9
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.006510416666666667,
+            "interval": [
+              -0.016927083333333332,
+              0.0026041666666666665
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.010416666666666666,
+            "interval": [
+              -0.024739583333333332,
+              0.00390625
+            ]
+          },
+          "low_support_frames": {
+            "delta": -1.51953125,
+            "interval": [
+              -2.2591145833333335,
+              -0.79296875
+            ]
+          },
+          "falls_avoided": 10,
+          "falls_new": 5
+        }
+      },
+      "interaction": {
+        "delta": -0.0013020833333333333,
+        "interval_95": [
+          -0.010416666666666666,
+          0.009114583333333334
+        ]
+      }
+    },
+    "1.35": {
+      "arms": {
+        "continue": {
+          "trials": 768,
+          "falls": 26,
+          "goals": 294,
+          "maneuvers": 0,
+          "mean_low_support_frames": 21.24609375
+        },
+        "light_grip": {
+          "trials": 768,
+          "falls": 27,
+          "goals": 288,
+          "maneuvers": 0,
+          "mean_low_support_frames": 20.251302083333332
+        },
+        "touch": {
+          "trials": 768,
+          "falls": 23,
+          "goals": 294,
+          "maneuvers": 531,
+          "mean_low_support_frames": 20.787760416666668
+        },
+        "light_touch": {
+          "trials": 768,
+          "falls": 25,
+          "goals": 285,
+          "maneuvers": 517,
+          "mean_low_support_frames": 20.022135416666668
+        },
+        "dv": {
+          "trials": 768,
+          "falls": 22,
+          "goals": 286,
+          "maneuvers": 692,
+          "mean_low_support_frames": 20.696614583333332
+        }
+      },
+      "falls_in_every_arm": 22,
+      "falls_in_any_arm": 29,
+      "primary": {
+        "light_grip_effect": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": 0.0013020833333333333,
+            "interval": [
+              -0.005208333333333333,
+              0.0078125
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0078125,
+            "interval": [
+              -0.022135416666666668,
+              0.006510416666666667
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.9947916666666666,
+            "interval": [
+              -1.6653645833333333,
+              -0.3580729166666667
+            ]
+          },
+          "falls_avoided": 2,
+          "falls_new": 3
+        },
+        "touch_added_to_light_grip": {
+          "interval_level": 0.975,
+          "dropped": {
+            "delta": -0.0026041666666666665,
+            "interval": [
+              -0.0078125,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.00390625,
+            "interval": [
+              -0.01953125,
+              0.010416666666666666
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.22916666666666666,
+            "interval": [
+              -0.7044270833333334,
+              0.23046875
+            ]
+          },
+          "falls_avoided": 2,
+          "falls_new": 0
+        }
+      },
+      "secondary": {
+        "touch_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.00390625,
+            "interval": [
+              -0.009114583333333334,
+              0.0
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0,
+            "interval": [
+              -0.014322916666666666,
+              0.014322916666666666
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4583333333333333,
+            "interval": [
+              -1.0247395833333333,
+              0.09244791666666667
+            ]
+          },
+          "falls_avoided": 3,
+          "falls_new": 0
+        },
+        "dv_effect": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.005208333333333333,
+            "interval": [
+              -0.010416666666666666,
+              -0.0013020833333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.010416666666666666,
+            "interval": [
+              -0.026041666666666668,
+              0.005208333333333333
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.5494791666666666,
+            "interval": [
+              -1.1497721354166661,
+              0.022135416666666668
+            ]
+          },
+          "falls_avoided": 4,
+          "falls_new": 0
+        },
+        "touch_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.0013020833333333333,
+            "interval": [
+              0.0,
+              0.00390625
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.010416666666666666,
+            "interval": [
+              -0.00390625,
+              0.024739583333333332
+            ]
+          },
+          "low_support_frames": {
+            "delta": 0.09114583333333333,
+            "interval": [
+              -0.4635416666666667,
+              0.6497395833333334
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 1
+        },
+        "light_grip_vs_dv": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.006510416666666667,
+            "interval": [
+              0.0013020833333333333,
+              0.013020833333333334
+            ]
+          },
+          "goal_reached": {
+            "delta": 0.0026041666666666665,
+            "interval": [
+              -0.010416666666666666,
+              0.016927083333333332
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.4453125,
+            "interval": [
+              -1.0416666666666667,
+              0.14583333333333334
+            ]
+          },
+          "falls_avoided": 0,
+          "falls_new": 5
+        },
+        "light_grip_vs_touch": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": 0.005208333333333333,
+            "interval": [
+              -3.255208333278562e-05,
+              0.01171875
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.0078125,
+            "interval": [
+              -0.020833333333333332,
+              0.005208333333333333
+            ]
+          },
+          "low_support_frames": {
+            "delta": -0.5364583333333334,
+            "interval": [
+              -1.1510416666666667,
+              0.07164713541666382
+            ]
+          },
+          "falls_avoided": 1,
+          "falls_new": 5
+        },
+        "both_vs_continue": {
+          "interval_level": 0.95,
+          "dropped": {
+            "delta": -0.0013020833333333333,
+            "interval": [
+              -0.0078125,
+              0.005208333333333333
+            ]
+          },
+          "goal_reached": {
+            "delta": -0.01171875,
+            "interval": [
+              -0.028645833333333332,
+              0.00390625
+            ]
+          },
+          "low_support_frames": {
+            "delta": -1.2239583333333333,
+            "interval": [
+              -1.8880208333333333,
+              -0.5793945312500028
+            ]
+          },
+          "falls_avoided": 4,
+          "falls_new": 3
+        }
+      },
+      "interaction": {
+        "delta": 0.0013020833333333333,
+        "interval_95": [
+          0.0,
+          0.00390625
+        ]
+      }
+    }
+  }
+}
